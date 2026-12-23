@@ -54,7 +54,7 @@ class CookingPotRecipeBookComponent(menu: CookingPotMenu) : RecipeBookComponent<
         private val FILTER_NAME: Component = Component.translatable("cobblemon.container.campfire_pot.recipe_book.toggle_recipes")
 
         val TABS = listOf(
-            TabInfo(ItemStack(Items.COMPASS), Optional.empty(), CookingPotSearchCategory),
+            TabInfo(Items.COMPASS, CookingPotSearchCategory),
             TabInfo(CobblemonItems.LEEK_AND_POTATO_STEW, CobblemonRecipeCategories.COOKING_POT_FOODS),
             TabInfo(CobblemonItems.POTION, CobblemonRecipeCategories.COOKING_POT_MEDICINES),
             TabInfo(CobblemonItems.APRIJUICE_RED, CobblemonRecipeCategories.COOKING_POT_COMPLEX_DISHES),

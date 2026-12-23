@@ -225,7 +225,7 @@ open class StorageSlot(
         return null
     }
 
-    fun isHoveredOrFocused(): Boolean {
+    open fun isHoveredOrFocused(): Boolean {
         return getPokemon() == parent.pcGui.previewPokemon
     }
 

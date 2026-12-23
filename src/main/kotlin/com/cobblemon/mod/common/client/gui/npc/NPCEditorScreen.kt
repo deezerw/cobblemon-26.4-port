@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.npc
 
+import com.cobblemon.mod.common.client.gui.RenderOnlyWidgets
 import com.cobblemon.mod.common.client.gui.ScreenCompat
 import com.cobblemon.mod.common.api.gui.blitk
 import com.cobblemon.mod.common.api.text.text
@@ -49,7 +50,7 @@ class NPCEditorScreen(
 
     override fun init() {
         super.init()
-        addRenderableOnly(NPCRenderWidget(leftX + 12, topY + 35, dto.npcUUID, dto.resourceIdentifier, dto.aspects))
+        renderOnly.add(NPCRenderWidget(leftX + 12, topY + 35, dto.npcUUID, dto.resourceIdentifier, dto.aspects))
         addRenderableWidget(SimpleNPCTextInputWidget(
             getter = { dto.npcName.string },
             setter = { dto.npcName = it.text() },
@@ -106,6 +107,8 @@ class NPCEditorScreen(
 
     override fun isPauseScreen() = false
 
+    private val renderOnly = RenderOnlyWidgets()
+
     override fun extractRenderState(graphics: GuiGraphicsExtractor) =
         extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
@@ -131,5 +134,6 @@ class NPCEditorScreen(
         )
 
         super.extractRenderState(context)
+        renderOnly.render(context)
     }
 }

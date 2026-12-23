@@ -79,7 +79,9 @@ class TMPartySlotWidget(
         else -> null
     }
 
-    override fun extractContents(context: net.minecraft.client.gui.GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractContents(graphics: net.minecraft.client.gui.GuiGraphicsExtractor) = extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractContents(context: net.minecraft.client.gui.GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         state.currentAspects = pokemon?.aspects ?: emptySet()
         val matrices = context.pose()
 

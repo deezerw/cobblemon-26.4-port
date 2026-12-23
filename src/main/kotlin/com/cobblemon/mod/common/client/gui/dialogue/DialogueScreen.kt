@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.dialogue
 
+import com.cobblemon.mod.common.client.gui.RenderOnlyWidgets
 import net.minecraft.core.Holder
 import com.bedrockk.molang.runtime.MoLangRuntime
 import com.bedrockk.molang.runtime.MoParams
@@ -235,12 +236,12 @@ class DialogueScreen(var dialogueDTO: DialogueDTO) : Screen("gui.dialogue".asTra
             )
         }
 
-        addRenderableOnly(dialogueTimerWidget)
+        renderOnly.add(dialogueTimerWidget)
         addRenderableWidget(dialogueTextInputWidget)
         addRenderableWidget(dialogueBox)
         dialogueOptionWidgets.forEach { addRenderableWidget(it) }
-        addRenderableOnly(dialogueNameWidget)
-        addRenderableOnly(dialoguePortraitWidget)
+        renderOnly.add(dialogueNameWidget)
+        renderOnly.add(dialoguePortraitWidget)
 
         if (dialogueDTO.dialogueInput.inputType == DialogueInputDTO.InputType.TEXT) {
             setInitialFocus(dialogueTextInputWidget)
@@ -253,6 +254,8 @@ class DialogueScreen(var dialogueDTO: DialogueDTO) : Screen("gui.dialogue".asTra
     var timeElapsedSinceGibber = 0.0
 
     fun renderInput() = gibber?.graduallyShowText != true || gibberDone
+
+    private val renderOnly = RenderOnlyWidgets()
 
     override fun extractRenderState(graphics: GuiGraphicsExtractor) =
         extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
@@ -271,6 +274,7 @@ class DialogueScreen(var dialogueDTO: DialogueDTO) : Screen("gui.dialogue".asTra
             dialogueTimerWidget.ratio = if (remainingSeconds <= 0) -1F else remainingSeconds / dialogueDTO.dialogueInput.deadline
         }
         super.extractRenderState(guiGraphics)
+        renderOnly.render(guiGraphics)
         expressionsToRun.forEach { runtime.resolve(it) }
         expressionsToRun = emptyList()
     }

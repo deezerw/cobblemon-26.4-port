@@ -225,30 +225,13 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/NPCClientDelegate.kt:51:82 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'animation'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'sendToSwingingEntity'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:40 Unresolved reference 'color' on receiver of type 'ChatFormatting'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:47 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:47 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:51 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotRecipeBookComponent.kt:57:21 Argument type mismatch: actual type is 'ItemStack', but 'Item' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotRecipeBookComponent.kt:57:47 Argument type mismatch: actual type is 'Optional<uninferred T (of fun <T : Any!> empty) & Any>', but 'Item' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotRecipeBookComponent.kt:57:56 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotRecipeBookComponent.kt:57:65 Argument type mismatch: actual type is 'CookingPotRecipeBookComponent.CookingPotSearchCategory', but 'RecipeBookCategory' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:238:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:242:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:243:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:52:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/GrabbedStorageSlot.kt:35:5 'isHoveredOrFocused' in 'StorageSlot' is final and cannot be overridden.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/stats/StatWidget.kt:39:34 Unresolved reference 'Tesselator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMPartySlotWidget.kt:35:1 Class 'TMPartySlotWidget' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMPartySlotWidget.kt:82:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/npc/CloseNPCEditorHandler.kt:18:29 Unresolved reference 'screen' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/pasture/ClosePastureHandler.kt:25:20 Unresolved reference 'screen' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/pasture/ClosePastureHandler.kt:29:25 Unresolved reference 'screen' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/pasture/UpdatePastureConflictFlagHandler.kt:19:29 Unresolved reference 'screen' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/storage/pc/ClosePCHandler.kt:24:20 Unresolved reference 'screen' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/storage/pc/ClosePCHandler.kt:28:25 Unresolved reference 'screen' on receiver of type 'Minecraft'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotRecipeBookComponent.kt:57:36 Argument type mismatch: actual type is 'CookingPotRecipeBookComponent.CookingPotSearchCategory', but 'RecipeBookCategory' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/npc/CloseNPCEditorHandler.kt:18:22 Unresolved reference 'invoke' on receiver of type 'Screen?'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/pasture/ClosePastureHandler.kt:25:13 Unresolved reference 'invoke' on receiver of type 'Screen?'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/pasture/ClosePastureHandler.kt:29:18 Unresolved reference 'invoke' on receiver of type 'Screen?'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/pasture/UpdatePastureConflictFlagHandler.kt:19:22 Unresolved reference 'invoke' on receiver of type 'Screen?'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/storage/pc/ClosePCHandler.kt:24:13 Unresolved reference 'invoke' on receiver of type 'Screen?'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/storage/pc/ClosePCHandler.kt:28:18 Unresolved reference 'invoke' on receiver of type 'Screen?'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:25:46 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:215:51 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:221:24 Unresolved reference 'DynamicTexture'.
