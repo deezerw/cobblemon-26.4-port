@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.color
 
+import com.cobblemon.mod.common.util.textureDiffuseColor
 import com.cobblemon.mod.common.CobblemonItemComponents
 import net.minecraft.world.item.ItemStack
 

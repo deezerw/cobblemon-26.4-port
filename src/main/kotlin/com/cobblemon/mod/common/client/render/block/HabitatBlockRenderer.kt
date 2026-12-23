@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.block
 
+import com.cobblemon.mod.common.util.getLightCoords
 import net.minecraft.client.renderer.block.MovingBlockRenderState
 import com.cobblemon.mod.common.client.render.legacy.LegacyEntityRenderer
 import com.cobblemon.mod.common.client.render.legacy.DeferredBufferSource
@@ -101,7 +102,7 @@ class HabitatBlockRenderer(ctx: BlockEntityRendererProvider.Context) : LegacyBlo
             movingBlock.lightEngine = level.lightEngine
         }
 
-        poseStack.pushPose()
+        poseStack.pushPose(, 0)
         (bufferSource as DeferredBufferSource).submitNodeCollector.submitMovingBlock(poseStack, movingBlock)
         poseStack.popPose()
 
@@ -140,7 +141,7 @@ class HabitatBlockRenderer(ctx: BlockEntityRendererProvider.Context) : LegacyBlo
             habitatEntity.blockPos.y + VISUAL_Y_OFFSET + MODEL_Y_ADJUST + 0.4,
             habitatEntity.blockPos.z + 0.5
         )
-        val entityLight = LevelRenderer.getLightCoords(level, habitatEntity.blockPos.above())
+        val entityLight = getLightCoords(level, habitatEntity.blockPos.above())
 
         poseStack.pushPose()
         poseStack.translate(0.5, VISUAL_Y_OFFSET + MODEL_Y_ADJUST, 0.5)

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.block
 
+import com.cobblemon.mod.common.util.getLightCoords
 import com.cobblemon.mod.common.CobblemonItemComponents
 import net.minecraft.client.renderer.rendertype.RenderTypes
 import net.minecraft.util.ARGB
@@ -68,7 +69,7 @@ class DiscShelfBlockEntityRenderer(ctx: BlockEntityRendererProvider.Context) :
 
         val lightGetter = entity.level as? BlockAndTintGetter
         val packedLight = lightGetter?.let {
-            LevelRenderer.getLightCoords(it, entity.blockPos.relative(facing))
+            getLightCoords(it, entity.blockPos.relative(facing))
         } ?: if (light != 0) light else 0xF000F0
 
         poseStack.pushPose()

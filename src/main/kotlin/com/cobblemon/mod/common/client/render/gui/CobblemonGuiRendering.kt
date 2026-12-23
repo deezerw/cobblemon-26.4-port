@@ -252,7 +252,7 @@ class CobblemonModelPipRenderer(bufferSource: MultiBufferSource.BufferSource) : 
         poseStack.scale(guiScale.toFloat(), guiScale.toFloat(), 1F)
         poseStack.translate(-renderState.x0().toFloat(), -renderState.y0().toFloat(), 0F)
         poseStack.mulPose(renderState.guiPose.to4f())
-        Minecraft.getInstance().gameRenderer.lighting.setupFor(Lighting.Entry.ENTITY_IN_UI)
+        Minecraft.getInstance().gameRenderer.lighting().setupFor(Lighting.Entry.ENTITY_IN_UI)
         renderState.draw(poseStack, bufferSource)
     }
 

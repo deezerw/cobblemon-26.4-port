@@ -510,19 +510,13 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:215:51 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:221:24 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:273:16 Unresolved reference 'DynamicTexture'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/atlas/CobblemonAtlas.kt:29:38 Unresolved reference 'getWidth' on receiver of type 'TextureResources'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/atlas/CobblemonAtlas.kt:32:38 Unresolved reference 'getHeight' on receiver of type 'TextureResources'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/BerryBlockRenderer.kt:51:57 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DiscShelfBlockEntityRenderer.kt:71:27 Unresolved reference 'getLightCoords'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DisplayCaseRenderer.kt:161:27 Unresolved reference 'BedItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:105:68 No value passed for parameter 'outlineColor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:143:41 Unresolved reference 'getLightCoords'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:105:28 Syntax error: Expecting an argument.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:105:28 Too many arguments for 'fun pushPose(): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:105:30 Too many arguments for 'fun pushPose(): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:106:68 No value passed for parameter 'outlineColor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/ItemColor.kt:60:29 Unresolved reference 'ID_MAPPER'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/PokeBaitItemColorProvider.kt:23:32 Unresolved reference 'textureDiffuseColor' on receiver of type 'DyeColor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/PokeBaitItemColorProvider.kt:24:34 Unresolved reference 'textureDiffuseColor' on receiver of type 'DyeColor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/PokeBaitItemColorProvider.kt:25:33 Unresolved reference 'textureDiffuseColor' on receiver of type 'DyeColor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:191:46 Unresolved reference 'getAttackAnim' on receiver of type 'Player'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:224:62 Cannot access 'field gameRenderState: GameRenderState': it is private in 'net.minecraft.client.renderer.GameRenderer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:195:45 Unresolved reference 'BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:214:103 Unresolved reference 'BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:239:1 Class 'CobblemonModelPipRenderer' is not abstract and does not implement abstract base class member:
@@ -535,7 +529,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:244:52 Argument type mismatch: actual type is 'Int', but 'FeatureRenderDispatcher' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:249:5 'renderToTexture' overrides nothing. Potential signatures for overriding:
 fun renderToTexture(renderState: CobblemonModelPipState, poseStack: PoseStack, submitNodeCollector: SubmitNodeCollector): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:255:46 Cannot access 'field lighting: Lighting': it is private in 'net.minecraft.client.renderer.GameRenderer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:256:37 Unresolved reference 'bufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:270:25 Unresolved reference 'GpuBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:36 None of the following candidates is applicable:
@@ -549,8 +542,8 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:179 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:179 Candidate 'fun <T> T.also(block: (T) -> Unit): T' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:184 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:33:96 No value passed for parameter 'repeat'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:34:98 No value passed for parameter 'repeat'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:35:135 Too many arguments for 'constructor(codepoint: Int): CharacterEvent'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:35:138 Too many arguments for 'constructor(codepoint: Int): CharacterEvent'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonModelPredicateRegistry.kt:47:40 Unresolved reference 'ID_MAPPER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonModelPredicateRegistry.kt:71:35 Unresolved reference 'ID_MAPPER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonSpecialModelRenderers.kt:34:31 Unresolved reference 'ID_MAPPER'.
@@ -558,7 +551,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:71:17 Unresolved reference 'VertexMultiConsumer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:72:59 Unresolved reference 'entityGlint'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/CobblemonRenderLayers.kt:11:47 Unresolved reference 'CobblemonRenderPipelines'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PlayerRecallBallRenderer.kt:62:47 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PokemonOnShoulderRenderer.kt:316:26 Null cannot be a value of a non-null type 'PokemonOnShoulderRenderer.ShoulderData'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/DeferredBufferSource.kt:41:1 Class 'RecordingVertexConsumer' is not abstract and does not implement abstract member:
 fun setUv3(u: Float, v: Float): VertexConsumer
@@ -567,7 +559,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:257:25 Unresolved reference 'entityTranslucentCullItemTarget'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:301:85 Unresolved reference 'getAttackAnim'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:335:26 Unresolved reference 'renderNames'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:63:67 Cannot access 'field featureRenderDispatcher: FeatureRenderDispatcher': it is private in 'net.minecraft.client.renderer.GameRenderer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:64:31 Unresolved reference 'submitNodeStorage' on receiver of type 'FeatureRenderDispatcher'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:65:24 Unresolved reference 'renderAllFeatures' on receiver of type 'FeatureRenderDispatcher'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyModelCompat.kt:53:49 Unresolved reference 'MultiBufferSource'.
@@ -577,10 +568,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:62:46 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:436:31 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:439:52 Unresolved reference 'register' on receiver of type 'TextureManager'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/bedrock/animation/BedrockAnimation.kt:301:109 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/bedrock/animation/BedrockAnimation.kt:302:109 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:103:58 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:259:55 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:467:23 Unresolved reference 'drawInBatch' on receiver of type 'Font'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:468:23 Unresolved reference 'drawInBatch' on receiver of type 'Font'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:474:27 Unresolved reference 'drawInBatch' on receiver of type 'Font'.
@@ -595,7 +582,6 @@ fun drop(all: Boolean): Unit:
   Too many arguments for 'fun drop(all: Boolean): Unit'.
   Argument type mismatch: actual type is 'ItemStack', but 'Boolean' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/command/HeldItemCommand.kt:37:60 Too many arguments for 'static fun item(): ArgumentType<ItemInput>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/command/argument/ModelPartArgumentType.kt:45:58 Unresolved reference 'SharedSuggestionProvider'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/datafixer/CobblemonSchemas.kt:64:36 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of fun <T> wrapCodec)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/datafixer/CobblemonSchemas.kt:64:77 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of fun <T> wrapCodec)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/datafixer/CobblemonSchemas.kt:122:75 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'R (of class CobblemonDataFixerCodec<R>)'.
@@ -704,6 +690,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/p
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/ai/OmniPathNodeMaker.kt:143:209 Unresolved reference 'TRAPDOOR'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:62:64 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/sherds/CobblemonSherds.kt:53:42 Unresolved reference 'DECORATED_POT_PATTERN'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/CompatShims.kt:83:53 Unresolved reference 'BlockAndTintGetter'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/CompatShims.kt:85:15 Unresolved reference 'getBrightness'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/CompatShims.kt:86:15 Unresolved reference 'getBrightness'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:27 No value passed for parameter 'y'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:27 No value passed for parameter 'z'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:36 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
@@ -1011,7 +1000,6 @@ static fun <V : Any, T : V> register(registry: WritableRegistry<V>, key: Resourc
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:376:9 Unresolved reference 'CompostableRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:51:52 Unresolved reference 'BlockEntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:52:52 Unresolved reference 'EntityRendererRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:137:67 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:143:42 Unresolved reference 'PLAYER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:150:94 Unresolved reference 'renderBuffers' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:168:9 Unresolved reference 'BlockEntityRendererRegistry'.
@@ -1136,6 +1124,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 52s
+BUILD FAILED in 51s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1

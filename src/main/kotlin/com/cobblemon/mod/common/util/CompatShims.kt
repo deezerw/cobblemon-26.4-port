@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.util
 
+import com.cobblemon.mod.common.util.textureDiffuseColor
 import net.minecraft.world.InteractionResult
 
 // Shims for helpers removed in Minecraft 26.x, so call sites keep their old shape.
@@ -56,3 +57,31 @@ val net.minecraft.network.chat.FormattedText.string: String
  */
 fun <V : Any> codecStreamCodec(codec: com.mojang.serialization.Codec<V>): net.minecraft.network.codec.StreamCodec<io.netty.buffer.ByteBuf, V> =
     net.minecraft.network.codec.ByteBufCodecs.TAG.apply(net.minecraft.network.codec.ByteBufCodecs.fromCodec(net.minecraft.nbt.NbtOps.INSTANCE, codec))
+
+/** The texture diffuse colour 1.21.1 kept on each dye colour; 26.x dropped it from DyeColor. */
+val net.minecraft.world.item.DyeColor.textureDiffuseColor: Int
+    get() = when (this) {
+        net.minecraft.world.item.DyeColor.WHITE -> 0xF9FFFE
+        net.minecraft.world.item.DyeColor.ORANGE -> 0xF9801D
+        net.minecraft.world.item.DyeColor.MAGENTA -> 0xC74EBD
+        net.minecraft.world.item.DyeColor.LIGHT_BLUE -> 0x3AB3DA
+        net.minecraft.world.item.DyeColor.YELLOW -> 0xFED83D
+        net.minecraft.world.item.DyeColor.LIME -> 0x80C71F
+        net.minecraft.world.item.DyeColor.PINK -> 0xF38BAA
+        net.minecraft.world.item.DyeColor.GRAY -> 0x474F52
+        net.minecraft.world.item.DyeColor.LIGHT_GRAY -> 0x9D9D97
+        net.minecraft.world.item.DyeColor.CYAN -> 0x169C9C
+        net.minecraft.world.item.DyeColor.PURPLE -> 0x8932B8
+        net.minecraft.world.item.DyeColor.BLUE -> 0x3C44AA
+        net.minecraft.world.item.DyeColor.BROWN -> 0x835432
+        net.minecraft.world.item.DyeColor.GREEN -> 0x5E7C16
+        net.minecraft.world.item.DyeColor.RED -> 0xB02E26
+        net.minecraft.world.item.DyeColor.BLACK -> 0x1D1D21
+    }
+
+/** LevelRenderer.getLightCoords was removed in 26.x; packs the block and sky light at [pos] as 1.21.1 did. */
+fun getLightCoords(level: net.minecraft.world.level.BlockAndTintGetter, pos: net.minecraft.core.BlockPos): Int =
+    net.minecraft.util.LightCoordsUtil.pack(
+        level.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, pos),
+        level.getBrightness(net.minecraft.world.level.LightLayer.SKY, pos)
+    )

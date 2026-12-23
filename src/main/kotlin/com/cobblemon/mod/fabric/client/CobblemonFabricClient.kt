@@ -134,7 +134,7 @@ class CobblemonFabricClient: ClientModInitializer, CobblemonClientImplementation
                     poseStack = context.poseStack(),
                     submitNodeCollector = context.submitNodeCollector(),
                     tickCounter = Minecraft.getInstance().deltaTracker,
-                    camera = Minecraft.getInstance().gameRenderer.mainCamera
+                    camera = Minecraft.getInstance().gameRenderer.mainCamera()
                 )
             )
         }

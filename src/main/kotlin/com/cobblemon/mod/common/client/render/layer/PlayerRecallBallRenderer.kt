@@ -59,7 +59,7 @@ class PlayerRecallBallRenderer(
             matrixStack.mulPose(beam.matrix)
             val offset = matrixStack.last().pose().transformPosition(Vector3f(0F, 0.18F, -0.3F))
             matrixStack.popPose()
-            anim.beamOrigin = mc.gameRenderer.mainCamera.position().add(Vec3(offset))
+            anim.beamOrigin = mc.gameRenderer.mainCamera().position().add(Vec3(offset))
         }
         matrixStack.popPose()
     }

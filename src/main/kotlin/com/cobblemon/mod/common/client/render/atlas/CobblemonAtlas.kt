@@ -26,10 +26,10 @@ class CobblemonAtlas(val textureId: Identifier, val atlasId: Identifier) {
         get() = Minecraft.getInstance().atlasManager.getAtlasOrThrow(atlasId)
 
     val width: Int
-        get() = textureAtlas.texture.getWidth(0)
+        get() = textureAtlas.texture.texture().getWidth(0)
 
     val height: Int
-        get() = textureAtlas.texture.getHeight(0)
+        get() = textureAtlas.texture.texture().getHeight(0)
 
     fun getSprite(id: Identifier): TextureAtlasSprite = textureAtlas.getSprite(id)
 }

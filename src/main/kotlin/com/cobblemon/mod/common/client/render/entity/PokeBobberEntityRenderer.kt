@@ -221,7 +221,7 @@ class PokeBobberEntityRenderer(context: EntityRendererProvider.Context?) : Legac
         // Line strips are gone (1.21.9), so each segment of the old strip is drawn as its own line between the same points
         val vertexConsumer2 = vertexConsumerProvider.getBuffer(RenderTypes.lines())
         val entry2 = matrixStack.last()
-        val lineWidth = Minecraft.getInstance().gameRenderer.gameRenderState.windowRenderState.appropriateLineWidth
+        val lineWidth = Minecraft.getInstance().gameRenderer.gameRenderState().windowRenderState.appropriateLineWidth
         for (lineIndex in 0 until 16) {
             renderFishingLine(pokeRod.lineColor, deltaX, deltaY, deltaZ, vertexConsumer2, entry2, percentage(lineIndex, 16), percentage(lineIndex + 1, 16), lineWidth)
             renderFishingLine(pokeRod.lineColor, deltaX, deltaY, deltaZ, vertexConsumer2, entry2, percentage(lineIndex + 1, 16), percentage(lineIndex + 2, 16), lineWidth)

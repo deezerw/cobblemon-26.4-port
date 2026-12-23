@@ -60,7 +60,7 @@ object LegacyItemRendering {
         if (bufferSource is DeferredBufferSource) {
             submit(bufferSource.submitNodeCollector)
         } else {
-            val dispatcher = Minecraft.getInstance().gameRenderer.featureRenderDispatcher
+            val dispatcher = Minecraft.getInstance().gameRenderer.featureRenderDispatcher()
             submit(dispatcher.submitNodeStorage)
             dispatcher.renderAllFeatures()
         }

@@ -30,6 +30,6 @@ fun GuiEventListener.mouseClicked(x: Double, y: Double, button: Int): Boolean = 
 fun GuiEventListener.mouseReleased(x: Double, y: Double, button: Int): Boolean = mouseReleased(mouseEvent(x, y, button))
 fun GuiEventListener.mouseDragged(x: Double, y: Double, button: Int, dragX: Double, dragY: Double): Boolean =
     mouseDragged(mouseEvent(x, y, button), dragX, dragY)
-fun GuiEventListener.keyPressed(key: Int, scancode: Int, modifiers: Int): Boolean = keyPressed(KeyEvent(key, scancode, modifiers))
-fun GuiEventListener.keyReleased(key: Int, scancode: Int, modifiers: Int): Boolean = keyReleased(KeyEvent(key, scancode, modifiers))
-fun GuiEventListener.charTyped(chr: Char, @Suppress("UNUSED_PARAMETER") modifiers: Int): Boolean = charTyped(CharacterEvent(chr.code))
+fun GuiEventListener.keyPressed(key: Int, scancode: Int, modifiers: Int): Boolean = keyPressed(KeyEvent(key, scancode, modifiers, false))
+fun GuiEventListener.keyReleased(key: Int, scancode: Int, modifiers: Int): Boolean = keyReleased(KeyEvent(key, scancode, modifiers, false))
+fun GuiEventListener.charTyped(chr: Char, @Suppress("UNUSED_PARAMETER") modifiers: Int): Boolean = charTyped(CharacterEvent(chr.code, 0, false))
