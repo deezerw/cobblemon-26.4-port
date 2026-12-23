@@ -457,7 +457,7 @@ class TMMachineScreen(containerMenu: TMMachineMenu, val inventory: Inventory, ti
 
         if (::typesScrollList.isInitialized) {
             typesScrollList.apply {
-                visible = isVisible
+                isVisible = isVisible
                 scrollAmount = 0.0
                 // Resize widget to toggle input detection as screen only detects first widget added for overlapping children
                 if (isVisible) { setSize(TypesScrollingWidget.WIDTH, TypesScrollingWidget.HEIGHT) }
@@ -471,24 +471,24 @@ class TMMachineScreen(containerMenu: TMMachineMenu, val inventory: Inventory, ti
     private fun toggleMoveSelect(isVisible: Boolean) {
         if (::movesScrollingList.isInitialized) {
             movesScrollingList.apply {
-                visible = isVisible
+                isVisible = isVisible
                 scrollAmount = 0.0
                 if (isVisible) { setSize(MovesScrollingWidget.WIDTH, MovesScrollingWidget.HEIGHT) }
                 else { setSize(0, 0) }
             }
         }
         if (::moveSearchWidget.isInitialized) {
-            moveSearchWidget.visible = isVisible
+            moveSearchWidget.isVisible = isVisible
         }
         if (::backButton.isInitialized) {
-            backButton.visible = isVisible
+            backButton.isVisible = isVisible
         }
         heldStackMove = null
     }
 
     private fun toggleTMBurn(isVisible: Boolean) {
-        if (::selectedMoveButton.isInitialized) selectedMoveButton.visible = isVisible
-        if (::startButton.isInitialized) startButton.visible = isVisible
+        if (::selectedMoveButton.isInitialized) selectedMoveButton.isVisible = isVisible
+        if (::startButton.isInitialized) startButton.isVisible = isVisible
     }
 
     fun canLearnTMMove(move: MoveTemplate, pokemon: Pokemon): Int {

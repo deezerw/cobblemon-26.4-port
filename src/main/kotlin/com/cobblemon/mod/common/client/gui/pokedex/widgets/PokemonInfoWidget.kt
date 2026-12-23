@@ -149,7 +149,7 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
             this.variation = variation
             button.resource = variation.icon
             buttonStateIndex = 0
-            button.visible = true
+            button.isVisible = true
             button.active = getPossibleAspects().size > 1
         }
 
@@ -160,10 +160,10 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
         fun getAspect() = getPossibleAspects().elementAtOrNull(buttonStateIndex)
 
         fun hide() {
-            button.visible = false
+            button.isVisible = false
         }
 
-        fun isVisible() = button.visible
+        fun isVisible() = button.isVisible
 
         fun click() {
             buttonStateIndex++
@@ -413,7 +413,7 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
             }
 
             if (hasKnowledge) {
-                if (genderButton.visible) genderButton.extractRenderState(context)
+                if (genderButton.isVisible) genderButton.extractRenderState(context)
 
                 shinyButton.extractRenderState(context)
 
@@ -582,7 +582,7 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
         parent.seenShinyStates = CobblemonClient.clientPokedexData.getSeenShinyStates(pokedexEntry, pokedexForm)
         parent.shiny = parent.seenShinyStates.count() == 1 && parent.seenShinyStates.first() == "shiny"
         shinyButton.resource = if (parent.shiny) buttonShiny else buttonNone
-        shinyButton.visible = parent.shiny || parent.seenShinyStates.size > 1
+        shinyButton.isVisible = parent.shiny || parent.seenShinyStates.size > 1
         shinyButton.active = parent.seenShinyStates.size > 1
 
         val form = species.forms.find { it.name.equals(pokedexForm.displayForm, ignoreCase = true) } ?: species.standardForm
@@ -592,19 +592,19 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
         val visibleGenders = seenGenders.filter { it != Gender.GENDERLESS }
         if (visibleGenders.isEmpty()) {
             parent.gender = Gender.GENDERLESS
-            genderButton.visible = false
+            genderButton.isVisible = false
             genderButton.active = false
         } else {
             parent.gender = visibleGenders.first()
-            genderButton.visible = true
+            genderButton.isVisible = true
             genderButton.active = visibleGenders.size > 1
         }
-        genderButton.buttonX = pX + (if (shinyButton.visible) 114F else 126F)
+        genderButton.buttonX = pX + (if (shinyButton.isVisible) 114F else 126F)
 
         if (CobblemonClient.clientPokedexData.getHighestKnowledgeFor(pokedexEntry) == PokedexEntryProgress.UNREGISTERED) return
 
-        var startPosition = if (shinyButton.visible) 1 else 0
-        startPosition += if (genderButton.visible) 1 else 0
+        var startPosition = if (shinyButton.isVisible) 1 else 0
+        startPosition += if (genderButton.isVisible) 1 else 0
 
         pokedexEntry.variations.forEachIndexed { index, variation ->
             val pos = possibleVariationButtonPositions[index + startPosition]

@@ -575,10 +575,10 @@ class MovesLearnsetWidget(val pX: Int, val pY: Int) : SoundlessWidget(
 
         if (selectedEntry?.isDiscovered == true) {
             val description = selectedEntry!!.move.description.string
-            descriptionWidget.visible = false
+            descriptionWidget.isVisible = false
             descriptionWidget.setText(listOf(description))
         } else {
-            descriptionWidget.visible = true
+            descriptionWidget.isVisible = true
             descriptionWidget.setText(emptyList())
         }
     }

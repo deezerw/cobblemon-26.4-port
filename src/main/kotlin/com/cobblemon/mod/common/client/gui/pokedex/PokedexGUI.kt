@@ -186,7 +186,7 @@ class PokedexGUI private constructor(
 
             if (::pokemonInfoWidget.isInitialized) {
                 pokemonInfoWidget.active = !value
-                pokemonInfoWidget.visible = !value
+                pokemonInfoWidget.isVisible = !value
             }
         }
 

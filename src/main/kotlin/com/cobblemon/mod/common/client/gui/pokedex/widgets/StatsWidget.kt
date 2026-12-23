@@ -113,8 +113,8 @@ class StatsWidget(val pX: Int, val pY: Int) : SoundlessWidget(
             field = value
 
             val isRideStatVisible = value == STAT_TYPE_RIDE
-            leftSubButton.visible = isRideStatVisible
-            rightSubButton.visible = isRideStatVisible
+            leftSubButton.isVisible = isRideStatVisible
+            rightSubButton.isVisible = isRideStatVisible
         }
 
     var baseStats: Map<Stat, Int>? = null
@@ -129,8 +129,8 @@ class StatsWidget(val pX: Int, val pY: Int) : SoundlessWidget(
         }
 
         val showSubArrowButtons = selectedStatTypeIndex == STAT_TYPE_RIDE
-        leftSubButton.visible = showSubArrowButtons
-        rightSubButton.visible = showSubArrowButtons
+        leftSubButton.isVisible = showSubArrowButtons
+        rightSubButton.isVisible = showSubArrowButtons
     }
 
     private fun switchRideBehaviour(nextIndex: Boolean) {

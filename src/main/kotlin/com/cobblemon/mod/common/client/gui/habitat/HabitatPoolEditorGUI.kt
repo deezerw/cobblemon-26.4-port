@@ -252,7 +252,7 @@ class HabitatPoolEditorGUI(
             val widgetTop = widget.y
             val widgetBottom = widget.y + widget.height
             val inViewport = widgetBottom > optionsTop && widgetTop < optionsBottom
-            widget.visible = inViewport
+            widget.isVisible = inViewport
             widget.active = inViewport
             if (!inViewport) {
                 widget.setFocused(false)

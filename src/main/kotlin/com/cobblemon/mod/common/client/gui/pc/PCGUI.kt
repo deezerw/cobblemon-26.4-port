@@ -147,8 +147,8 @@ class PCGUI(
         // Add Exit Button
         this.addRenderableWidget(
             ExitButton(pX = x + 320, pY = y + 186) {
-                if (::wallpaperWidget.isInitialized && wallpaperWidget.visible) {
-                    wallpaperWidget.visible = false
+                if (::wallpaperWidget.isInitialized && wallpaperWidget.isVisible) {
+                    wallpaperWidget.isVisible = false
                     configuration.showParty = true
                     for (button in optionButtons) button.highlighted = false
                     playSound(CobblemonSounds.PC_CLICK)
@@ -218,14 +218,14 @@ class PCGUI(
                     label = "options"
                 ) {
                     displayOptions = !displayOptions
-                    if (!displayOptions && wallpaperWidget.visible) {
+                    if (!displayOptions && wallpaperWidget.isVisible) {
                         configuration.showParty = true
-                        wallpaperWidget.visible = false
+                        wallpaperWidget.isVisible = false
                     }
                     (it as IconButton).highlighted = displayOptions
                     storageWidget.setupStorageSlots()
                     for (button in optionButtons) {
-                        button.visible = displayOptions
+                        button.isVisible = displayOptions
                         button.highlighted = false
                     }
                 }.also { it.highlighted = displayOptions }
@@ -239,7 +239,7 @@ class PCGUI(
                 storageWidget = storageWidget
             ).also {
                 // Set default component visibility
-                it.visible = false
+                it.isVisible = false
                 configuration.showParty = true
             }
             this.addRenderableWidget(wallpaperWidget)
@@ -253,13 +253,13 @@ class PCGUI(
                 resource = buttonWallpaperResource,
                 label = "open_wallpaper_settings"
             ) {
-                val isVisible = wallpaperWidget.visible
+                val isVisible = wallpaperWidget.isVisible
                 configuration.showParty = isVisible
-                wallpaperWidget.visible = !isVisible
+                wallpaperWidget.isVisible = !isVisible
                 (it as IconButton).highlighted = !isVisible
                 if (!unseenWallpapers.isEmpty()) MarkPCBoxWallpapersSeenPacket(unseenWallpapers).sendToServer()
             }.also {
-                it.visible = displayOptions
+                it.isVisible = displayOptions
                 optionButtons.add(it)
             })
 
@@ -278,7 +278,7 @@ class PCGUI(
                     storageWidget.resetSelected()
                     SortPCBoxPacket(pc.uuid, storageWidget.box, sortType, hasShiftDown()).sendToServer()
                 }.also {
-                    it.visible = displayOptions
+                    it.isVisible = displayOptions
                     optionButtons.add(it)
                 })
             }
