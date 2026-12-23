@@ -61,7 +61,7 @@ object CobblemonSchemas {
      * @param typeReference The [TypeReference] used for this wrap.
      * @return The new generated [Codec].
      */
-    fun <T> wrapCodec(codec: Codec<T>, typeReference: TypeReference): Codec<T> = CobblemonDataFixerCodec(codec, typeReference)
+    fun <T : Any> wrapCodec(codec: Codec<T>, typeReference: TypeReference): Codec<T> = CobblemonDataFixerCodec(codec, typeReference)
 
     private fun create(): DataFixerBuilder.Result {
         val builder = DataFixerBuilder(DATA_VERSION)
@@ -141,7 +141,7 @@ object CobblemonSchemas {
 
     private class GuardedDataFixer(private val fixer: DataFixer) : DataFixer {
 
-        override fun <T> update(type: TypeReference, input: Dynamic<T>, version: Int, newVersion: Int): Dynamic<T> {
+        override fun <T : Any> update(type: TypeReference, input: Dynamic<T>, version: Int, newVersion: Int): Dynamic<T> {
             if (version < newVersion && version in BROKEN_VERSIONS) {
                 if (REPORTED_SKIPS.add("${type.typeName()} $version")) {
                     LOGGER.error("Loading {} from Cobblemon data version {} without data fixes, see the error logged at startup", type.typeName(), version)
