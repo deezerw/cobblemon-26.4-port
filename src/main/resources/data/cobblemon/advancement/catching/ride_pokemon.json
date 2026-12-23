@@ -27,8 +27,8 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "vehicle": {
-              "type": "cobblemon:pokemon"
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "cobblemon:pokemon"
             }
           }
         }

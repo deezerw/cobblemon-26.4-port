@@ -16,8 +16,8 @@
     "place_black": {
       "conditions": {
         "location": {
-          "block": "cobblemon:black_apricorn_sapling",
-          "type": "minecraft:block_state_property"
+          "type": "minecraft:match_block",
+          "blocks": "cobblemon:black_apricorn_sapling"
         }
       },
       "trigger": "minecraft:placed_block"
@@ -25,8 +25,8 @@
     "place_blue": {
       "conditions": {
         "location": {
-          "block": "cobblemon:blue_apricorn_sapling",
-          "type": "minecraft:block_state_property"
+          "type": "minecraft:match_block",
+          "blocks": "cobblemon:blue_apricorn_sapling"
         }
       },
       "trigger": "minecraft:placed_block"
@@ -34,8 +34,8 @@
     "place_green": {
       "conditions": {
         "location": {
-          "block": "cobblemon:green_apricorn_sapling",
-          "type": "minecraft:block_state_property"
+          "type": "minecraft:match_block",
+          "blocks": "cobblemon:green_apricorn_sapling"
         }
       },
       "trigger": "minecraft:placed_block"
@@ -43,8 +43,8 @@
     "place_pink": {
       "conditions": {
         "location": {
-          "block": "cobblemon:pink_apricorn_sapling",
-          "type": "minecraft:block_state_property"
+          "type": "minecraft:match_block",
+          "blocks": "cobblemon:pink_apricorn_sapling"
         }
       },
       "trigger": "minecraft:placed_block"
@@ -52,8 +52,8 @@
     "place_red": {
       "conditions": {
         "location": {
-          "block": "cobblemon:red_apricorn_sapling",
-          "type": "minecraft:block_state_property"
+          "type": "minecraft:match_block",
+          "blocks": "cobblemon:red_apricorn_sapling"
         }
       },
       "trigger": "minecraft:placed_block"
@@ -61,8 +61,8 @@
     "place_white": {
       "conditions": {
         "location": {
-          "block": "cobblemon:white_apricorn_sapling",
-          "type": "minecraft:block_state_property"
+          "type": "minecraft:match_block",
+          "blocks": "cobblemon:white_apricorn_sapling"
         }
       },
       "trigger": "minecraft:placed_block"
@@ -70,8 +70,8 @@
     "place_yellow": {
       "conditions": {
         "location": {
-          "block": "cobblemon:yellow_apricorn_sapling",
-          "type": "minecraft:block_state_property"
+          "type": "minecraft:match_block",
+          "blocks": "cobblemon:yellow_apricorn_sapling"
         }
       },
       "trigger": "minecraft:placed_block"

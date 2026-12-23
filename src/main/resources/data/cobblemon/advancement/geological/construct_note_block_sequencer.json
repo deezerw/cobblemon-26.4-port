@@ -21,8 +21,8 @@
             "type": "minecraft:all_of",
             "terms": [
               {
-                "block": "minecraft:note_block",
-                "type": "minecraft:block_state_property"
+                "type": "minecraft:match_block",
+                "blocks": "minecraft:note_block"
               },
               {
                 "type": "minecraft:location_check",
@@ -47,8 +47,8 @@
             "type": "minecraft:all_of",
             "terms": [
               {
-                "block": "cobblemon:disc_shelf",
-                "type": "minecraft:block_state_property"
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:disc_shelf"
               },
               {
                 "type": "minecraft:location_check",

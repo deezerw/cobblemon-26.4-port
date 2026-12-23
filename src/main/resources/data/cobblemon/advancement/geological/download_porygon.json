@@ -20,8 +20,8 @@
           "type": "minecraft:all_of",
           "terms": [
             {
-              "type": "minecraft:block_state_property",
-              "block": "cobblemon:monitor"
+              "type": "minecraft:match_block",
+              "blocks": "cobblemon:monitor"
             },
             {
               "type": "minecraft:match_tool",
@@ -40,8 +40,8 @@
           "type": "minecraft:all_of",
           "terms": [
             {
-              "type": "minecraft:block_state_property",
-              "block": "cobblemon:monitor"
+              "type": "minecraft:match_block",
+              "blocks": "cobblemon:monitor"
             },
             {
               "type": "minecraft:match_tool",

@@ -27,8 +27,8 @@
                 }
               },
               {
-                "type": "minecraft:block_state_property",
-                "block": "cobblemon:saccharine_log_slathered"
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:saccharine_log_slathered"
               }
             ]
           }

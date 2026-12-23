@@ -90,12 +90,12 @@
                   "type": "minecraft:all_of",
                   "terms": [
                     {
-                      "type": "minecraft:block_state_property",
-                      "block": "cobblemon:campfire"
+                      "type": "minecraft:match_block",
+                      "blocks": "cobblemon:campfire"
                     },
                     {
-                      "type": "minecraft:block_state_property",
-                      "block": "cobblemon:soul_campfire"
+                      "type": "minecraft:match_block",
+                      "blocks": "cobblemon:soul_campfire"
                     }
                   ]
                 }
