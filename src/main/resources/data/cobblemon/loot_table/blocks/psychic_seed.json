@@ -10,11 +10,11 @@
         {
           "type": "minecraft:item",
           "condition": {
-            "block": "cobblemon:psychic_seed",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:psychic_seed",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "cobblemon:psychic_seed"
         }

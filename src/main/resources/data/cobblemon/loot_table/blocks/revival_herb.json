@@ -20,11 +20,11 @@
               "type": "minecraft:item",
               "name": "cobblemon:revival_herb",
               "condition": {
-                "block": "cobblemon:revival_herb",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:revival_herb",
+                "state": {
                   "age": "8"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -41,11 +41,11 @@
               "type": "minecraft:item",
               "name": "cobblemon:revival_herb",
               "condition": {
-                "block": "cobblemon:revival_herb",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:revival_herb",
+                "state": {
                   "age": "7"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -69,11 +69,11 @@
           "type": "minecraft:item",
           "name": "cobblemon:pep_up_flower",
           "condition": {
-            "block": "cobblemon:revival_herb",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:revival_herb",
+            "state": {
               "age": "8"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "modifier": [
             {
@@ -98,44 +98,44 @@
               "type": "minecraft:item",
               "name": "cobblemon:mental_herb",
               "condition": {
-                "block": "cobblemon:revival_herb",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:revival_herb",
+                "state": {
                   "mutation": "mental"
-                },
-                "type": "minecraft:block_state_property"
+                }
               }
             },
             {
               "type": "minecraft:item",
               "name": "cobblemon:mirror_herb",
               "condition": {
-                "block": "cobblemon:revival_herb",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:revival_herb",
+                "state": {
                   "mutation": "mirror"
-                },
-                "type": "minecraft:block_state_property"
+                }
               }
             },
             {
               "type": "minecraft:item",
               "name": "cobblemon:power_herb",
               "condition": {
-                "block": "cobblemon:revival_herb",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:revival_herb",
+                "state": {
                   "mutation": "power"
-                },
-                "type": "minecraft:block_state_property"
+                }
               }
             },
             {
               "type": "minecraft:item",
               "name": "cobblemon:white_herb",
               "condition": {
-                "block": "cobblemon:revival_herb",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:revival_herb",
+                "state": {
                   "mutation": "white"
-                },
-                "type": "minecraft:block_state_property"
+                }
               }
             }
           ]

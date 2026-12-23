@@ -29,11 +29,11 @@
             {
               "type": "minecraft:item",
               "condition": {
-                "block": "cobblemon:poison_gem_cluster",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:poison_gem_cluster",
+                "state": {
                   "stage": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -72,11 +72,11 @@
             {
               "type": "minecraft:item",
               "condition": {
-                "block": "cobblemon:poison_gem_cluster",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:poison_gem_cluster",
+                "state": {
                   "stage": "2"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -115,11 +115,11 @@
             {
               "type": "minecraft:item",
               "condition": {
-                "block": "cobblemon:poison_gem_cluster",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:poison_gem_cluster",
+                "state": {
                   "stage": "1"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {

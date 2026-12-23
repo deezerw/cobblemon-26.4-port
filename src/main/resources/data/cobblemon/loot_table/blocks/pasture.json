@@ -9,11 +9,11 @@
           "type": "minecraft:item",
           "name": "cobblemon:pasture",
           "condition": {
-            "block": "cobblemon:pasture",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:pasture",
+            "state": {
               "part": "bottom"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         }
       ],

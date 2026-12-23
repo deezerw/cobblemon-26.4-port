@@ -10,11 +10,11 @@
           "modifier": [
             {
               "condition": {
-                "block": "cobblemon:smooth_sky_tumblestone_slab",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:smooth_sky_tumblestone_slab",
+                "state": {
                   "type": "double"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2.0,
               "add": false,

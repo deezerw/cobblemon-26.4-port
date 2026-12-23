@@ -10,11 +10,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:x_defence",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:x_defence",
+                "state": {
                   "amount": "2"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2.0,
               "type": "minecraft:set_count"
@@ -22,11 +22,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:x_defence",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:x_defence",
+                "state": {
                   "amount": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 3.0,
               "type": "minecraft:set_count"
@@ -34,11 +34,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:x_defence",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:x_defence",
+                "state": {
                   "amount": "4"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 4.0,
               "type": "minecraft:set_count"

@@ -17,11 +17,11 @@
             "type": "minecraft:survives_explosion"
           },
           {
-            "block": "cobblemon:healing_machine",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:healing_machine",
+            "state": {
               "natural": "false"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         ]
       }
@@ -46,11 +46,11 @@
         }
       ],
       "condition": {
-        "block": "cobblemon:healing_machine",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "cobblemon:healing_machine",
+        "state": {
           "natural": "true"
-        },
-        "type": "minecraft:block_state_property"
+        }
       }
     }
   ]

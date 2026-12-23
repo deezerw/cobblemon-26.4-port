@@ -7,11 +7,11 @@
         "type": "minecraft:all_of",
         "terms": [
           {
-            "block": "cobblemon:voltaconia",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:voltaconia",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           {
             "offsetY": 1,
@@ -36,13 +36,12 @@
               "condition": {
                 "terms": [
                   {
-                    "condition": "minecraft:match_tool",
                     "predicate": {
                       "items": "minecraft:shears"
-                    }
+                    },
+                    "type": "minecraft:match_tool"
                   },
                   {
-                    "condition": "minecraft:match_tool",
                     "predicate": {
                       "predicates": {
                         "minecraft:enchantments": [
@@ -54,7 +53,8 @@
                           }
                         ]
                       }
-                    }
+                    },
+                    "type": "minecraft:match_tool"
                   }
                 ],
                 "type": "minecraft:any_of"
@@ -117,11 +117,11 @@
         "type": "minecraft:all_of",
         "terms": [
           {
-            "block": "cobblemon:voltaconia",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:voltaconia",
+            "state": {
               "half": "upper"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           {
             "offsetY": -1,
@@ -146,13 +146,12 @@
               "condition": {
                 "terms": [
                   {
-                    "condition": "minecraft:match_tool",
                     "predicate": {
                       "items": "minecraft:shears"
-                    }
+                    },
+                    "type": "minecraft:match_tool"
                   },
                   {
-                    "condition": "minecraft:match_tool",
                     "predicate": {
                       "predicates": {
                         "minecraft:enchantments": [
@@ -164,7 +163,8 @@
                           }
                         ]
                       }
-                    }
+                    },
+                    "type": "minecraft:match_tool"
                   }
                 ],
                 "type": "minecraft:any_of"

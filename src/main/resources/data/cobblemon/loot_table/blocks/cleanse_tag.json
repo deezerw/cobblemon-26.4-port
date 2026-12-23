@@ -10,11 +10,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:cleanse_tag",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:cleanse_tag",
+                "state": {
                   "amount": "2"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2.0,
               "type": "minecraft:set_count"
@@ -22,11 +22,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:cleanse_tag",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:cleanse_tag",
+                "state": {
                   "amount": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 3.0,
               "type": "minecraft:set_count"
@@ -34,11 +34,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:cleanse_tag",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:cleanse_tag",
+                "state": {
                   "amount": "4"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 4.0,
               "type": "minecraft:set_count"
@@ -46,11 +46,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:cleanse_tag",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:cleanse_tag",
+                "state": {
                   "amount": "5"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 5.0,
               "type": "minecraft:set_count"
@@ -58,11 +58,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:cleanse_tag",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:cleanse_tag",
+                "state": {
                   "amount": "6"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 6.0,
               "type": "minecraft:set_count"
@@ -70,11 +70,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:cleanse_tag",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:cleanse_tag",
+                "state": {
                   "amount": "7"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 7.0,
               "type": "minecraft:set_count"
@@ -82,11 +82,11 @@
             {
               "add": false,
               "condition": {
-                "block": "cobblemon:cleanse_tag",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:cleanse_tag",
+                "state": {
                   "amount": "8"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 8.0,
               "type": "minecraft:set_count"

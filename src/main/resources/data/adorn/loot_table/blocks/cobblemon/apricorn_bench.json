@@ -16,10 +16,10 @@
   ],
   "fabric:load_conditions": [
     {
-      "condition": "fabric:all_mods_loaded",
       "values": [
         "adorn"
-      ]
+      ],
+      "type": "fabric:all_mods_loaded"
     }
   ],
   "neoforge:conditions": [

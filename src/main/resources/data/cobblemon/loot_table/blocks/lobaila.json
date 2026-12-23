@@ -10,11 +10,11 @@
         {
           "type": "minecraft:item",
           "condition": {
-            "block": "cobblemon:lobaila",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:lobaila",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "cobblemon:lobaila"
         }

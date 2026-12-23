@@ -8,11 +8,11 @@
           "type": "minecraft:item",
           "name": "cobblemon:pink_apricorn",
           "condition": {
-            "block": "cobblemon:pink_apricorn",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:pink_apricorn",
+            "state": {
               "age": "3"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         }
       ]
@@ -27,11 +27,11 @@
             "type": "minecraft:all_of",
             "terms": [
               {
-                "block": "cobblemon:pink_apricorn",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:pink_apricorn",
+                "state": {
                   "age": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               {
                 "chance": 0.1,

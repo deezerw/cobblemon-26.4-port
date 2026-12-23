@@ -53,11 +53,11 @@
             }
           ],
           "condition": {
-            "block": "cobblemon:white_mint",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:white_mint",
+            "state": {
               "age": "7"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         }
       ],
@@ -77,11 +77,11 @@
             "type": "minecraft:all_of",
             "terms": [
               {
-                "block": "cobblemon:white_mint",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:white_mint",
+                "state": {
                   "age": "7"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               {
                 "predicate": {
@@ -116,11 +116,11 @@
             "type": "minecraft:all_of",
             "terms": [
               {
-                "block": "cobblemon:white_mint",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:white_mint",
+                "state": {
                   "age": "7"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               {
                 "predicate": {
@@ -154,11 +154,11 @@
           "type": "minecraft:item",
           "name": "cobblemon:white_mint_leaf",
           "condition": {
-            "block": "cobblemon:white_mint",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:white_mint",
+            "state": {
               "age": "7"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         }
       ]
@@ -170,11 +170,11 @@
           "type": "minecraft:item",
           "name": "cobblemon:white_mint_leaf",
           "condition": {
-            "block": "cobblemon:white_mint",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:white_mint",
+            "state": {
               "age": "7"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         }
       ],

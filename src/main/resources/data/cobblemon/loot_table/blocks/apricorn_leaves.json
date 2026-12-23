@@ -12,13 +12,12 @@
               "condition": {
                 "terms": [
                   {
-                    "condition": "minecraft:match_tool",
                     "predicate": {
                       "items": "minecraft:shears"
-                    }
+                    },
+                    "type": "minecraft:match_tool"
                   },
                   {
-                    "condition": "minecraft:match_tool",
                     "predicate": {
                       "predicates": {
                         "minecraft:enchantments": [
@@ -30,7 +29,8 @@
                           }
                         ]
                       }
-                    }
+                    },
+                    "type": "minecraft:match_tool"
                   }
                 ],
                 "type": "minecraft:any_of"
@@ -46,16 +46,14 @@
       "bonus_rolls": 0.0,
       "condition": {
         "term": {
-          "condition": "minecraft:any_of",
           "terms": [
             {
-              "condition": "minecraft:match_tool",
               "predicate": {
                 "items": "minecraft:shears"
-              }
+              },
+              "type": "minecraft:match_tool"
             },
             {
-              "condition": "minecraft:match_tool",
               "predicate": {
                 "predicates": {
                   "minecraft:enchantments": [
@@ -67,9 +65,11 @@
                     }
                   ]
                 }
-              }
+              },
+              "type": "minecraft:match_tool"
             }
-          ]
+          ],
+          "type": "minecraft:any_of"
         },
         "type": "minecraft:inverted"
       },

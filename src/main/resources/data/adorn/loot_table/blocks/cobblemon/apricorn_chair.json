@@ -8,11 +8,11 @@
           "type": "minecraft:item",
           "name": "adorn:cobblemon/apricorn_chair",
           "condition": {
-            "block": "adorn:cobblemon/apricorn_chair",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "adorn:cobblemon/apricorn_chair",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         }
       ],
@@ -23,10 +23,10 @@
   ],
   "fabric:load_conditions": [
     {
-      "condition": "fabric:all_mods_loaded",
       "values": [
         "adorn"
-      ]
+      ],
+      "type": "fabric:all_mods_loaded"
     }
   ],
   "neoforge:conditions": [

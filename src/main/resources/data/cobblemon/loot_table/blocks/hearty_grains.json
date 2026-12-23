@@ -4,11 +4,11 @@
     {
       "bonus_rolls": 0,
       "condition": {
-        "block": "cobblemon:hearty_grains",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "cobblemon:hearty_grains",
+        "state": {
           "half": "lower"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -21,12 +21,12 @@
     {
       "bonus_rolls": 0,
       "condition": {
-        "block": "cobblemon:hearty_grains",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "cobblemon:hearty_grains",
+        "state": {
           "half": "upper",
           "age": "6"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

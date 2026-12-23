@@ -18,22 +18,22 @@
             }
           ],
           "condition": {
-            "block": "cobblemon:relic_coin_sack",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:relic_coin_sack",
+            "state": {
               "natural": "true"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         },
         {
           "type": "minecraft:item",
           "name": "cobblemon:relic_coin_sack",
           "condition": {
-            "block": "cobblemon:relic_coin_sack",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:relic_coin_sack",
+            "state": {
               "natural": "false"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         }
       ]

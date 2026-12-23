@@ -9,11 +9,11 @@
     {
       "bonus_rolls": 0.0,
       "condition": {
-        "block": "cobblemon:galarica_nut_bush",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "cobblemon:galarica_nut_bush",
+        "state": {
           "age": "3"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -45,11 +45,11 @@
     {
       "bonus_rolls": 0.0,
       "condition": {
-        "block": "cobblemon:galarica_nut_bush",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "cobblemon:galarica_nut_bush",
+        "state": {
           "age": "2"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

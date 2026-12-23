@@ -8,11 +8,11 @@
         {
           "type": "minecraft:item",
           "condition": {
-            "block": "cobblemon:apricorn_door",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:apricorn_door",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "cobblemon:apricorn_door"
         }

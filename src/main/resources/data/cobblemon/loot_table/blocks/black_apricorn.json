@@ -8,11 +8,11 @@
           "type": "minecraft:item",
           "name": "cobblemon:black_apricorn",
           "condition": {
-            "block": "cobblemon:black_apricorn",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:black_apricorn",
+            "state": {
               "age": "3"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         }
       ]
@@ -27,11 +27,11 @@
             "type": "minecraft:all_of",
             "terms": [
               {
-                "block": "cobblemon:black_apricorn",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:black_apricorn",
+                "state": {
                   "age": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               {
                 "chance": 0.1,

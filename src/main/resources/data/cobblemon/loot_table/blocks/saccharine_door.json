@@ -8,11 +8,11 @@
         {
           "type": "minecraft:item",
           "condition": {
-            "block": "cobblemon:saccharine_door",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:saccharine_door",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "cobblemon:saccharine_door"
         }

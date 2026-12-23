@@ -19,11 +19,11 @@
     {
       "bonus_rolls": 0.0,
       "condition": {
-        "block": "cobblemon:medicinal_leek",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "cobblemon:medicinal_leek",
+        "state": {
           "age": "3"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

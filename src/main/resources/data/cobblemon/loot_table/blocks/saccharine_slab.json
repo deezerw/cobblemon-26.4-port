@@ -10,11 +10,11 @@
           "modifier": [
             {
               "condition": {
-                "block": "cobblemon:saccharine_slab",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:saccharine_slab",
+                "state": {
                   "type": "double"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2.0,
               "add": false,

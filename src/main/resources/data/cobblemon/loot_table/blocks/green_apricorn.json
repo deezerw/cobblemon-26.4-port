@@ -8,11 +8,11 @@
           "type": "minecraft:item",
           "name": "cobblemon:green_apricorn",
           "condition": {
-            "block": "cobblemon:green_apricorn",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "cobblemon:green_apricorn",
+            "state": {
               "age": "3"
-            },
-            "type": "minecraft:block_state_property"
+            }
           }
         }
       ]
@@ -27,11 +27,11 @@
             "type": "minecraft:all_of",
             "terms": [
               {
-                "block": "cobblemon:green_apricorn",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "cobblemon:green_apricorn",
+                "state": {
                   "age": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               {
                 "chance": 0.1,
