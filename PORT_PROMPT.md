@@ -52,3 +52,9 @@ and the feature list below is checked off.
 - Tick (03:4x): DispenseItemBehavior -> DispenseBehavior (26.x name); BlockPos.bottomCenter shim added. 2253 errors.
 - Tick (03:5x): KeyEvent.scancode -> keycode(); Minecraft.screen -> minecraft.gui.screen() (26.4 moved the accessor to Gui). 2218 errors.
   Remaining: MultiBufferSource 99 + getBuffer 31 (rendering), SingletonArgumentInfo 15, FeaturePlaceContext 12, BlockStateConfiguration 12 (worldgen redesign).
+- Tick (04:0x): SoundEvent -> Holder.direct(...) at 53 UI sound call sites (scratch wrapholder.py). 2165 errors.
+  Findings for the next ticks (these are redesigns, not renames, do not batch-rename):
+  - Command argument types: SingletonArgumentInfo/ArgumentTypeInfo gone; 26.4 uses SerializableArgument + SerializableArgumentTypes.bootstrap. Affects Cobblemon.kt:598-603 and CobblemonImplementation.registerCommandArgument.
+  - Block entity NBT: ContainerHelper.load/saveAllItems now take ValueInput/ValueOutput, not HolderLookup.Provider (~10 errors, CampfireBlockEntity, DiscShelfBlockEntity).
+  - Worldgen: FeaturePlaceContext, BlockStateConfiguration, ConfiguredFeature, PlacementModifierType, NoneFeatureConfiguration are not in the 26.4 jar at those names.
+  - Rendering: 255 'extractRenderState' arg-count errors, 47 'extractWidgetRenderState', MultiBufferSource 99, getBuffer 31; needs the submit/RenderState pipeline.
