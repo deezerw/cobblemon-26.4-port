@@ -24,7 +24,7 @@ class GrabbedStorageSlot(
     override fun extractContents(graphics: GuiGraphicsExtractor) =
         extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         renderSlot(context = context, posX = mouseX - (width / 2), posY = mouseY - (height / 2), partialTicks = delta)
     }
 

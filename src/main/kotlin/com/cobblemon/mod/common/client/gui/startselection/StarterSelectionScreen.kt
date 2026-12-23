@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.startselection
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import net.minecraft.core.Holder
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonNetwork
@@ -374,7 +375,7 @@ class StarterSelectionScreen(private val categories: List<RenderableStarterCateg
         val scanCode = event.keycode()
         val modifiers = event.modifiers()
         if (minecraft?.options?.keyInventory?.matches(event) == true || SummaryBinding.matches(event)) {
-            Minecraft.getInstance().setScreenAndShow(null)
+            ScreenCompat.clearScreen(Minecraft.getInstance())
             return true
         }
 

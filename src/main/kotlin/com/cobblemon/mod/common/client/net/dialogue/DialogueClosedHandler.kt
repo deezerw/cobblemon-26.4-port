@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.net.dialogue
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import com.cobblemon.mod.common.api.net.ClientNetworkPacketHandler
 import com.cobblemon.mod.common.client.gui.dialogue.DialogueScreen
 import com.cobblemon.mod.common.net.messages.client.dialogue.DialogueClosedPacket
@@ -17,7 +18,7 @@ object DialogueClosedHandler : ClientNetworkPacketHandler<DialogueClosedPacket> 
     override fun handle(packet: DialogueClosedPacket, client: Minecraft) {
         val currentScreen = client.screen() as? DialogueScreen ?: return
         if (packet.dialogueId == null || currentScreen.dialogueId == packet.dialogueId) {
-            client.setScreenAndShow(null)
+            ScreenCompat.clearScreen(client)
         }
     }
 }

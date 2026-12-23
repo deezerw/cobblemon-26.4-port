@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.npc
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import com.cobblemon.mod.common.api.gui.blitk
 import com.cobblemon.mod.common.api.text.text
 import com.cobblemon.mod.common.client.gui.CobblemonRenderable
@@ -81,7 +82,7 @@ class NPCEditorScreen(
                 alignRight = true
             ) {
                 SaveNPCPacket(npcId, dto).sendToServer()
-                this.minecraft!!.setScreenAndShow(null)
+                ScreenCompat.clearScreen(this.minecraft!!)
             }
         )
 

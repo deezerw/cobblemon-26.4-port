@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.habitat
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import com.cobblemon.mod.common.api.habitats.HabitatPhaseOrder
 import com.cobblemon.mod.common.api.gui.legacyTextColour
 import com.cobblemon.mod.common.api.habitats.HabitatPool
@@ -499,7 +500,7 @@ class HabitatEditGUI(
             blockPos = blockPos,
             settings = habitatSettingsDTO
         ).sendToServer()
-        Minecraft.getInstance().setScreenAndShow(null)
+        ScreenCompat.clearScreen(Minecraft.getInstance())
     }
 
     private fun updateScrollBounds(contentBottomAtZeroOffset: Int) {

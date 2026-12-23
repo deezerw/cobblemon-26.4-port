@@ -30,7 +30,7 @@ class PokeNavFillerButton(
     override fun extractContents(graphics: GuiGraphicsExtractor) =
         extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractContents(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractContents(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         this.applyBlitk(context.pose(), pMouseX, pMouseY, pPartialTicks)
         context.pose().pushPose()
     }

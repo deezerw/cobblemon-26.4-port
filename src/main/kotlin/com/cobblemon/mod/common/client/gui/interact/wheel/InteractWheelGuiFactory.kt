@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.interact.wheel
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import com.cobblemon.mod.common.CobblemonNetwork
 import com.cobblemon.mod.common.api.events.CobblemonEvents
 import com.cobblemon.mod.common.api.events.pokemon.interaction.PokemonInteractionGUICreationEvent
@@ -186,5 +187,5 @@ private fun getLangKey(status: PlayerInteractOptionsPacket.OptionStatus) : Strin
 }
 
 private fun closeGUI() {
-    Minecraft.getInstance().setScreenAndShow(null)
+    ScreenCompat.clearScreen(Minecraft.getInstance())
 }

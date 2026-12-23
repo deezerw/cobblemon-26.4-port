@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.summary
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonItems
 import com.cobblemon.mod.common.CobblemonNetwork.sendToServer
@@ -268,7 +269,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
                 } else {
                     saveActiveMark()
                     saveMarkings()
-                    Minecraft.getInstance().setScreenAndShow(null)
+                    ScreenCompat.clearScreen(Minecraft.getInstance())
                 }
             }
         )
@@ -717,7 +718,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
         if ( !nicknameSelected && (isInventoryKeyPressed(minecraft, keyCode, scanCode) || SummaryBinding.matches(event)) ){
             saveActiveMark()
             saveMarkings()
-            Minecraft.getInstance().setScreenAndShow(null)
+            ScreenCompat.clearScreen(Minecraft.getInstance())
             return true
         }
 

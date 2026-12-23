@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.trade
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonNetwork
 import com.cobblemon.mod.common.CobblemonSounds
@@ -175,7 +176,7 @@ class TradeGUI(
             ExitButton(pX = x + 265, pY = y + 6) {
                 playSound(CobblemonSounds.GUI_CLICK)
                 onClose()
-                Minecraft.getInstance().setScreenAndShow(null)
+                ScreenCompat.clearScreen(Minecraft.getInstance())
             }
         )
 
@@ -459,7 +460,7 @@ class TradeGUI(
         if (minecraft?.options?.keyInventory?.matches(event) == true) {
             CancelTradePacket().sendToServer()
             cancelTradeSound()
-            Minecraft.getInstance().setScreenAndShow(null)
+            ScreenCompat.clearScreen(Minecraft.getInstance())
             return true
         }
 

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.pokenav
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import com.cobblemon.mod.common.client.onPress
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.gui.blitk
@@ -90,7 +91,7 @@ class PokeNav : Screen(Component.translatable("cobblemon.ui.pokenav.title")), Co
         val pScanCode = event.keycode()
         val pModifiers = event.modifiers()
         if (isInventoryKeyPressed(minecraft, pKeyCode, pScanCode)) {
-            Minecraft.getInstance().setScreenAndShow(null)
+            ScreenCompat.clearScreen(Minecraft.getInstance())
             return true
         }
 
@@ -120,7 +121,7 @@ class PokeNav : Screen(Component.translatable("cobblemon.ui.pokenav.title")), Co
         val pScanCode = event.keycode()
         val pModifiers = event.modifiers()
         if ((pKeyCode == PokeNavigatorBinding.boundKey().value || pKeyCode == InputConstants.KEY_LSHIFT || pKeyCode == InputConstants.KEY_RSHIFT) && aboutToClose) {
-            Minecraft.getInstance().setScreenAndShow(null) // So we only close if the Key was released
+            ScreenCompat.clearScreen(Minecraft.getInstance()) // So we only close if the Key was released
         }
         return super.keyReleased(event)
     }
@@ -349,13 +350,13 @@ class PokeNav : Screen(Component.translatable("cobblemon.ui.pokenav.title")), Co
         try {
             Summary.open(CobblemonClient.storage.party.slots, true, CobblemonClient.storage.selectedSlot)
         } catch (e: Exception) {
-            Minecraft.getInstance().setScreenAndShow(null)
+            ScreenCompat.clearScreen(Minecraft.getInstance())
             Cobblemon.LOGGER.debug("Failed to open the summary from the PokeNav screen", e)
         }
     }
 
     private fun onPressExit(button: Button) {
-        Minecraft.getInstance().setScreenAndShow(null)
+        ScreenCompat.clearScreen(Minecraft.getInstance())
     }
 
 }

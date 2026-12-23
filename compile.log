@@ -268,37 +268,22 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:238:9 Unresolved reference 'addRenderableOnly'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:242:9 Unresolved reference 'addRenderableOnly'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:243:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueBox.kt:138:9 'extractWidgetRenderState' hides member of supertype 'ScrollingWidget' and needs an 'override' modifier.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueBox.kt:138:5 'extractWidgetRenderState' in 'DialogueBox' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:25:18 Unresolved reference 'glfw'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:105:64 Unresolved reference 'GLFW'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:105:98 Unresolved reference 'GLFW'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatEditGUI.kt:502:50 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleConfigureGUI.kt:457:50 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/InteractWheelGuiFactory.kt:189:46 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:51:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:84:51 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/GrabbedStorageSlot.kt:27:9 'extractContents' hides member of supertype 'StorageSlot' and needs an 'override' modifier.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:718:50 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:775:54 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:52:9 Unresolved reference 'addRenderableOnly'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/GrabbedStorageSlot.kt:27:5 'extractContents' in 'StorageSlot' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:90:58 Function invocation 'isHoveredOrFocused()' expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:176:13 Function invocation 'isHoveredOrFocused()' expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:228:5 'isHoveredOrFocused' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/WallpapersScrollingWidget.kt:67:9 'extractWidgetRenderState' hides member of supertype 'ScrollingWidget' and needs an 'override' modifier.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/AbilitiesWidget.kt:63:9 'extractWidgetRenderState' hides member of supertype 'InfoTextScrollWidget' and needs an 'override' modifier.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/DescriptionWidget.kt:29:9 'extractWidgetRenderState' hides member of supertype 'InfoTextScrollWidget' and needs an 'override' modifier.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/DropsScrollingWidget.kt:91:9 'extractWidgetRenderState' hides member of supertype 'ScrollingWidget' and needs an 'override' modifier.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:51:9 'extractWidgetRenderState' hides member of supertype 'ScrollingWidget' and needs an 'override' modifier.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:93:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:123:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:352:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:358:50 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavFillerButton.kt:33:9 'extractContents' hides member of supertype 'PokeNavImageButton' and needs an 'override' modifier.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/StarterSelectionScreen.kt:377:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:271:62 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:720:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/EvolutionSelectScreen.kt:70:9 'extractWidgetRenderState' hides member of supertype 'SummaryScrollList' and needs an 'override' modifier.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/WallpapersScrollingWidget.kt:67:5 'extractWidgetRenderState' in 'WallpapersScrollingWidget' is final and cannot be overridden.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/DropsScrollingWidget.kt:91:5 'extractWidgetRenderState' in 'DropsScrollingWidget' is final and cannot be overridden.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:51:5 'extractWidgetRenderState' in 'InfoTextScrollWidget' is final and cannot be overridden.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavFillerButton.kt:33:5 'extractContents' in 'PokeNavImageButton' is final and cannot be overridden.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/EvolutionSelectScreen.kt:70:5 'extractWidgetRenderState' in 'EvolutionSelectScreen' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/stats/StatWidget.kt:39:34 Unresolved reference 'Tesselator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/MovesScrollingWidget.kt:88:9 'extractWidgetRenderState' hides member of supertype 'ScrollingWidget' and needs an 'override' modifier.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/MovesScrollingWidget.kt:88:5 'extractWidgetRenderState' in 'MovesScrollingWidget' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:460:17 'val' cannot be reassigned.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:474:17 'val' cannot be reassigned.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1284:5 'extractLabels' overrides nothing. Potential signatures for overriding:
@@ -311,10 +296,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMPartySlotWidget.kt:82:5 'extractContents' overrides nothing. Potential signatures for overriding:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:178:58 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:462:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueClosedHandler.kt:18:36 Unresolved reference 'screen' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueClosedHandler.kt:20:37 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueClosedHandler.kt:19:36 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueOpenedHandler.kt:18:36 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/npc/CloseNPCEditorHandler.kt:18:29 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/pasture/ClosePastureHandler.kt:25:20 Unresolved reference 'screen' on receiver of type 'Minecraft'.

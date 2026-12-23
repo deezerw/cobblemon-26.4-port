@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.pc
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
@@ -715,7 +716,7 @@ class PCGUI(
 
     fun closeNormally(unlink: Boolean = true) {
         if (!silent) playSound(CobblemonSounds.PC_OFF)
-        Minecraft.getInstance().setScreenAndShow(null)
+        ScreenCompat.clearScreen(Minecraft.getInstance())
         if (unlink) {
             UnlinkPlayerFromPCPacket().sendToServer()
         }
@@ -772,7 +773,7 @@ class PCGUI(
             saveMarkings(isPreviewInParty ?: false)
             if (!silent) playSound(CobblemonSounds.PC_OFF)
             UnlinkPlayerFromPCPacket().sendToServer()
-            Minecraft.getInstance().setScreenAndShow(null)
+            ScreenCompat.clearScreen(Minecraft.getInstance())
             return true
         }
 
