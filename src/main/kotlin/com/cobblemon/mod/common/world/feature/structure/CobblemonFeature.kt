@@ -8,6 +8,11 @@
 
 package com.cobblemon.mod.common.world.feature.structure
 
+import com.cobblemon.mod.common.world.feature.ConfiguredCobblemonFeature
+import com.cobblemon.mod.common.world.feature.FeaturePlaceContext
+
+import com.mojang.serialization.MapCodec
+
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Vec3i
 import net.minecraft.util.RandomSource
@@ -15,14 +20,18 @@ import net.minecraft.world.level.WorldGenLevel
 import net.minecraft.world.level.block.Mirror
 import net.minecraft.world.level.block.Rotation
 import net.minecraft.world.level.levelgen.feature.Feature
-import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructurePlaceSettings
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorList
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplateManager
 
-class CobblemonFeature : Feature<CobblemonFeatureConfiguration>(CobblemonFeatureConfiguration.CODEC) {
-    override fun place(context: FeaturePlaceContext<CobblemonFeatureConfiguration>): Boolean {
+class CobblemonFeature(config: CobblemonFeatureConfiguration) : ConfiguredCobblemonFeature<CobblemonFeatureConfiguration>(config) {
+    companion object {
+        val CODEC: MapCodec<out Feature> = CobblemonFeatureConfiguration.MAP_CODEC.xmap({ CobblemonFeature(it) }, { it.config })
+    }
+    override fun codec(): MapCodec<out Feature> = CODEC
+
+    override fun placeWith(context: FeaturePlaceContext<CobblemonFeatureConfiguration>): Boolean {
         val randomSource: RandomSource = context.random()
         val worldGenLevel: WorldGenLevel = context.level()
         val blockPos: BlockPos = context.origin()

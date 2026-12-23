@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.world.placementmodifier
 
+import java.util.function.Consumer
+import net.minecraft.util.InclusiveRange
 import com.cobblemon.mod.common.util.minBuildHeight
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.PrimitiveCodec
@@ -27,7 +29,7 @@ import java.util.stream.Stream
  * @author Hiroku
  * @since June 4th, 2023
  */
-class BeneathHeightmapPlacementModifier(val heightmap: Heightmap.Types, val offset: Int, val reach: Int?) : PlacementModifier() {
+class BeneathHeightmapPlacementModifier(val heightmap: Heightmap.Types, val offset: Int, val reach: Int?) : PlacementModifier {
     companion object {
         val MODIFIER_CODEC: MapCodec<BeneathHeightmapPlacementModifier> = RecordCodecBuilder.mapCodec { instance ->
             instance
@@ -46,9 +48,15 @@ class BeneathHeightmapPlacementModifier(val heightmap: Heightmap.Types, val offs
         }
     }
 
-    override fun type() = CobblemonPlacementModifierTypes.BENEATH_HEIGHTMAP
+    override fun codec(): MapCodec<out PlacementModifier> = CobblemonPlacementModifierTypes.BENEATH_HEIGHTMAP
 
-    override fun getPositions(context: PlacementContext, random: RandomSource, pos: BlockPos): Stream<BlockPos> {
+    override fun modify(context: PlacementContext, random: RandomSource, pos: BlockPos, consumer: Consumer<BlockPos>) {
+        getPositions(context, random, pos).forEach(consumer)
+    }
+
+    override fun modifyXzDomain(domain: InclusiveRange<Int>): InclusiveRange<Int> = domain
+
+    fun getPositions(context: PlacementContext, random: RandomSource, pos: BlockPos): Stream<BlockPos> {
         var z: Int
         val x = pos.x
         val topY = context.getHeight(heightmap, x, pos.z.also { z = it }) + offset

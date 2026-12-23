@@ -320,7 +320,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:16:9 Argument type mismatch: actual type is 'String', but 'WeightedList<ResourceKey<Feature>>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:17:9 Argument type mismatch: actual type is 'Optional<uninferred T (of fun <T : Any!> empty) & Any>', but 'WeightedList<ResourceKey<Feature>>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:17:18 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:18:9 Argument type mismatch: actual type is 'Optional<ResourceKey<??? (Unresolved qualified name: ConfiguredFeature)*>>', but 'WeightedList<ResourceKey<Feature>>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:18:9 Argument type mismatch: actual type is 'Optional<ResourceKey<Feature>>', but 'WeightedList<ResourceKey<Feature>>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:19:9 Argument type mismatch: actual type is 'Optional<uninferred T (of fun <T : Any!> empty) & Any>', but 'ResourceKey<Feature>?' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:19:18 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:108:22 Cannot infer type for type parameter 'T1'. Specify it explicitly.
@@ -739,208 +739,21 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/u
 fun <T : Any> coApply(p0: DynamicOps<T>, p1: A, p2: DataResult<T>): DataResult<T>
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/internal/PokemonP2.kt:100:21 'coApply' overrides nothing. Potential signatures for overriding:
 fun <T : Any> coApply(p0: DynamicOps<T>, p1: ItemStack, p2: DataResult<T>): DataResult<T>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:30:51 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:32:51 Unresolved reference 'configurations'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:35:36 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:35:37 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:35:62 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:37:33 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:37:53 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:38:52 Unresolved reference 'level'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:40:30 Unresolved reference 'origin'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:56:24 Unresolved reference 'nextFloat'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:167:37 Unresolved reference 'config'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ApricornTreeFeature.kt:171:62 Unresolved reference 'nextInt'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:25:51 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:26:51 Unresolved reference 'configurations'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:27:51 Unresolved reference 'configurations'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:32:34 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:32:35 Unresolved reference 'NoneFeatureConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:32:61 Unresolved reference 'NoneFeatureConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:33:33 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:33:53 Unresolved reference 'NoneFeatureConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:34:52 Unresolved reference 'level'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:36:30 Unresolved reference 'origin'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:52:47 Unresolved reference 'simple'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:58:13 Unresolved reference 'SIMPLE_BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:59:13 Unresolved reference 'SimpleBlockConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:62:11 Unresolved reference 'value'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:63:33 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:88:11 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:91:69 Unresolved reference 'chunkGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:94:65 Unresolved reference 'below'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:96:52 Unresolved reference 'below'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:98:48 Unresolved reference 'above'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonConfiguredFeatures.kt:14:51 Unresolved reference 'ConfiguredFeature'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonConfiguredFeatures.kt:51:45 Unresolved reference 'ConfiguredFeature'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonConfiguredFeatures.kt:51:84 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonConfiguredFeatures.kt:51:102 Unresolved reference 'CONFIGURED_FEATURE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:19:61 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:19:95 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:19:109 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:21:28 Type of 'val registry: Registry<??? (Wrong number of type arguments)>' is not a subtype of overridden property 'val registry: Registry<??? (Wrong number of type arguments)>' defined in 'com.cobblemon.mod.common.world.feature.CobblemonFeatures'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:21:44 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:21:69 Unresolved reference 'FEATURE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:22:31 Type of 'val resourceKey: ResourceKey<Registry<??? (Wrong number of type arguments)>>' is not a subtype of overridden property 'val resourceKey: ResourceKey<Registry<??? (Wrong number of type arguments)>>' defined in 'com.cobblemon.mod.common.world.feature.CobblemonFeatures'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:22:59 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:25:33 None of the following candidates is applicable:
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:27:35 None of the following candidates is applicable:
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:29:24 None of the following candidates is applicable:
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:31:31 None of the following candidates is applicable:
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:33:29 None of the following candidates is applicable:
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/CobblemonFeatures.kt:35:28 None of the following candidates is applicable:
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Wrong number of type arguments)> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:17:51 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:18:51 Unresolved reference 'configurations'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:20:33 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:20:34 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:20:59 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:22:33 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:22:53 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:23:29 Unresolved reference 'level'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:24:32 Unresolved reference 'origin'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:25:34 Unresolved reference 'config'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:38:86 Unresolved reference 'nextIntBetweenInclusive'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/MintBlockFeature.kt:40:90 Unresolved reference 'nextIntBetweenInclusive'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:33:51 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:35:51 Unresolved reference 'configurations'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:38:38 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:38:39 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:38:64 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:40:33 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:40:53 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:41:52 Unresolved reference 'level'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:43:30 Unresolved reference 'origin'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:59:24 Unresolved reference 'nextFloat'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:69:38 Unresolved reference 'nextBoolean'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:127:20 Unresolved reference 'nextBoolean'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:224:23 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:224:59 Unresolved reference 'BEEHIVE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:21:51 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:22:51 Unresolved reference 'configurations'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:24:31 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:24:32 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:24:57 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:25:33 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:25:53 Unresolved reference 'BlockStateConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:26:37 Unresolved reference 'level'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:28:30 Unresolved reference 'origin'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:40:50 Unresolved reference 'nextInt'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/TypeGemFeature.kt:42:54 Unresolved reference 'nextInt'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:56:47 Unresolved reference 'simple'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:62:13 Unresolved reference 'SIMPLE_BLOCK'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:63:13 Unresolved reference 'SimpleBlockConfiguration'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:66:11 Unresolved reference 'value'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:226:23 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:226:59 Unresolved reference 'BEEHIVE'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ore/CobblemonOreConfiguredFeatures.kt:14:51 Unresolved reference 'ConfiguredFeature'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ore/CobblemonOreConfiguredFeatures.kt:44:45 Unresolved reference 'ConfiguredFeature'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:18:51 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:24:33 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:25:33 Unresolved reference 'FeaturePlaceContext'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:27:52 Unresolved reference 'level'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:28:42 Unresolved reference 'origin'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:30:53 Unresolved reference 'config'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:33:93 Unresolved reference 'structureManager' on receiver of type 'MinecraftServer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:35:38 Unresolved reference 'getOrCreate' on receiver of type 'StructureTemplateManager'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:35:50 Cannot infer type for type parameter 'V'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeatureConfiguration.kt:15:51 Unresolved reference 'configurations'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeatureConfiguration.kt:22:5 Unresolved reference 'FeatureConfiguration'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/BeneathHeightmapPlacementModifier.kt:30:1 Class 'BeneathHeightmapPlacementModifier' is not abstract and does not implement abstract members:
-fun modify(context: PlacementContext, random: RandomSource, origin: BlockPos, output: Consumer<BlockPos>): Unit
-fun modifyXzDomain(inputDomain: InclusiveRange<Int>): InclusiveRange<Int>
-fun codec(): MapCodec<out PlacementModifier>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/BeneathHeightmapPlacementModifier.kt:30:126 This type does not have a constructor.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/BeneathHeightmapPlacementModifier.kt:49:5 'type' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/BeneathHeightmapPlacementModifier.kt:51:5 'getPositions' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:42:93 Unresolved reference 'structureManager' on receiver of type 'MinecraftServer'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:44:38 Unresolved reference 'getOrCreate' on receiver of type 'StructureTemplateManager'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/CobblemonPlacementModifiers.kt:16:53 Unresolved reference 'PlacementModifierType'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/CobblemonPlacementModifiers.kt:28:75 Unresolved reference 'PlacementModifierType'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/CobblemonPlacementModifiers.kt:29:100 Unresolved reference 'PlacementModifierType'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/ConditionalCountPlacementModifier.kt:27:1 Class 'ConditionalCountPlacementModifier' is not abstract and does not implement abstract members:
-fun modify(context: PlacementContext, random: RandomSource, origin: BlockPos, output: Consumer<BlockPos>): Unit
-fun modifyXzDomain(inputDomain: InclusiveRange<Int>): InclusiveRange<Int>
-fun codec(): MapCodec<out PlacementModifier>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/ConditionalCountPlacementModifier.kt:30:22 This type does not have a constructor.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/ConditionalCountPlacementModifier.kt:42:5 'type' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/ConditionalCountPlacementModifier.kt:44:5 'getPositions' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/ConditionalRarityFilterPlacementModifier.kt:26:1 Class 'ConditionalRarityFilterPlacementModifier' is not abstract and does not implement abstract member:
-fun codec(): MapCodec<out PlacementFilter>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/ConditionalRarityFilterPlacementModifier.kt:29:20 This type does not have a constructor.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/ConditionalRarityFilterPlacementModifier.kt:41:5 'type' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/LocatePredicatePlacementModifier.kt:19:53 Unresolved reference 'PlacementModifierType'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/LocatePredicatePlacementModifier.kt:22:1 Class 'LocatePredicatePlacementModifier' is not abstract and does not implement abstract members:
-fun modify(context: PlacementContext, random: RandomSource, origin: BlockPos, output: Consumer<BlockPos>): Unit
-fun modifyXzDomain(inputDomain: InclusiveRange<Int>): InclusiveRange<Int>
-fun codec(): MapCodec<out PlacementModifier>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/LocatePredicatePlacementModifier.kt:27:22 This type does not have a constructor.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/LocatePredicatePlacementModifier.kt:41:5 'getPositions' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/LocatePredicatePlacementModifier.kt:55:5 'type' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/LocatePredicatePlacementModifier.kt:55:26 Unresolved reference 'PlacementModifierType'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/ConditionalRarityFilterPlacementModifier.kt:32:20 This type does not have a constructor.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/ConditionalRarityFilterPlacementModifier.kt:44:27 Return type of 'fun codec(): MapCodec<out PlacementModifier>' is not a subtype of the return type of the overridden member 'fun codec(): MapCodec<out PlacementFilter>' defined in 'net.minecraft.world.level.levelgen.placement.PlacementFilter'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/predicate/AltitudePredicate.kt:19:1 Class 'AltitudePredicate' is not abstract and does not implement abstract member:
 fun test(p0: T, p1: U): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/predicate/AltitudePredicate.kt:22:5 'test' overrides nothing. Potential signatures for overriding:
@@ -966,7 +779,6 @@ fun processBlock(level: LevelReader, targetPosition: BlockPos, referencePos: Blo
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:59:22 No value passed for parameter 'random'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:59:51 Argument type mismatch: actual type is 'RandomSource', but 'BlockPos' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:72:5 'getType' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:18:36 No type arguments expected for 'interface Feature : Any'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:22:52 Unresolved reference 'world'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:23:41 Unresolved reference 'CompostableRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:63:41 Unresolved reference 'StrippableBlockRegistry'.

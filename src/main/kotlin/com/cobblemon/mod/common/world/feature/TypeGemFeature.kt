@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.world.feature
 
+import com.mojang.serialization.MapCodec
+
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonBlocks.TYPE_GEM_CORE
 import com.cobblemon.mod.common.CobblemonBlocks.typeGemBlocks
@@ -18,11 +20,14 @@ import net.minecraft.tags.BlockTags
 import net.minecraft.world.level.WorldGenLevel
 import net.minecraft.world.level.block.Block.UPDATE_ALL
 import net.minecraft.world.level.levelgen.feature.Feature
-import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext
-import net.minecraft.world.level.levelgen.feature.configurations.BlockStateConfiguration
 
-class TypeGemFeature : Feature<BlockStateConfiguration>(BlockStateConfiguration.CODEC) {
-    override fun place(context: FeaturePlaceContext<BlockStateConfiguration>): Boolean {
+class TypeGemFeature(config: BlockStateConfiguration) : ConfiguredCobblemonFeature<BlockStateConfiguration>(config) {
+    companion object {
+        val CODEC: MapCodec<out Feature> = BlockStateConfiguration.MAP_CODEC.xmap({ TypeGemFeature(it) }, { it.config })
+    }
+    override fun codec(): MapCodec<out Feature> = CODEC
+
+    override fun placeWith(context: FeaturePlaceContext<BlockStateConfiguration>): Boolean {
         val worldGenLevel = context.level()
         val random = context.random()
         val origin = context.origin()

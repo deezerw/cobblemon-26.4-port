@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.world.feature
 
+import com.mojang.serialization.MapCodec
+
 import com.cobblemon.mod.common.CobblemonEntities
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonBlocks
@@ -30,14 +32,14 @@ import net.minecraft.world.level.block.state.BlockState
 import net.minecraft.world.level.block.state.properties.BlockStateProperties
 import net.minecraft.world.level.chunk.status.ChunkStatus
 import net.minecraft.world.level.levelgen.feature.Feature
-import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext
 import net.minecraft.world.level.levelgen.feature.TreeFeature
-import net.minecraft.world.level.levelgen.feature.configurations.BlockStateConfiguration
 import java.util.function.Consumer
 
-class SaccharineTreeFeature : Feature<BlockStateConfiguration>(BlockStateConfiguration.CODEC) {
+class SaccharineTreeFeature(config: BlockStateConfiguration) : ConfiguredCobblemonFeature<BlockStateConfiguration>(config) {
+    override fun codec(): MapCodec<out Feature> = CODEC
 
-    override fun place(context: FeaturePlaceContext<BlockStateConfiguration>): Boolean {
+
+    override fun placeWith(context: FeaturePlaceContext<BlockStateConfiguration>): Boolean {
         val worldGenLevel: WorldGenLevel = context.level()
         val random = context.random()
         val origin = context.origin()
@@ -361,6 +363,7 @@ class SaccharineTreeFeature : Feature<BlockStateConfiguration>(BlockStateConfigu
     }
 
     companion object {
+        val CODEC: MapCodec<out Feature> = BlockStateConfiguration.MAP_CODEC.xmap({ SaccharineTreeFeature(it) }, { it.config })
         val POKEMON_ARGS = "combee"
         val LEVEL_RANGE = 5..15
         val POKEMON_PLACEHOLD_ID = "cobblemon_pokemon_entity_placeholder"

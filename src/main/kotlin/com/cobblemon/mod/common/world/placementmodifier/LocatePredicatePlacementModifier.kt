@@ -8,15 +8,16 @@
 
 package com.cobblemon.mod.common.world.placementmodifier
 
+import net.minecraft.world.level.levelgen.placement.PlacementContext
+import net.minecraft.world.level.levelgen.placement.PlacementModifier
+import java.util.function.Consumer
+import net.minecraft.util.InclusiveRange
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.PrimitiveCodec
 import com.mojang.serialization.codecs.RecordCodecBuilder
 import net.minecraft.core.BlockPos
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate
-import net.minecraft.world.level.levelgen.placement.PlacementContext
-import net.minecraft.world.level.levelgen.placement.PlacementModifier
-import net.minecraft.world.level.levelgen.placement.PlacementModifierType
 import java.util.stream.Stream
 
 class LocatePredicatePlacementModifier(
@@ -24,7 +25,7 @@ class LocatePredicatePlacementModifier(
     val maxTries: Int,
     val xzRange: Int,
     val yRange: Int
-) : PlacementModifier() {
+) : PlacementModifier {
     companion object {
         val MODIFIER_CODEC: MapCodec<LocatePredicatePlacementModifier> = RecordCodecBuilder.mapCodec { instance ->
             instance.group(
@@ -38,7 +39,7 @@ class LocatePredicatePlacementModifier(
             }
         }
     }
-    override fun getPositions(
+    fun getPositions(
         context: PlacementContext,
         random: RandomSource,
         pos: BlockPos
@@ -52,5 +53,11 @@ class LocatePredicatePlacementModifier(
         return Stream.empty()
     }
 
-    override fun type(): PlacementModifierType<*> = CobblemonPlacementModifierTypes.LOCATE_PREDICATE
+    override fun modify(context: PlacementContext, random: RandomSource, pos: BlockPos, consumer: Consumer<BlockPos>) {
+        getPositions(context, random, pos).forEach(consumer)
+    }
+
+    override fun modifyXzDomain(domain: InclusiveRange<Int>): InclusiveRange<Int> = domain
+
+    override fun codec(): MapCodec<out PlacementModifier> = CobblemonPlacementModifierTypes.LOCATE_PREDICATE
 }

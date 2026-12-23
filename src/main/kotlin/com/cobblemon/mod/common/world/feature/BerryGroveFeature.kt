@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.world.feature
 
+import com.mojang.serialization.MapCodec
+
 import com.cobblemon.mod.common.util.blockUpdated
 import com.cobblemon.mod.common.api.berry.BerryHelper
 import com.cobblemon.mod.common.api.tags.CobblemonBlockTags
@@ -22,15 +24,17 @@ import net.minecraft.world.level.block.GrassBlock
 import net.minecraft.world.level.chunk.status.ChunkStatus
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate
 import net.minecraft.world.level.levelgen.feature.Feature
-import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext
-import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration
-import net.minecraft.world.level.levelgen.feature.configurations.SimpleBlockConfiguration
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider
 import net.minecraft.world.level.levelgen.feature.stateproviders.RandomizedIntStateProvider
 import net.minecraft.world.level.levelgen.placement.BlockPredicateFilter
 
-class BerryGroveFeature : Feature<NoneFeatureConfiguration>(NoneFeatureConfiguration.CODEC){
-    override fun place(context: FeaturePlaceContext<NoneFeatureConfiguration>): Boolean {
+class BerryGroveFeature() : ConfiguredCobblemonFeature<NoneFeatureConfiguration>(NoneFeatureConfiguration) {
+    companion object {
+        val CODEC: MapCodec<out Feature> = NoneFeatureConfiguration.MAP_CODEC.xmap({ BerryGroveFeature() }, { NoneFeatureConfiguration })
+    }
+    override fun codec(): MapCodec<out Feature> = CODEC
+
+    override fun placeWith(context: FeaturePlaceContext<NoneFeatureConfiguration>): Boolean {
         val worldGenLevel: WorldGenLevel = context.level()
         val random = context.random()
         val origin = context.origin()

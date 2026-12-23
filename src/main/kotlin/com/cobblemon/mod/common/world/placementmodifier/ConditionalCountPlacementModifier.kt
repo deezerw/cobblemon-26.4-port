@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.world.placementmodifier
 
+import java.util.function.Consumer
+import net.minecraft.util.InclusiveRange
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.PrimitiveCodec
 import com.mojang.serialization.codecs.RecordCodecBuilder
@@ -27,7 +29,7 @@ import java.util.stream.Stream
 class ConditionalCountPlacementModifier(
     val predicate: BlockPredicate,
     val count: Int
-) : PlacementModifier() {
+) : PlacementModifier {
     companion object {
         val MODIFIER_CODEC: MapCodec<ConditionalCountPlacementModifier> = RecordCodecBuilder.mapCodec { instance ->
             instance
@@ -39,9 +41,15 @@ class ConditionalCountPlacementModifier(
         }
     }
 
-    override fun type() = CobblemonPlacementModifierTypes.CONDITIONAL_COUNT
+    override fun codec(): MapCodec<out PlacementModifier> = CobblemonPlacementModifierTypes.CONDITIONAL_COUNT
 
-    override fun getPositions(context: PlacementContext, random: RandomSource, pos: BlockPos): Stream<BlockPos> {
+    override fun modify(context: PlacementContext, random: RandomSource, pos: BlockPos, consumer: Consumer<BlockPos>) {
+        getPositions(context, random, pos).forEach(consumer)
+    }
+
+    override fun modifyXzDomain(domain: InclusiveRange<Int>): InclusiveRange<Int> = domain
+
+    fun getPositions(context: PlacementContext, random: RandomSource, pos: BlockPos): Stream<BlockPos> {
         return if (predicate.test(context.level, pos)) {
             val new = mutableListOf<BlockPos>()
             repeat(times = count) { new.add(pos) }

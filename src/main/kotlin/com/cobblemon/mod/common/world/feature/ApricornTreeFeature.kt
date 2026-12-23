@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.world.feature
 
+import com.mojang.serialization.MapCodec
+
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonBlocks
 import com.cobblemon.mod.common.api.tags.CobblemonBiomeTags
@@ -27,14 +29,17 @@ import net.minecraft.world.level.block.LeavesBlock
 import net.minecraft.world.level.block.state.BlockState
 import net.minecraft.world.level.chunk.status.ChunkStatus
 import net.minecraft.world.level.levelgen.feature.Feature
-import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext
 import net.minecraft.world.level.levelgen.feature.TreeFeature
-import net.minecraft.world.level.levelgen.feature.configurations.BlockStateConfiguration
 import kotlin.random.Random.Default.nextInt
 
-class ApricornTreeFeature : Feature<BlockStateConfiguration>(BlockStateConfiguration.CODEC) {
+class ApricornTreeFeature(config: BlockStateConfiguration) : ConfiguredCobblemonFeature<BlockStateConfiguration>(config) {
+    companion object {
+        val CODEC: MapCodec<out Feature> = BlockStateConfiguration.MAP_CODEC.xmap({ ApricornTreeFeature(it) }, { it.config })
+    }
+    override fun codec(): MapCodec<out Feature> = CODEC
 
-    override fun place(context: FeaturePlaceContext<BlockStateConfiguration>) : Boolean {
+
+    override fun placeWith(context: FeaturePlaceContext<BlockStateConfiguration>) : Boolean {
         val worldGenLevel: WorldGenLevel = context.level()
         val random = context.random()
         val origin = context.origin()
