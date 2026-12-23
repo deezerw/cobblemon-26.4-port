@@ -35,7 +35,10 @@ class BattleResponseButton(
         private val declineIconResource = cobblemonResource("textures/gui/interact/request/icon_decline.png")
     }
 
-    override fun extractContents(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractContents(graphics: GuiGraphicsExtractor) =
+        extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractContents(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         val hovered = (isHovered(pMouseX.toDouble(), pMouseY.toDouble()))
         blitk(
                 matrixStack = context.pose(),

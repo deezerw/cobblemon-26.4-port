@@ -495,47 +495,17 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:56:92 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:57:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<ActivatableDecorationBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:87:131 Too many arguments for 'fun getSource(): FluidState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:56:1 Class 'ApricornBlock' is not abstract and does not implement abstract members:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:127:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:129:5 'isBonemealSuccess' overrides nothing. Potential signatures for overriding:
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:131:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:218:79 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:219:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<ApricornBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:219:79 Cannot infer type for type parameter 'T1'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:220:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<ApricornBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornSaplingBlock.kt:25:86 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornSaplingBlock.kt:26:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<ApricornSaplingBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:39:33 Unresolved reference 'ShovelItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:63:1 Class 'BerryBlock' is not abstract and does not implement abstract members:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:85:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:87:5 'isBonemealSuccess' overrides nothing. Potential signatures for overriding:
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:124:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:213:69 Unresolved reference 'ShovelItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:217:47 Argument type mismatch: actual type is 'Player', but 'BlockPos' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:217:55 Argument type mismatch: actual type is 'BlockPos', but 'BlockState' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:217:60 Too many arguments for 'fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:286:76 Cannot infer type for type parameter 'T2'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:288:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<BerryBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BigRootBlock.kt:25:1 Class 'BigRootBlock' is not abstract and does not implement abstract members:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BugwortBlock.kt:76:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BugwortBlock.kt:78:5 'isBonemealSuccess' overrides nothing. Potential signatures for overriding:
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BugwortBlock.kt:80:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:40:33 Unresolved reference 'ShovelItem'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:214:69 Unresolved reference 'ShovelItem'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:218:47 Argument type mismatch: actual type is 'Player', but 'BlockPos' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:218:55 Argument type mismatch: actual type is 'BlockPos', but 'BlockState' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:218:60 Too many arguments for 'fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:287:76 Cannot infer type for type parameter 'T2'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:289:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<BerryBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/CoinPouchBlock.kt:95:77 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/CoinPouchBlock.kt:101:80 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/CoinPouchBlock.kt:102:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CoinPouchBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
@@ -543,36 +513,17 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/DecorativeItemBlock.kt:67:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<DecorativeItemBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/DecorativeItemBlock.kt:118:131 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/EjectButtonBlock.kt:74:77 Too many arguments for 'fun getSource(): FluidState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/EnergyRootBlock.kt:25:1 Class 'EnergyRootBlock' is not abstract and does not implement abstract members:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/GalaricaWreathBlock.kt:28:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/GalaricaWreathBlock.kt:28:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<GalaricaWreathBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/GalaricaWreathBlock.kt:44:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/HeartyGrainsBlock.kt:140:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/HeartyGrainsBlock.kt:149:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MagnetBlock.kt:29:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MagnetBlock.kt:29:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<MagnetBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MagnetBlock.kt:45:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MedicinalLeekBlock.kt:58:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MintBlock.kt:134:75 Cannot infer type for type parameter 'T2'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MintBlock.kt:136:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<MintBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:45:1 Class 'NutBushBlock' is not abstract and does not implement abstract members:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:75:66 Unresolved reference 'FOX'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:75:100 Unresolved reference 'BEE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:119:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:123:5 'isBonemealSuccess' overrides nothing. Potential signatures for overriding:
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:127:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:76:66 Unresolved reference 'FOX'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:76:100 Unresolved reference 'BEE'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:90:20 No value passed for parameter 'source'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:29:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:29:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<OrbBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:45:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
@@ -602,48 +553,32 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RingTargetBlock.kt:60:77 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RingTargetBlock.kt:101:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RingTargetBlock.kt:102:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<RingTargetBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RootBlock.kt:91:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RootBlock.kt:93:5 'isBonemealSuccess' overrides nothing. Potential signatures for overriding:
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RootBlock.kt:95:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:59:1 Class 'SaccharineLeafBlock' is not abstract and does not implement abstract members:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:59:63 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:20 Interface 'interface DispenseBehavior : Any' does not have constructors.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:39 Cannot infer type for value parameter 'source'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:47 Cannot infer type for value parameter 'stack'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:75:36 Unresolved reference 'level'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:76:37 Unresolved reference 'state'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:76:43 Cannot infer type for type parameter 'V'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:77:34 Unresolved reference 'pos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:81:49 Cannot infer type for type parameter 'V'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:86:58 'operator' modifier is required on 'fun <T> Comparable<T>.compareTo(other: T): Int'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:89:51 'operator' modifier is required on 'fun <T> Comparable<T>.compareTo(other: T): Int'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:98:31 Unresolved reference 'shrink'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:100:54 Unresolved reference 'blockEntity'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:106:63 Unresolved reference 'containerSize' on receiver of type 'Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:107:65 Unresolved reference 'getItem' on receiver of type 'Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:110:53 Unresolved reference 'setItem' on receiver of type 'Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:113:90 'operator' modifier is required on 'fun String.compareTo(other: String, ignoreCase: Boolean = ...): Int'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:123:36 Unresolved reference 'pos'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:60:63 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:75:20 Interface 'interface DispenseBehavior : Any' does not have constructors.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:75:39 Cannot infer type for value parameter 'source'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:75:47 Cannot infer type for value parameter 'stack'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:76:36 Unresolved reference 'level'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:77:37 Unresolved reference 'state'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:77:43 Cannot infer type for type parameter 'V'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:78:34 Unresolved reference 'pos'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:82:49 Cannot infer type for type parameter 'V'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:87:58 'operator' modifier is required on 'fun <T> Comparable<T>.compareTo(other: T): Int'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:90:51 'operator' modifier is required on 'fun <T> Comparable<T>.compareTo(other: T): Int'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:99:31 Unresolved reference 'shrink'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:101:54 Unresolved reference 'blockEntity'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:107:63 Unresolved reference 'containerSize' on receiver of type 'Any'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:108:65 Unresolved reference 'getItem' on receiver of type 'Any'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:111:53 Unresolved reference 'setItem' on receiver of type 'Any'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:114:90 'operator' modifier is required on 'fun String.compareTo(other: String, ignoreCase: Boolean = ...): Int'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:124:36 Unresolved reference 'pos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:125:36 Unresolved reference 'pos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:193:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:196:5 'isBonemealSuccess' overrides nothing. Potential signatures for overriding:
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:198:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:328:56 Unresolved reference 'HONEY_BLOCK_PLACE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:366:5 'spawnDestroyParticles' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:126:36 Unresolved reference 'pos'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:329:56 Unresolved reference 'HONEY_BLOCK_PLACE'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:367:5 'spawnDestroyParticles' overrides nothing. Potential signatures for overriding:
 fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:368:44 Argument type mismatch: actual type is 'Player', but 'BlockPos' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:368:52 Argument type mismatch: actual type is 'BlockPos', but 'BlockState' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:368:57 Too many arguments for 'fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:369:44 Argument type mismatch: actual type is 'Player', but 'BlockPos' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:369:52 Argument type mismatch: actual type is 'BlockPos', but 'BlockState' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:369:57 Too many arguments for 'fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:39:20 Interface 'interface DispenseBehavior : Any' does not have constructors.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:39:39 Cannot infer type for value parameter 'source'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:39:47 Cannot infer type for value parameter 'stack'. Specify it explicitly.
@@ -703,37 +638,17 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/chest/GildedChestBlock.kt:73:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<GildedChestBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/chest/GildedChestBlock.kt:118:36 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/LobailaFlowerBlock.kt:37:77 Too many arguments for 'fun getSource(): FluidState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/MistleafFlowerBlock.kt:60:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:35:1 Class 'PauvilleaFlowerBlock' is not abstract and does not implement abstract members:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:85:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:85:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<PauvilleaFlowerBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:95:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:99:5 'isBonemealSuccess' overrides nothing. Potential signatures for overriding:
-fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:103:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:86:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:86:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<PauvilleaFlowerBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PomohanaFlowerBlock.kt:22:53 No value passed for parameter 'shapeHeight'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainPlantBlock.kt:48:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:43:82 Cannot infer type for type parameter 'T2'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:45:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<TerrainSeedBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:118:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
-fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:127:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:249:5 'playerDestroy' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:44:82 Cannot infer type for type parameter 'T2'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:46:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<TerrainSeedBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:250:5 'playerDestroy' overrides nothing. Potential signatures for overriding:
 fun playerDestroy(level: ServerLevel, player: ServerPlayer, pos: BlockPos, state: BlockState, blockEntity: BlockEntity?, destroyedWith: ItemStack): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:257:29 Argument type mismatch: actual type is 'Level', but 'ServerLevel' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:257:36 Argument type mismatch: actual type is 'Player', but 'ServerPlayer' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerHeadBlock.kt:36:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerHeadBlock.kt:36:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WistensuFlowerHeadBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerHeadBlock.kt:91:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
-fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:258:29 Argument type mismatch: actual type is 'Level', but 'ServerLevel' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:258:36 Argument type mismatch: actual type is 'Player', but 'ServerPlayer' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerHeadBlock.kt:37:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerHeadBlock.kt:37:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WistensuFlowerHeadBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerVineBlock.kt:35:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerVineBlock.kt:35:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WistensuFlowerVineBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:16:1 Class 'ChainedDispenseItemBehavior' is not abstract and does not implement abstract members:
@@ -827,10 +742,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/NPCClientDelegate.kt:51:82 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'animation'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'sendToSwingingEntity'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ExitButton.kt:18:1 Class 'ExitButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ExitButton.kt:31:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PartyOverlay.kt:54:22 No value passed for parameter 'hud'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PartyOverlay.kt:54:22 No value passed for parameter 'guiRenderState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PartyOverlay.kt:87:35 Unresolved reference 'hideGui' on receiver of type 'Options'.
@@ -979,11 +890,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigVariable.kt:80:5 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookButton.kt:22:1 Class 'CookButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookButton.kt:35:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookButton.kt:60:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookButton.kt:63:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1039,33 +946,21 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatSpawnEditorGUI.kt:425:20 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleConfigureGUI.kt:457:50 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleRequestNavigationButton.kt:23:1 Class 'BattleRequestNavigationButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleRequestNavigationButton.kt:41:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleRequestNavigationButton.kt:60:47 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleRequestNavigationButton.kt:63:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleResponseButton.kt:22:1 Class 'BattleResponseButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleResponseButton.kt:38:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleResponseButton.kt:65:47 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleResponseButton.kt:68:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BatttleRequestButton.kt:25:1 Class 'BattleRequestButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BatttleRequestButton.kt:38:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BatttleRequestButton.kt:64:47 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BatttleRequestButton.kt:67:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1079,10 +974,6 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/moveselect/MoveSlotButton.kt:31:1 Class 'MoveSlotButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/moveselect/MoveSlotButton.kt:52:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/partyselect/PartySelectGUI.kt:188:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -1090,12 +981,6 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/partyselect/PartySlotButton.kt:44:1 Class 'PartySlotButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/partyselect/PartySlotButton.kt:70:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/ArrowButton.kt:22:1 Class 'ArrowButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/ArrowButton.kt:37:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -1103,18 +988,8 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/ArrowButton.kt:40:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/InteractWheelButton.kt:25:1 Class 'InteractWheelButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/InteractWheelButton.kt:67:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/InteractWheelGuiFactory.kt:189:46 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorButton.kt:27:1 Class 'NPCEditorButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorButton.kt:49:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorButton.kt:139:51 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorButton.kt:142:51 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1132,38 +1007,15 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PasturePokemonScrollList.kt:217:9 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PastureSlotIconButton.kt:19:1 Class 'PastureSlotIconButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PastureSlotIconButton.kt:31:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PastureSlotIconConflictButton.kt:19:1 Class 'PastureSlotIconConflictButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PastureSlotIconConflictButton.kt:40:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/RecallButton.kt:23:1 Class 'RecallButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/RecallButton.kt:35:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/BoxStorageSlot.kt:15:1 Class 'BoxStorageSlot' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/GrabbedStorageSlot.kt:14:1 Class 'GrabbedStorageSlot' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/IconButton.kt:24:1 Class 'IconButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/IconButton.kt:42:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/IconButton.kt:64:47 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/GrabbedStorageSlot.kt:27:9 'extractContents' hides member of supertype 'StorageSlot' and needs an 'override' modifier.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/IconButton.kt:67:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/NavigationButton.kt:22:1 Class 'NavigationButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/NavigationButton.kt:35:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/NavigationButton.kt:50:47 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/NavigationButton.kt:53:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1189,23 +1041,9 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PartyStorageSlot.kt:15:1 Class 'PartyStorageSlot' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/ReleaseButton.kt:23:1 Class 'ReleaseButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/ReleaseButton.kt:36:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/ReleaseConfirmButton.kt:23:1 Class 'ReleaseConfirmButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/ReleaseConfirmButton.kt:37:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:39:6 Class 'StorageSlot' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:62:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:87:58 Function invocation 'isHoveredOrFocused()' expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:173:13 Function invocation 'isHoveredOrFocused()' expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:225:5 'isHoveredOrFocused' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:90:58 Function invocation 'isHoveredOrFocused()' expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:176:13 Function invocation 'isHoveredOrFocused()' expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:228:5 'isHoveredOrFocused' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageWidget.kt:378:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -1234,11 +1072,7 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/ScaledButton.kt:24:1 Class 'ScaledButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/ScaledButton.kt:56:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/ScaledButton.kt:85:51 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/ScaledButton.kt:88:51 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1315,12 +1149,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:123:54 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:352:54 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:358:50 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavFillerButton.kt:22:1 Class 'PokeNavFillerButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavImageButton.kt:26:6 Class 'PokeNavImageButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavImageButton.kt:38:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavFillerButton.kt:33:9 'extractContents' hides member of supertype 'PokeNavImageButton' and needs an 'override' modifier.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/StarterSelectionScreen.kt:377:54 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/StarterSelectionScreen.kt:387:71 None of the following candidates is applicable:
 
@@ -1336,18 +1165,6 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/widgets/ExitButton.kt:19:1 Class 'ExitButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/widgets/ExitButton.kt:32:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/widgets/SelectionButton.kt:27:1 Class 'SelectionButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/widgets/SelectionButton.kt:43:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/widgets/preview/ArrowButton.kt:20:1 Class 'ArrowButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/widgets/preview/ArrowButton.kt:40:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:271:62 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:720:54 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:737:71 None of the following candidates is applicable:
@@ -1357,11 +1174,7 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/SummaryButton.kt:28:1 Class 'SummaryButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/SummaryButton.kt:60:12 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/SummaryButton.kt:104:51 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/SummaryButton.kt:107:51 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1380,11 +1193,7 @@ static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): Simple
   No value passed for parameter 'volume'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/EvolutionSelectScreen.kt:105:9 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/MarkingButton.kt:23:1 Class 'MarkingButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/MarkingButton.kt:56:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/MarkingButton.kt:62:60 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/MarkingButton.kt:65:60 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1407,11 +1216,7 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/SummaryTab.kt:25:1 Class 'SummaryTab' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/SummaryTab.kt:41:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/SummaryTab.kt:72:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/SummaryTab.kt:75:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1444,22 +1249,14 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/MoveSwapScreen.kt:60:9 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/ReorderMoveButton.kt:23:1 Class 'ReorderMoveButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/ReorderMoveButton.kt:50:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/ReorderMoveButton.kt:82:47 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/ReorderMoveButton.kt:85:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/SwapMoveButton.kt:29:1 Class 'SwapMoveButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/SwapMoveButton.kt:55:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/SwapMoveButton.kt:72:47 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/moves/SwapMoveButton.kt:75:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1481,11 +1278,7 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/IconButton.kt:25:1 Class 'IconButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/IconButton.kt:40:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/IconButton.kt:77:76 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/IconButton.kt:80:76 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1504,11 +1297,7 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/StartButton.kt:24:1 Class 'StartButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/StartButton.kt:51:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/StartButton.kt:96:51 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/StartButton.kt:99:51 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1557,14 +1346,6 @@ static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): Simple
   No value passed for parameter 'volume'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/toast/CobblemonToast.kt:81:44 Unresolved reference 'GUI_TEXTURED'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/toast/CobblemonToast.kt:85:44 Unresolved reference 'GUI_TEXTURED'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/PartySlot.kt:34:6 Class 'PartySlot' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/PartySlot.kt:55:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeButton.kt:24:1 Class 'TradeButton' is not abstract and does not implement abstract base class member:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeButton.kt:39:5 'extractContents' overrides nothing. Potential signatures for overriding:
-fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:178:58 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:462:54 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:562:49 None of the following candidates is applicable:

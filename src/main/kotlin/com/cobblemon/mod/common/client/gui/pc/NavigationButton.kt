@@ -32,7 +32,10 @@ class NavigationButton(
         private val backwardsButtonResource = cobblemonResource("textures/gui/pc/pc_arrow_previous.png")
     }
 
-    override fun extractContents(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractContents(graphics: GuiGraphicsExtractor) =
+        extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractContents(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         blitk(
             matrixStack = context.pose(),
             x = x / SCALE,

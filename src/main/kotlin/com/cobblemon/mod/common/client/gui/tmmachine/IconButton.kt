@@ -37,7 +37,10 @@ class IconButton(
     }
     override fun defaultButtonNarrationText(builder: NarrationElementOutput) {}
 
-    override fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
+    override fun extractContents(graphics: GuiGraphicsExtractor) =
+        extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         resource?.let {
             blitk(
                 matrixStack = context.pose(),

@@ -9,6 +9,7 @@
 package com.cobblemon.mod.common.block.decor
 
 
+import net.minecraft.world.level.block.BonemealSource
 import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.ScheduledTickAccess
 import com.cobblemon.mod.common.CobblemonBlocks
@@ -88,7 +89,7 @@ class WistensuFlowerHeadBlock(properties: Properties) : GrowingPlantHeadBlock(pr
         return copyStateValues(body, head)
     }
 
-    override fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState) {
+    override fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource) {
         var blockPos = pos.relative(growthDirection)
         var i = min(state.getValue(AGE), MAX_AGE)
         val j = getBlocksToGrowWhenBonemealed(random)

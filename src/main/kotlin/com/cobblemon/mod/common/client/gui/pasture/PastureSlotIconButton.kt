@@ -28,7 +28,10 @@ class PastureSlotIconButton(
         private val baseResource = cobblemonResource("textures/gui/pasture/pasture_slot_icon_move.png")
     }
 
-    override fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractContents(graphics: GuiGraphicsExtractor) =
+        extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         blitk(
             matrixStack = context.pose(),
             x = xPos / SCALE,

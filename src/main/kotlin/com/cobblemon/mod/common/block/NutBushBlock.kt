@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import net.minecraft.world.level.block.BonemealSource
 import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.world.entity.InsideBlockEffectApplier
 import com.cobblemon.mod.common.CobblemonItems
@@ -116,15 +117,15 @@ class NutBushBlock(properties: Properties) : VegetationBlock(properties), Boneme
         builder.add(AGE)
     }
 
-    override fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState): Boolean {
+    override fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean {
         return state.getValue(AGE) < MAX_AGE
     }
 
-    override fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState): Boolean {
+    override fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean {
         return true
     }
 
-    override fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState) {
+    override fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource) {
         level.setBlock(
             pos,
             state.setValue(AGE, (state.getValue(AGE) + 1).coerceAtMost(MAX_AGE)),
