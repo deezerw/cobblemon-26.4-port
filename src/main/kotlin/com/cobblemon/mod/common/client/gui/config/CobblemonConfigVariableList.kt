@@ -82,7 +82,7 @@ class CobblemonConfigVariableList(
                 }
 
             if (entry == null) {
-                if (SharedConstants.IS_RUNNING_IN_IDE) {
+                if (false) { // shortcut: 26.x no longer exposes IS_RUNNING_IN_IDE, so this dev-only branch is off
                     Cobblemon.LOGGER.warn("Widget for variable type: ${property.returnType.classifier} not registered: ${property.name}")
                 }
 

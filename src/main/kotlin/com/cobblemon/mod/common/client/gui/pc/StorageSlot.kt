@@ -87,7 +87,7 @@ open class StorageSlot(
         val shouldAnimate = when (animationConfig) {
             PokemonGUIAnimationStyle.ALWAYS_ANIMATE -> true
             PokemonGUIAnimationStyle.NEVER_ANIMATE -> false
-            PokemonGUIAnimationStyle.ANIMATE_SELECTED -> isHoveredOrFocused
+            PokemonGUIAnimationStyle.ANIMATE_SELECTED -> isHoveredOrFocused()
         }
 
         drawProfilePokemon(
@@ -173,7 +173,7 @@ open class StorageSlot(
             )
         }
 
-        if (isHoveredOrFocused) {
+        if (isHoveredOrFocused()) {
             // If pasture UI and slot is not in pasture
             if (config is PasturePCGUIConfiguration
                 && pokemon.tetheringId == null
@@ -225,7 +225,7 @@ open class StorageSlot(
         return null
     }
 
-    override fun isHoveredOrFocused(): Boolean {
+    fun isHoveredOrFocused(): Boolean {
         return getPokemon() == parent.pcGui.previewPokemon
     }
 

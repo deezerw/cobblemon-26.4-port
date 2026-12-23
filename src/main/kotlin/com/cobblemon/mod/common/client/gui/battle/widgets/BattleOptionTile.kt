@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.battle.widgets
 
+import net.minecraft.client.gui.narration.NarrationTrigger
 import com.cobblemon.mod.common.api.gui.blitk
 import com.cobblemon.mod.common.client.CobblemonClient
 import com.cobblemon.mod.common.client.gui.CobblemonRenderable
@@ -89,7 +90,7 @@ class BattleOptionTile(
         builder.add(NarratedElementType.TITLE, text)
     }
 
-    override fun narrationPriority() = NarratableEntry.NarrationPriority.HOVERED
+    override fun narrationPriority(narrationTrigger: NarrationTrigger) = NarratableEntry.NarrationPriority.HOVERED
 
 
 }

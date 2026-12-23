@@ -84,15 +84,18 @@ class CookingPotScreen(
         addRenderableWidget(cookButton)
     }
 
-    override fun extractLabels(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int) {
+    override fun extractLabels(guiGraphics: GuiGraphicsExtractor) = extractLabels(guiGraphics, guiGraphics.mouseX(), guiGraphics.mouseY())
+
+    fun extractLabels(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int) {
         guiGraphics.text(this.font, this.title, this.titleLabelX, this.titleLabelY, legacyTextColour(4210752), false)
+        extractTooltips(guiGraphics, mouseX, mouseY)
     }
 
     override fun extractBackground(graphics: GuiGraphicsExtractor) =
         extractBackground(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
     fun extractBackground(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
-        super.extractBackground(context, mouseX, mouseY, partialTick)
+        super.extractBackground(context)
         renderBg(context, partialTick, mouseX, mouseY)
     }
 
@@ -133,8 +136,16 @@ class CookingPotScreen(
     }
 
     // Slots are drawn relative to the menu's corner.
-    override fun extractSlots(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int) {
-        super.extractSlots(context, mouseX, mouseY)
+    override fun extractSlots(context: GuiGraphicsExtractor) = extractSlots(context, context.mouseX(), context.mouseY())
+
+    fun extractSlots(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int) {
+        // Seasoning slots that refuse the held or placed item are tinted; drawn under the items.
+        for (slot in menu.slots) {
+            if (slot is SeasoningSlot && ((!menu.carried.isEmpty && !slot.mayPlace(menu.carried)) || (slot.hasItem() && !slot.mayPlace(slot.item)))) {
+                context.fill(slot.x, slot.y, slot.x + 16, slot.y + 16, 822018048)
+            }
+        }
+        super.extractSlots(context)
 
         val resultSlot = menu.resultSlot
         val optionalRecipe = menu.currentActiveRecipe
@@ -147,18 +158,9 @@ class CookingPotScreen(
             context.fill(resultSlot.x, resultSlot.y, resultSlot.x + 16, resultSlot.y + 16, PREVIEW_FADE_COLOUR)
 
             if (isHovering(resultSlot.x, resultSlot.y, 16, 16, mouseX.toDouble(), mouseY.toDouble()) && menu.carried.isEmpty) {
-                context.setTooltipForNextFrame(font, getTooltipFromContainerItem(resultItem), resultItem.tooltipImage, mouseX, mouseY)
+                context.setTooltipForNextFrame(font, resultItem, mouseX, mouseY)
             }
         }
-    }
-
-    override fun extractSlot(guiGraphics: GuiGraphicsExtractor, slot: Slot, mouseX: Int, mouseY: Int) {
-        if (slot is SeasoningSlot && ((!menu.carried.isEmpty && !slot.mayPlace(menu.carried)) || (slot.hasItem() && !slot.mayPlace(slot.item))) ) {
-            val x = slot.x
-            val y = slot.y
-            guiGraphics.fill(x,y,x+16,y+16,822018048)
-        }
-        super.extractSlot(guiGraphics, slot, mouseX, mouseY)
     }
 
     override fun mouseClicked(event: MouseButtonEvent, doubleClick: Boolean): Boolean  {
@@ -179,11 +181,7 @@ class CookingPotScreen(
         return super.mouseClicked(event, doubleClick)
     }
 
-    override fun extractTooltip(
-        guiGraphics: GuiGraphicsExtractor,
-        mouseX: Int,
-        mouseY: Int
-    ) {
+    private fun extractTooltips(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int) {
         val progressX = leftPos + 96
         val progressY = topPos + 39
         if (Cobblemon.implementation.isModInstalled("jei") &&
@@ -198,6 +196,5 @@ class CookingPotScreen(
             )
             return
         }
-        super.extractTooltip(guiGraphics, mouseX, mouseY)
     }
 }

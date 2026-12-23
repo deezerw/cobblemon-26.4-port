@@ -225,22 +225,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/NPCClientDelegate.kt:51:82 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'animation'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'sendToSwingingEntity'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:129:5 'extractListItems' overrides nothing. Potential signatures for overriding:
-fun extractListItems(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:39 Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:47 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:55 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:64 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:128:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
-fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:181:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
-fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleOptionTile.kt:25:1 Class 'BattleOptionTile' is not abstract and does not implement abstract member:
-fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleOptionTile.kt:92:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
-fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/CobblemonConfigScreen.kt:115:37 Argument type mismatch: actual type is 'Screen?', but 'Screen' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/CobblemonConfigVariableList.kt:85:37 Unresolved reference 'IS_RUNNING_IN_IDE'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:40 Unresolved reference 'color' on receiver of type 'ChatFormatting'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:47 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:47 Cannot infer type for type parameter 'R'. Specify it explicitly.
@@ -249,45 +233,16 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotRecipeBookComponent.kt:57:47 Argument type mismatch: actual type is 'Optional<uninferred T (of fun <T : Any!> empty) & Any>', but 'Item' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotRecipeBookComponent.kt:57:56 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotRecipeBookComponent.kt:57:65 Argument type mismatch: actual type is 'CookingPotRecipeBookComponent.CookingPotSearchCategory', but 'RecipeBookCategory' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:87:5 'extractLabels' overrides nothing. Potential signatures for overriding:
-fun extractLabels(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:95:42 Too many arguments for 'fun extractBackground(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:95:50 Too many arguments for 'fun extractBackground(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:95:58 Too many arguments for 'fun extractBackground(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:136:5 'extractSlots' overrides nothing. Potential signatures for overriding:
-fun extractSlots(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:137:37 Too many arguments for 'fun extractSlots(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:137:45 Too many arguments for 'fun extractSlots(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:150:54 Unresolved reference 'getTooltipFromContainerItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:155:5 'extractSlot' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:161:15 Unresolved reference 'extractSlot' on receiver of type 'AbstractRecipeBookScreen<CookingPotMenu>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:182:5 'extractTooltip' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:201:15 Unresolved reference 'extractTooltip' on receiver of type 'AbstractRecipeBookScreen<CookingPotMenu>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:238:9 Unresolved reference 'addRenderableOnly'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:242:9 Unresolved reference 'addRenderableOnly'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:243:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:25:18 Unresolved reference 'glfw'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:105:64 Unresolved reference 'GLFW'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:105:98 Unresolved reference 'GLFW'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:52:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:90:58 Function invocation 'isHoveredOrFocused()' expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:176:13 Function invocation 'isHoveredOrFocused()' expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:228:5 'isHoveredOrFocused' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/GrabbedStorageSlot.kt:35:5 'isHoveredOrFocused' in 'StorageSlot' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/stats/StatWidget.kt:39:34 Unresolved reference 'Tesselator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:460:17 'val' cannot be reassigned.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:474:17 'val' cannot be reassigned.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1284:5 'extractLabels' overrides nothing. Potential signatures for overriding:
-fun extractLabels(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1290:5 'hasClickedOutside' overrides nothing. Potential signatures for overriding:
-fun hasClickedOutside(mx: Double, my: Double): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1299:56 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1299:65 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMPartySlotWidget.kt:35:1 Class 'TMPartySlotWidget' is not abstract and does not implement abstract base class member:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMPartySlotWidget.kt:82:5 'extractContents' overrides nothing. Potential signatures for overriding:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueClosedHandler.kt:19:36 Unresolved reference 'screen' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueOpenedHandler.kt:18:36 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/npc/CloseNPCEditorHandler.kt:18:29 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/pasture/ClosePastureHandler.kt:25:20 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/pasture/ClosePastureHandler.kt:29:25 Unresolved reference 'screen' on receiver of type 'Minecraft'.

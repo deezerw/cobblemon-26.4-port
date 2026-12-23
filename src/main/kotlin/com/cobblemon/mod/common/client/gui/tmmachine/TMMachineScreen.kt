@@ -457,7 +457,7 @@ class TMMachineScreen(containerMenu: TMMachineMenu, val inventory: Inventory, ti
 
         if (::typesScrollList.isInitialized) {
             typesScrollList.apply {
-                isVisible = isVisible
+                this.isVisible = isVisible
                 scrollAmount = 0.0
                 // Resize widget to toggle input detection as screen only detects first widget added for overlapping children
                 if (isVisible) { setSize(TypesScrollingWidget.WIDTH, TypesScrollingWidget.HEIGHT) }
@@ -471,7 +471,7 @@ class TMMachineScreen(containerMenu: TMMachineMenu, val inventory: Inventory, ti
     private fun toggleMoveSelect(isVisible: Boolean) {
         if (::movesScrollingList.isInitialized) {
             movesScrollingList.apply {
-                isVisible = isVisible
+                this.isVisible = isVisible
                 scrollAmount = 0.0
                 if (isVisible) { setSize(MovesScrollingWidget.WIDTH, MovesScrollingWidget.HEIGHT) }
                 else { setSize(0, 0) }
@@ -1281,22 +1281,17 @@ class TMMachineScreen(containerMenu: TMMachineMenu, val inventory: Inventory, ti
     }
 
     override fun extractBlurredBackground(graphics: GuiGraphicsExtractor) {}
-    override fun extractLabels(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int) {}
+    override fun extractLabels(guiGraphics: GuiGraphicsExtractor) {}
 
     fun playSound(soundEvent: SoundEvent) {
         Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F, 1.0F))
     }
 
-    override fun hasClickedOutside(
-        mouseX: Double,
-        mouseY: Double,
-        guiLeft: Int,
-        guiTop: Int
-    ): Boolean {
+    override fun hasClickedOutside(mouseX: Double, mouseY: Double): Boolean {
         partySlotList.forEach {
             if (it.pokemon != null && it.isMouseOver(mouseX, mouseY)) return false
         }
-        return super.hasClickedOutside(mouseX, mouseY, guiLeft, guiTop)
+        return super.hasClickedOutside(mouseX, mouseY)
     }
 
     class MoveDescriptionWidget(pX: Int, pY: Int, width: Int, height: Int) : ScrollingWidget<MoveDescriptionWidget.TextSlot>(

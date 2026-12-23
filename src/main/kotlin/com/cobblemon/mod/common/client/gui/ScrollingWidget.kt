@@ -126,7 +126,9 @@ abstract class ScrollingWidget<T : ObjectSelectionList.Entry<T>>(
         context.fill(xLeft ,k1, xRight - 1, k1 + j2 - 1, -4144960)
     }
 
-    override fun extractListItems(graphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, a: Float) {
+    override fun extractListItems(graphics: GuiGraphicsExtractor) = extractListItems(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractListItems(graphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, a: Float) {
         renderListItems(graphics, mouseX, mouseY, a)
     }
 
@@ -167,7 +169,7 @@ abstract class ScrollingWidget<T : ObjectSelectionList.Entry<T>>(
         entry.y = top - 2
         entry.setWidth(width)
         entry.setHeight(height + 4)
-        entry.extractContent(context, mouseX, mouseY, hovered, delta)
+        entry.extractContent(context, hovered)
     }
 
     override fun getRowLeft(): Int {

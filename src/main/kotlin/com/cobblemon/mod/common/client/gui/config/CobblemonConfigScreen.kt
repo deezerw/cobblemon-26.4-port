@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.config
 
+import com.cobblemon.mod.common.client.gui.ScreenCompat
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.client.gui.CobblemonRenderable
 import com.cobblemon.mod.common.config.CobblemonConfig
@@ -112,6 +113,6 @@ class CobblemonConfigScreen(
     }
 
     override fun onClose() {
-        minecraft?.setScreenAndShow(previousScreen)
+        minecraft?.let { if (previousScreen != null) it.setScreenAndShow(previousScreen) else ScreenCompat.clearScreen(it) }
     }
 }

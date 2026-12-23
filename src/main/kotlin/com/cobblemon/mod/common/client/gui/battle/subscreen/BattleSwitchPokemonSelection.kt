@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.battle.subscreen
 
+import net.minecraft.client.gui.narration.NarrationTrigger
 import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
@@ -178,7 +179,7 @@ class BattleSwitchPokemonSelection(
         soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 1.0F))
     }
 
-    override fun narrationPriority() = NarratableEntry.NarrationPriority.HOVERED
+    override fun narrationPriority(narrationTrigger: NarrationTrigger) = NarratableEntry.NarrationPriority.HOVERED
 
     class SwitchTile(
         val selection: BattleSwitchPokemonSelection,
