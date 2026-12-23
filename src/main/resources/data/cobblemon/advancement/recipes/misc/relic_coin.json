@@ -23,7 +23,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipes": "cobblemon:relic_coin_pouch"
+        "recipes": "cobblemon:relic_pouch_from_coin"
       }
     }
   },

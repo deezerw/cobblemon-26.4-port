@@ -57,7 +57,7 @@
     },
     "has_cooking_pot_recipe": {
       "conditions": {
-        "recipes": "cobblemon:cooking_pot/leek_and_potato_stew_from_cooking_pot"
+        "recipes": "cobblemon:leek_and_potato_stew"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
