@@ -50,6 +50,7 @@ import net.minecraft.resources.Identifier
 import net.minecraft.util.valueproviders.UniformInt
 import net.minecraft.world.effect.MobEffects
 import net.minecraft.world.entity.EntityType
+import net.minecraft.world.entity.EntityTypes
 import net.minecraft.world.level.BlockGetter
 import net.minecraft.world.level.block.*
 import net.minecraft.world.level.block.state.BlockBehaviour
@@ -67,9 +68,9 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
     override val registry: Registry<Block> = BuiltInRegistries.BLOCK
     override val resourceKey: ResourceKey<Registry<Block>> = Registries.BLOCK
 
-    val APRICORN_BLOCK_SET_TYPE = BlockSetType("apricorn")
+    val APRICORN_BLOCK_SET_TYPE = BlockSetType.DEFAULT_WOOD
     val APRICORN_WOOD_TYPE = WoodType.register(WoodType("apricorn", APRICORN_BLOCK_SET_TYPE))
-    val SACCHARINE_BLOCK_SET_TYPE = BlockSetType("saccharine")
+    val SACCHARINE_BLOCK_SET_TYPE = BlockSetType.DEFAULT_WOOD
     val SACCHARINE_WOOD_TYPE = WoodType.register(WoodType("saccharine", SACCHARINE_BLOCK_SET_TYPE))
 
     // Evolution Ores
@@ -201,7 +202,7 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
             MapColor.PLANT
         ).strength(0.2F).randomTicks().sound(BlockSoundSets.GRASS).noOcclusion()
             .isValidSpawn { _: BlockState?, _: BlockGetter?, _: BlockPos?, entity: EntityType<*>? ->
-                entity === EntityType.OCELOT || entity === EntityType.PARROT
+                entity === EntityTypes.OCELOT || entity === EntityTypes.PARROT
             }.isSuffocating { _: BlockState?, _: BlockGetter?, _: BlockPos? ->
                 false
             }.isViewBlocking { _: BlockState?, _: BlockGetter?, _: BlockPos? ->
@@ -215,7 +216,7 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
     @JvmField
     val SACCHARINE_FENCE_GATE = this.create("saccharine_fence_gate", { FenceGateBlock(SACCHARINE_WOOD_TYPE, BlockBehaviour.Properties.of().mapColor(SACCHARINE_PLANKS.defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).sound(BlockSoundSets.WOOD).ignitedByLava().forceSolidOn()) })
     @JvmField
-    val SACCHARINE_BUTTON = this.create("saccharine_button", { woodenButton(BlockSetType.OAK) })
+    val SACCHARINE_BUTTON = this.create("saccharine_button", { woodenButton(BlockSetType.DEFAULT_WOOD) })
     @JvmField
     val SACCHARINE_PRESSURE_PLATE = this.create("saccharine_pressure_plate", { PressurePlateBlockInvoker.`cobblemon$create`(SACCHARINE_BLOCK_SET_TYPE, BlockBehaviour.Properties.of().mapColor(SACCHARINE_PLANKS.defaultMapColor()).instrument(NoteBlockInstrument.BASS).noCollision().strength(0.5F).sound(BlockSoundSets.WOOD)) })
     @JvmField

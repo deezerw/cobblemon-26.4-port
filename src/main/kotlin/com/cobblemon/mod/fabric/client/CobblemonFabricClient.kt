@@ -73,6 +73,7 @@ import net.minecraft.server.packs.resources.PreparableReloadListener
 import net.minecraft.world.InteractionHand
 import net.minecraft.world.entity.Entity
 import net.minecraft.world.entity.EntityType
+import net.minecraft.world.entity.EntityTypes
 import net.minecraft.world.level.block.Block
 import net.minecraft.world.level.block.entity.BlockEntity
 import net.minecraft.world.level.block.entity.BlockEntityType
@@ -140,7 +141,7 @@ class CobblemonFabricClient: ClientModInitializer, CobblemonClientImplementation
         }
 
         LivingEntityRenderLayerRegistrationCallback.EVENT.register { entityType, renderer, helper, _ ->
-            if (entityType == EntityType.PLAYER && renderer is AvatarRenderer<*>) {
+            if (entityType == EntityTypes.PLAYER && renderer is AvatarRenderer<*>) {
                 CobblemonClient.onAddLayer(renderer) { helper.register(it) }
             }
         }

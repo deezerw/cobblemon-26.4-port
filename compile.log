@@ -8,39 +8,10 @@ Fabric Loom: 1.19.7
 > Task :generateBuildDetails UP-TO-DATE
 > Task :compileKotlin
 w: The argument '-Xjvm-default' is deprecated since Kotlin 2.2.0. It will be removed in one of the future releases. Use `-jvm-default` instead.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'canOpenByWindCharge'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'canButtonBeActivatedByArrows'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'pressurePlateSensitivity'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'blockSoundSet'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'doorClose'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'doorOpen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'trapdoorClose'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'trapdoorOpen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'pressurePlateClickOff'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'pressurePlateClickOn'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'buttonClickOff'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'buttonClickOn'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:48 Argument type mismatch: actual type is 'String', but 'Boolean' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:71:39 Unresolved reference 'register'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'canOpenByWindCharge'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'canButtonBeActivatedByArrows'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'pressurePlateSensitivity'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'blockSoundSet'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'doorClose'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'doorOpen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'trapdoorClose'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'trapdoorOpen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'pressurePlateClickOff'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'pressurePlateClickOn'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'buttonClickOff'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:37 No value passed for parameter 'buttonClickOn'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:50 Argument type mismatch: actual type is 'String', but 'Boolean' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:73:41 Unresolved reference 'register'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:204:39 Unresolved reference 'OCELOT'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:204:71 Unresolved reference 'PARROT'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:207:30 Argument type mismatch: actual type is '(BlockState?, BlockGetter?, BlockPos?) -> Boolean', but '(BlockState, BlockGetter, BlockPos, AABB) -> Boolean' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:218:90 Unresolved reference 'OAK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1311:81 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72:39 Unresolved reference 'register'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:74:41 Unresolved reference 'register'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:208:30 Argument type mismatch: actual type is '(BlockState?, BlockGetter?, BlockPos?) -> Boolean', but '(BlockState, BlockGetter, BlockPos, AABB) -> Boolean' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1312:81 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonCallbacks.kt:62:44 Argument type mismatch: actual type is 'Predicate<Identifier>', but 'ResourceManager.Selector' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonCallbacks.kt:63:50 Argument type mismatch: actual type is 'Predicate<Identifier>', but 'ResourceManager.Selector' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:65:33 Unresolved reference 'SignItem'.
@@ -98,8 +69,7 @@ fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, a
 
 fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, isInvalidPosition: Predicate<BlockState>): Boolean:
   No value passed for parameter 'isInvalidPosition'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/WorldMoLangFunctions.kt:150:54 Unresolved reference 'LIGHTNING_BOLT'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/WorldMoLangFunctions.kt:278:50 Unresolved reference 'COMMAND'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/WorldMoLangFunctions.kt:279:50 Unresolved reference 'COMMAND'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:457:14 Assignment type mismatch: actual type is 'WeatheringCopperCollection<Item>', but 'Item' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/PokedexEntry.kt:94:80 Argument type mismatch: actual type is 'List<PokedexForm>', but 'MutableList<PokedexForm>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/PokedexEntry.kt:94:87 Argument type mismatch: actual type is 'List<PokedexCosmeticVariation>', but 'MutableList<PokedexCosmeticVariation>' was expected.
@@ -143,7 +113,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleEventTrigger.kt:80:68 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleEventTrigger.kt:80:68 Candidate 'fun <T> RegistryFriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): List<T>' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleEventTrigger.kt:80:97 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/SpawnCause.kt:28:42 Unresolved reference 'PLAYER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/position/SpawnablePosition.kt:117:29 No value passed for parameter 'sectionZ'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/position/SpawnablePosition.kt:117:48 Argument type mismatch: actual type is 'ChunkPos', but 'Int' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/position/SpawnablePosition.kt:117:74 Argument type mismatch: actual type is '(??? (Unknown lambda parameter type)) -> ??? (Unknown lambda return type)', but 'Structure' was expected.
@@ -173,31 +142,29 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MagnetBlock.kt:45:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MintBlock.kt:134:75 Cannot infer type for type parameter 'T2'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MintBlock.kt:136:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<MintBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:76:66 Unresolved reference 'FOX'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:76:100 Unresolved reference 'BEE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:90:20 No value passed for parameter 'source'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:91:20 No value passed for parameter 'source'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:29:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:29:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<OrbBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:45:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PlaqueBlock.kt:28:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PlaqueBlock.kt:28:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<PlaqueBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PlaqueBlock.kt:48:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:73:40 Unresolved reference 'WHITE_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:74:48 Unresolved reference 'ORANGE_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:75:49 Unresolved reference 'MAGENTA_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:76:52 Unresolved reference 'LIGHT_BLUE_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:77:48 Unresolved reference 'YELLOW_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:78:53 Unresolved reference 'LIME_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:79:46 Unresolved reference 'PINK_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:80:46 Unresolved reference 'GRAY_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:81:52 Unresolved reference 'LIGHT_GRAY_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:82:46 Unresolved reference 'CYAN_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:83:48 Unresolved reference 'PURPLE_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:84:46 Unresolved reference 'BLUE_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:85:47 Unresolved reference 'BROWN_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:86:47 Unresolved reference 'GREEN_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:87:45 Unresolved reference 'RED_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:88:47 Unresolved reference 'BLACK_CANDLE'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:73:47 Unresolved reference 'white' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:74:55 Unresolved reference 'orange' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:75:56 Unresolved reference 'magenta' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:76:59 Unresolved reference 'lightBlue' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:77:55 Unresolved reference 'yellow' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:78:60 Unresolved reference 'lime' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:79:53 Unresolved reference 'pink' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:80:53 Unresolved reference 'gray' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:81:59 Unresolved reference 'lightGray' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:82:53 Unresolved reference 'cyan' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:83:55 Unresolved reference 'purple' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:84:53 Unresolved reference 'blue' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:85:54 Unresolved reference 'brown' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:86:54 Unresolved reference 'green' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:87:52 Unresolved reference 'red' on receiver of type 'Block'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:88:54 Unresolved reference 'black' on receiver of type 'Block'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:138:78 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:139:9 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<PokeSnackBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RingTargetBlock.kt:101:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
@@ -342,8 +309,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/NPCClientDelegate.kt:51:82 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'animation'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'sendToSwingingEntity'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:237:55 Cannot access 'field xpos: Double': it is private in 'net.minecraft.client.MouseHandler'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:238:55 Cannot access 'field ypos: Double': it is private in 'net.minecraft.client.MouseHandler'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:129:5 'extractListItems' overrides nothing. Potential signatures for overriding:
 fun extractListItems(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:39 Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
@@ -754,11 +719,10 @@ static fun <V : Any, T : V> register(registry: WritableRegistry<V>, key: Resourc
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:376:9 Unresolved reference 'CompostableRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:51:52 Unresolved reference 'BlockEntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:52:52 Unresolved reference 'EntityRendererRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:143:42 Unresolved reference 'PLAYER'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:150:79 Too many arguments for 'constructor(): CobblemonModelPipRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:150:94 Unresolved reference 'renderBuffers' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:168:9 Unresolved reference 'BlockEntityRendererRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:172:9 Unresolved reference 'EntityRendererRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:151:79 Too many arguments for 'constructor(): CobblemonModelPipRenderer'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:151:94 Unresolved reference 'renderBuffers' on receiver of type 'Minecraft'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:169:9 Unresolved reference 'BlockEntityRendererRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:173:9 Unresolved reference 'EntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/CobblemonFabricDataGenerator.kt:25:14 None of the following candidates is applicable:
 
 fun <T : DataProvider> addProvider(p0: FabricDataGenerator.Pack.Factory<T>): T
@@ -862,10 +826,10 @@ FAILURE: Build failed with an exception.
 * What went wrong:
 Execution failed for task ':compileKotlin' (registered by plugin 'org.jetbrains.kotlin.jvm').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: NO_VALUE_FOR_PARAMETER
+   > Kotlin compiler: UNRESOLVED_REFERENCE
        Kotlin compiler error
-         No value passed for parameter 'canOpenByWindCharge'.
-         Location: /home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70
+         Unresolved reference 'register'.
+         Location: /home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:72
 
 * Try:
 > Run with --stacktrace option to get the stack trace.
@@ -879,6 +843,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 51s
+BUILD FAILED in 50s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1
