@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.pokemon
 
+import com.cobblemon.mod.common.client.render.legacy.drawText
 import net.minecraft.util.LightCoordsUtil
 import com.cobblemon.mod.common.client.render.legacy.LegacyMobRenderer
 import com.cobblemon.mod.common.client.render.legacy.LegacyLivingEntityRenderer
@@ -464,15 +465,15 @@ class PokemonRenderer(
             var h = (-this.font.width(label) / 2).toFloat()
             val y = 0F
             val packedLight = LightCoordsUtil.pack(15, 15)
-            this.font.drawInBatch(label, h, y, 0x20FFFFFF, false, matrix4f, vertexConsumers, DisplayMode.SEE_THROUGH, opacity, packedLight)
-            this.font.drawInBatch(label, h, y, -1, false, matrix4f, vertexConsumers, DisplayMode.NORMAL, 0, packedLight)
+            vertexConsumers.drawText(matrices, label, h, y, 0x20FFFFFF, false, DisplayMode.SEE_THROUGH, opacity, packedLight)
+            vertexConsumers.drawText(matrices, label, h, y, -1, false, DisplayMode.NORMAL, 0, packedLight)
 
             if (CobblemonClient.clientPlayerData.showChallengeLabel && entity.canBattle(player)) {
                 val sendOutBinding = PartySendBinding.boundKey().displayName
                 val battlePrompt = lang("challenge_label", sendOutBinding)
                 h = (-this.font.width(battlePrompt) / 2).toFloat()
-                this.font.drawInBatch(battlePrompt, h, y + 10, 0x20FFFFFF, false, matrix4f, vertexConsumers, DisplayMode.SEE_THROUGH, opacity, packedLight)
-                this.font.drawInBatch(battlePrompt, h, y + 10, -1, false, matrix4f, vertexConsumers, DisplayMode.NORMAL, 0, packedLight)
+                vertexConsumers.drawText(matrices, battlePrompt, h, y + 10, 0x20FFFFFF, false, DisplayMode.SEE_THROUGH, opacity, packedLight)
+                vertexConsumers.drawText(matrices, battlePrompt, h, y + 10, -1, false, DisplayMode.NORMAL, 0, packedLight)
             }
             matrices.popPose()
         }

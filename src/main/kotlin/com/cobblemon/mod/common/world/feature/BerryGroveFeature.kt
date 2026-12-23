@@ -15,7 +15,9 @@ import com.cobblemon.mod.common.api.berry.BerryHelper
 import com.cobblemon.mod.common.api.tags.CobblemonBlockTags
 import com.cobblemon.mod.common.block.BerryBlock
 import com.cobblemon.mod.common.util.weightedSelection
+import net.minecraft.core.BlockPos
 import net.minecraft.core.Vec3i
+import net.minecraft.util.RandomSource
 import net.minecraft.data.worldgen.placement.PlacementUtils
 import net.minecraft.util.valueproviders.ClampedNormalInt
 import net.minecraft.world.level.WorldGenLevel
@@ -33,6 +35,14 @@ class BerryGroveFeature() : ConfiguredCobblemonFeature<NoneFeatureConfiguration>
         val CODEC: MapCodec<out Feature> = NoneFeatureConfiguration.MAP_CODEC.xmap({ BerryGroveFeature() }, { NoneFeatureConfiguration })
     }
     override fun codec(): MapCodec<out Feature> = CODEC
+
+    // shortcut: placed directly with the same checks the inline placed feature ran (replaceable block, wild soil below)
+    private fun placeBerry(level: WorldGenLevel, random: RandomSource, pos: BlockPos, state: BlockStateProvider): Boolean {
+        if (!level.getBlockState(pos).`is`(CobblemonBlockTags.BERRY_REPLACEABLE)) return false
+        if (!level.getBlockState(pos.below()).`is`(CobblemonBlockTags.BERRY_WILD_SOIL)) return false
+        level.setBlock(pos, state.getState(level, random, pos), 2)
+        return true
+    }
 
     override fun placeWith(context: FeaturePlaceContext<NoneFeatureConfiguration>): Boolean {
         val worldGenLevel: WorldGenLevel = context.level()
@@ -53,17 +63,11 @@ class BerryGroveFeature() : ConfiguredCobblemonFeature<NoneFeatureConfiguration>
             (cond.getGroveSize(random).takeIf { cond.canSpawn(berry, biome) } ) ?: 0
         } ?: 0
         var numTreesLeftToGen = numTreesToGen
-        val defTreeState = BlockStateProvider.simple(pickedTree.defaultBlockState().setValue(BerryBlock.WAS_GENERATED, true))
+        val defTreeState = BlockStateProvider.of(pickedTree.defaultBlockState().setValue(BerryBlock.WAS_GENERATED, true))
 
         val randomTreeStateProvider = RandomizedIntStateProvider(
             defTreeState, BerryBlock.AGE,
             ClampedNormalInt.of(4f, 1f, 3, 5))
-        val blockPlaceFeature = PlacementUtils.inlinePlaced(
-            SIMPLE_BLOCK,
-            SimpleBlockConfiguration(randomTreeStateProvider),
-            BlockPredicateFilter.forPredicate(BlockPredicate.matchesTag(CobblemonBlockTags.BERRY_REPLACEABLE)),
-            BlockPredicateFilter.forPredicate(BlockPredicate.matchesTag(Vec3i(0, -1, 0), CobblemonBlockTags.BERRY_WILD_SOIL))
-        ).value()
         val possiblePositions = listOf(
             origin.north(),
             origin.north().east(),
@@ -92,7 +96,7 @@ class BerryGroveFeature() : ConfiguredCobblemonFeature<NoneFeatureConfiguration>
         ).shuffled()
         for (dir in possiblePositions) {
             if (numTreesLeftToGen > 0) {
-                if (blockPlaceFeature?.place(worldGenLevel, context.chunkGenerator(), random, dir) == true) {
+                if (placeBerry(worldGenLevel, random, dir, randomTreeStateProvider)) {
                     worldGenLevel.blockUpdated(dir, worldGenLevel.getBlockState(dir).block)
                     numTreesLeftToGen--
                     val below = worldGenLevel.getBlockState(dir.below())

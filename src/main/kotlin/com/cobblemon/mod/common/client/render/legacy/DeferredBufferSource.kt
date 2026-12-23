@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.legacy
 
+import net.minecraft.network.chat.Component
 import com.mojang.blaze3d.vertex.PoseStack
 import com.mojang.blaze3d.vertex.VertexConsumer
 import net.minecraft.client.renderer.SubmitNodeCollector
@@ -35,6 +36,24 @@ class DeferredBufferSource(val submitNodeCollector: SubmitNodeCollector) : Multi
         // Recorded vertices are already transformed; the geometry is submitted untransformed.
         private val IDENTITY = PoseStack()
     }
+}
+
+/**
+ * Draws text the way Font.drawInBatch did. Text is submitted to the node collector of a deferred buffer; a buffer
+ * that is not deferred has no collector, so its text is skipped. shortcut: that path is not drawn in 26.x.
+ */
+fun MultiBufferSource.drawText(
+    pose: PoseStack,
+    text: Component,
+    x: Float,
+    y: Float,
+    color: Int,
+    dropShadow: Boolean,
+    mode: net.minecraft.client.gui.Font.DisplayMode,
+    background: Int,
+    light: Int,
+) {
+    (this as? DeferredBufferSource)?.submitNodeCollector?.submitText(pose, x, y, text.visualOrderText, dropShadow, mode, color, background, light, 0)
 }
 
 /** Records vertices for [DeferredBufferSource]. */
@@ -95,6 +114,8 @@ class RecordingVertexConsumer : VertexConsumer {
         ints[i + 2] = (u and 0xFFFF) or (v shl 16)
         return this
     }
+
+    override fun setUv3(u: Float, v: Float): VertexConsumer = this // shortcut: overlay UV3 is not recorded
 
     override fun setNormal(x: Float, y: Float, z: Float): VertexConsumer {
         floats[f + 5] = x

@@ -105,10 +105,10 @@ object LootInjector {
         return LootPool.lootPool()
             .add(
                 NestedLootTable
-                    .lootTableReference(ResourceKey.create(Registries.LOOT_TABLE, resulting))
+                    .lootTableReference(net.minecraft.core.Holder.Reference.createStandAlone(object : net.minecraft.core.HolderOwner<net.minecraft.world.level.storage.loot.LootTable> {}, ResourceKey.create(Registries.LOOT_TABLE, resulting))) // shortcut: the table holder is unbound until the loot registry resolves it
                     .setWeight(1)
             )
-            .setBonusRolls(UniformGenerator.between(0F, 1F))
+            .setBonusRolls(net.minecraft.core.Holder.direct(net.minecraft.world.level.storage.loot.providers.number.floats.UniformGenerator(net.minecraft.core.Holder.direct(net.minecraft.world.level.storage.loot.providers.number.floats.ConstantValue(0F)), net.minecraft.core.Holder.direct(net.minecraft.world.level.storage.loot.providers.number.floats.ConstantValue(1F)))))
     }
 
 }

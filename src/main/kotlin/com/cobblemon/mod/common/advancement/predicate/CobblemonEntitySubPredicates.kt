@@ -16,13 +16,13 @@ import net.minecraft.core.registries.BuiltInRegistries
 import net.minecraft.core.registries.Registries
 import net.minecraft.resources.ResourceKey
 
-object CobblemonEntitySubPredicates : PlatformRegistry<Registry<MapCodec<out EntitySubPredicate>>, ResourceKey<Registry<MapCodec<out EntitySubPredicate>>>, MapCodec<out EntitySubPredicate>>() {
+object CobblemonEntitySubPredicates : PlatformRegistry<Registry<com.mojang.serialization.Codec<out EntitySubPredicate>>, ResourceKey<Registry<com.mojang.serialization.Codec<out EntitySubPredicate>>>, com.mojang.serialization.Codec<out EntitySubPredicate>>() {
 
     @JvmStatic
-    val POKE_POBBER = this.create("poke_bobber", FishingBobberPredicate.CODEC)
+    val POKE_POBBER = this.create("poke_bobber", FishingBobberPredicate.CODEC.codec())
 
-    override val registry: Registry<MapCodec<out EntitySubPredicate>> = BuiltInRegistries.ENTITY_SUB_PREDICATE_TYPE
+    override val registry: Registry<com.mojang.serialization.Codec<out EntitySubPredicate>> = BuiltInRegistries.ENTITY_SUB_PREDICATE_TYPE
 
-    override val resourceKey: ResourceKey<Registry<MapCodec<out EntitySubPredicate>>> = Registries.ENTITY_SUB_PREDICATE_TYPE
+    override val resourceKey: ResourceKey<Registry<com.mojang.serialization.Codec<out EntitySubPredicate>>> = Registries.ENTITY_SUB_PREDICATE_TYPE
 
 }

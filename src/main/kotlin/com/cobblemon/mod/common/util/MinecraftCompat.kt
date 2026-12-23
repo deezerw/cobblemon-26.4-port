@@ -122,7 +122,7 @@ val ItemStack.eatingSound: net.minecraft.sounds.SoundEvent
         val item = item
         if (item is com.cobblemon.mod.common.item.LegacyUseEffectsItem) return item.getEatingSound()
         val consumable = get(net.minecraft.core.component.DataComponents.CONSUMABLE)
-        if (consumable != null && consumable.animation() == net.minecraft.world.item.ItemUseAnimation.EAT) return consumable.sound().value()
+        if (consumable != null && consumable.animation() == net.minecraft.world.item.ItemUseAnimation.EAT) return consumable.sound().map { it.value() }.orElse(net.minecraft.sounds.SoundEvents.GENERIC_EAT.value())
         return net.minecraft.sounds.SoundEvents.GENERIC_EAT.value()
     }
 

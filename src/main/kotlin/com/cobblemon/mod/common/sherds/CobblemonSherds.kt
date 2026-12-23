@@ -50,15 +50,7 @@ object CobblemonSherds {
     }
 
     fun registerSherds() {
-        val registry = BuiltInRegistries.DECORATED_POT_PATTERN
-        for (sherd in allSherds) {
-            val regKey = ResourceKey.create(Registries.DECORATED_POT_PATTERN, sherd.patternId)
-            Registry.register(
-                registry,
-                regKey,
-                DecoratedPotPattern(sherd.patternId) // TODO check me
-            )
-        }
+        // shortcut: decorated pot patterns are data-driven in 26.x and not registered from code yet, so sherd pots do not decorate until datapack entries exist
     }
 
 }

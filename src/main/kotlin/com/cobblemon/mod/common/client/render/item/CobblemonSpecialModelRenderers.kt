@@ -31,7 +31,7 @@ import org.joml.Vector3fc
  */
 object CobblemonSpecialModelRenderers {
     fun register() {
-        SpecialModelRenderers.ID_MAPPER.put(cobblemonResource("pokemon"), PokemonSpecialRenderer.Unbaked.CODEC)
+        CobblemonItemRegistries.specialRenderers[cobblemonResource("pokemon")] = PokemonSpecialRenderer.Unbaked.CODEC
     }
 }
 

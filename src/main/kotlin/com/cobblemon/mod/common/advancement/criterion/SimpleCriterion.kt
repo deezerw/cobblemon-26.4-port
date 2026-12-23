@@ -29,7 +29,7 @@ class SimpleCriterionTrigger<T, C : SimpleCriterionCondition<T>>(
 abstract class SimpleCriterionCondition<T>(
     val playerCtx: Optional<EntityPredicate>
 ) : SimpleCriterionTrigger.SimpleInstance {
-    override fun player() = playerCtx
+    override fun player() = net.minecraft.advancements.predicates.entity.EntityPredicate.wrap(playerCtx)
 
     abstract fun matches(player: ServerPlayer, context: T): Boolean
 }

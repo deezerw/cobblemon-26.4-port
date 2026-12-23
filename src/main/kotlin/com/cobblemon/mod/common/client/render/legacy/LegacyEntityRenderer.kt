@@ -118,9 +118,9 @@ abstract class LegacyEntityRenderer<T : Entity>(context: EntityRendererProvider.
         val k = (g * 255.0F).toInt() shl 24
         val font = this.font
         val h = (-font.width(component) / 2).toFloat()
-        font.drawInBatch(component, h, j.toFloat(), 553648127, false, matrix4f, buffer, if (notDiscrete) Font.DisplayMode.SEE_THROUGH else Font.DisplayMode.NORMAL, k, packedLight)
+        buffer.drawText(poseStack, component, h, j.toFloat(), 553648127, false, if (notDiscrete) Font.DisplayMode.SEE_THROUGH else Font.DisplayMode.NORMAL, k, packedLight)
         if (notDiscrete) {
-            font.drawInBatch(component, h, j.toFloat(), -1, false, matrix4f, buffer, Font.DisplayMode.NORMAL, 0, packedLight)
+            buffer.drawText(poseStack, component, h, j.toFloat(), -1, false, Font.DisplayMode.NORMAL, 0, packedLight)
         }
         poseStack.popPose()
     }
@@ -254,7 +254,7 @@ abstract class LegacyLivingEntityRenderer<T : LivingEntity, M : LegacyEntityMode
     protected open fun getRenderType(entity: T, bodyVisible: Boolean, translucent: Boolean, glowing: Boolean): RenderType? {
         val texture = this.getTextureLocation(entity)
         return if (translucent) {
-            RenderTypes.entityTranslucentCullItemTarget(texture)
+            RenderTypes.entityTranslucentCull(texture)
         } else if (bodyVisible) {
             this.model.renderType(texture)
         } else {
@@ -298,7 +298,7 @@ abstract class LegacyLivingEntityRenderer<T : LivingEntity, M : LegacyEntityMode
         }
     }
 
-    protected open fun getAttackAnim(entity: T, partialTick: Float): Float = entity.getAttackAnim(partialTick)
+    protected open fun getAttackAnim(entity: T, partialTick: Float): Float = entity.getSwingAnimation(partialTick)
 
     protected open fun getBob(entity: T, partialTick: Float): Float = entity.tickCount + partialTick
 
@@ -332,7 +332,7 @@ abstract class LegacyLivingEntityRenderer<T : LivingEntity, M : LegacyEntityMode
             }
         }
 
-        return Minecraft.renderNames() && entity !== minecraft.getCameraEntity() && visible && !entity.isVehicle
+        return !Minecraft.getInstance().gui.hud.isHidden && entity !== minecraft.getCameraEntity() && visible && !entity.isVehicle
     }
 
     companion object {

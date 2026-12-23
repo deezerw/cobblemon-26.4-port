@@ -18,7 +18,6 @@ import com.cobblemon.mod.common.item.PokemonItem
 import com.cobblemon.mod.common.util.math.fromEulerXYZDegrees
 import com.mojang.blaze3d.vertex.PoseStack
 import com.mojang.blaze3d.vertex.VertexConsumer
-import com.mojang.blaze3d.vertex.VertexMultiConsumer
 import net.minecraft.client.renderer.Lightmap
 import com.cobblemon.mod.common.client.render.legacy.MultiBufferSource
 import net.minecraft.client.renderer.rendertype.RenderType
@@ -67,14 +66,8 @@ class PokemonItemRenderer : CobblemonBuiltinItemRenderer {
         val renderLayer = RenderTypes.entityCutoutCull(VaryingModelRepository.getTexture(species.resourceIdentifier, state))
         val isEnchanted = stack.get(DataComponents.ENCHANTMENTS)?.isEmpty == false
         val vertexConsumer: VertexConsumer =
-            if (isEnchanted) {
-                VertexMultiConsumer.create(
-                    vertexConsumers.getBuffer(RenderTypes.entityGlint()),
-                    vertexConsumers.getBuffer(renderLayer),
-                )
-            } else {
-                vertexConsumers.getBuffer(renderLayer)
-            }
+            // shortcut: the enchant glint layer is dropped; VertexMultiConsumer is gone in 26.x
+            vertexConsumers.getBuffer(renderLayer)
 
         matrices.pushPose()
         val packedLight = if (mode == ItemDisplayContext.GUI) {

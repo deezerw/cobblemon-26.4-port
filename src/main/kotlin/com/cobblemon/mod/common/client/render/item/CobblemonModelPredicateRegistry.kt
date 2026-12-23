@@ -43,7 +43,7 @@ object CobblemonModelPredicateRegistry {
     private fun register(id: Identifier, function: (ItemStack, ClientLevel?, LivingEntity?, Int) -> Float) {
         lateinit var codec: MapCodec<Property>
         codec = MapCodec.unit { Property(function, codec) }
-        RangeSelectItemModelProperties.ID_MAPPER.put(id, codec)
+        CobblemonItemRegistries.rangeProperties[id] = codec
     }
 
     private class Property(
@@ -67,7 +67,7 @@ object CobblemonModelPredicateRegistry {
     }
 
     fun registerPredicates() {
-        SelectItemModelProperties.ID_MAPPER.put(cobblemonResource("tm_type"), TMTypeProperty.TYPE)
+        CobblemonItemRegistries.selectProperties[cobblemonResource("tm_type")] = TMTypeProperty.TYPE
         CobblemonSpecialModelRenderers.register()
 
         val rods = listOf(

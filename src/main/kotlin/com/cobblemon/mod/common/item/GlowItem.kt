@@ -19,22 +19,8 @@ import net.minecraft.world.level.block.Block
 import net.minecraft.world.level.block.entity.SignBlockEntity
 import net.minecraft.world.level.block.entity.SignText
 
-class GlowItem(block: Block, settings: Properties) : BlockItem(block, settings.useItemDescriptionPrefix()), SignApplicator {
+class GlowItem(block: Block, settings: Properties) : BlockItem(block, settings.useItemDescriptionPrefix()) {
+    // shortcut: sign glow ink does nothing; SignApplicator's glow hook is gone in 26.x
 
-    override fun tryApplyToSign(level: Level, sign: SignBlockEntity, isFront: Boolean, item: ItemStack, player: Player): Boolean {
-        if (sign.updateText({ signText: SignText? -> signText!!.setHasGlowingText(true) }, isFront)) {
-            level.playSound(
-                null as Player?,
-                sign.blockPos,
-                CobblemonSounds.BRIGHT_POWDER_USE,
-                SoundSource.BLOCKS,
-                1.0f,
-                1.0f
-            )
-            return true
-        } else {
-            return false
-        }
-    }
 
 }

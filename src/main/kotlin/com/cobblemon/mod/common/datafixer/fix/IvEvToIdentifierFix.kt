@@ -36,8 +36,8 @@ class IvEvToIdentifierFix(outputSchema: Schema) : PokemonFix(outputSchema) {
     }
 
     private fun getStatIdFromLiteral(key: Dynamic<*>): Dynamic<*> {
-        return DataFixUtils.orElse(key.asString().result().map { literal ->
-            this.stringToStat[literal]?.let { key.createString(it.toString()) }
+        return DataFixUtils.orElse(key.asString().result().flatMap { literal ->
+            java.util.Optional.ofNullable(this.stringToStat[literal]?.let { key.createString(it.toString()) })
         }, key)
     }
 

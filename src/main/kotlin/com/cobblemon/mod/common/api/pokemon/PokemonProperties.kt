@@ -572,9 +572,10 @@ open class PokemonProperties {
 
             if (!pokemon.heldItem.`is`(result.item)) return@takeIf true
 
-            for (entry in result.components.entrySet()) {
-                val targetPropValue = pokemon.heldItem.get(entry.key)
-                if (targetPropValue != entry.value.get()) {
+            for (entry in result.components.split().added()) {
+                @Suppress("UNCHECKED_CAST")
+                val targetPropValue = pokemon.heldItem.get(entry.type() as net.minecraft.core.component.DataComponentType<Any>)
+                if (targetPropValue != entry.value()) {
                     return@takeIf true
                 }
             }

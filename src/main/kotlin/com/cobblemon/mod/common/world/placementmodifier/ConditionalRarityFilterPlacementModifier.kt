@@ -41,7 +41,7 @@ class ConditionalRarityFilterPlacementModifier(
         }
     }
 
-    override fun codec(): MapCodec<out PlacementModifier> = CobblemonPlacementModifierTypes.CONDITIONAL_RARITY_FILTER
+    override fun codec(): MapCodec<out net.minecraft.world.level.levelgen.placement.PlacementFilter> = CobblemonPlacementModifierTypes.CONDITIONAL_RARITY_FILTER
 
     override fun shouldPlace(context: PlacementContext, random: RandomSource, pos: BlockPos): Boolean {
         return if (predicate.test(context.level, pos)) random.nextFloat() < 1.0f / this.chance.toFloat() else true

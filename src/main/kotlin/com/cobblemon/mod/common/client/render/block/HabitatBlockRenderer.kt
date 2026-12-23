@@ -103,7 +103,7 @@ class HabitatBlockRenderer(ctx: BlockEntityRendererProvider.Context) : LegacyBlo
         }
 
         poseStack.pushPose()
-        (bufferSource as DeferredBufferSource).submitNodeCollector.submitMovingBlock(poseStack, movingBlock)
+        (bufferSource as DeferredBufferSource).submitNodeCollector.submitMovingBlock(poseStack, movingBlock, 0)
         poseStack.popPose()
 
         if (viewerHoldingHabitatBlock) {

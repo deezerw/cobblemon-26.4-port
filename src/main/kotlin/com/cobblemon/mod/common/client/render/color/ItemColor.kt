@@ -57,7 +57,7 @@ class ItemColorTintSource(val provider: ItemColor, val tintIndex: Int, private v
                     Codec.INT.optionalFieldOf("tint_index", 0).forGetter(ItemColorTintSource::tintIndex)
                 ).apply(instance) { index -> ItemColorTintSource(provider, index, codec) }
             }
-            ItemTintSources.ID_MAPPER.put(id, codec)
+            com.cobblemon.mod.common.client.render.item.CobblemonItemRegistries.tintSources[id] = codec
         }
     }
 }

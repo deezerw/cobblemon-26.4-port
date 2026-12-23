@@ -145,7 +145,7 @@ class CobblemonFabricClient: ClientModInitializer, CobblemonClientImplementation
             }
         }
 
-        CobblemonModelPredicateRegistry.registerPredicates()
+        // item model predicates are declared when their registries bootstrap (see CobblemonItemRegistries)
         // 3D models inside GUIs (party, PC, Pokedex, summary, starter selection) are drawn as picture-in-picture elements.
         PictureInPictureRendererRegistry.register { CobblemonModelPipRenderer() }
     }

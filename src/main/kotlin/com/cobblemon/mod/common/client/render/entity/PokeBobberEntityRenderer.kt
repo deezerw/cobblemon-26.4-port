@@ -188,7 +188,7 @@ class PokeBobberEntityRenderer(context: EntityRendererProvider.Context?) : Legac
         if ((item !is PokerodItem) || item.pokeRodId != pokeRodId) {
             armOffset = -armOffset
         }
-        val handSwingProgress = playerEntity.getAttackAnim(tickDelta)
+        val handSwingProgress = playerEntity.getSwingAnimation(tickDelta)
         val swingAngle = Mth.sin((Mth.sqrt(handSwingProgress) * Math.PI.toFloat()).toDouble())
         val bodyYawRadians = Mth.lerp(tickDelta, playerEntity.yBodyRotO, playerEntity.yBodyRot) * (Math.PI.toFloat() / 180)
         val sinBodyYaw = Mth.sin(bodyYawRadians.toDouble()).toDouble()

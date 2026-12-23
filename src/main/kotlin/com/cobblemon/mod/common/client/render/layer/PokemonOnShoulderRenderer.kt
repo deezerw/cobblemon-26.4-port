@@ -303,17 +303,10 @@ class PokemonOnShoulderRenderer(renderLayerParent: RenderLayerParent<AvatarRende
             // To not crash with existing ones, this will still have the aspect issue
             if (!shoulderNbt.contains(DataKeys.SHOULDER_SPECIES)) {
                 return Pokemon.CLIENT_CODEC.decode(NbtOps.INSTANCE, shoulderNbt.getCompoundOrEmpty(DataKeys.POKEMON))
+                    .result()
                     .map { it.first }
-                    .mapOrElse<ShoulderData?>({
-                        ShoulderData(
-                            pokemonUUID,
-                            it.species,
-                            it.form,
-                            it.aspects,
-                            it.effectiveScale,
-                            it.heldItem
-                        )
-                    }, { null })
+                    .map { ShoulderData(pokemonUUID, it.species, it.form, it.aspects, it.effectiveScale, it.heldItem) }
+                    .orElse(null)
             }
             val species =
                 PokemonSpecies.getByIdentifier(Identifier.parse(shoulderNbt.getStringOr(DataKeys.SHOULDER_SPECIES, "")))

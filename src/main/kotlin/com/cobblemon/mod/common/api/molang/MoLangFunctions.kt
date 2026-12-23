@@ -491,4 +491,4 @@ object MoLangFunctions {
 
 // TODO: this one is unused. Should we move it to [MoLangFunctions] object?
 fun Either<Identifier, ExpressionLike>.runScript(runtime: MoLangRuntime): MoValue? =
-    map<MoValue?>({ CobblemonScripts.run(it, runtime) }, { it.resolve(runtime) })
+    if (left().isPresent) CobblemonScripts.run(left().get(), runtime) else right().get().resolve(runtime)

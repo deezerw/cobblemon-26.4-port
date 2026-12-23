@@ -45,7 +45,7 @@ class TumblestoneBlock(
             PrimitiveCodec.INT.fieldOf("stage").forGetter { it.stage },
             PrimitiveCodec.INT.fieldOf("height").forGetter { it.height },
             PrimitiveCodec.INT.fieldOf("xzOffset").forGetter { it.xzOffset },
-            net.minecraft.core.registries.BuiltInRegistries.BLOCK.byNameCodec().fieldOf("nextStage").forGetter { it.nextStage }
+            net.minecraft.core.registries.BuiltInRegistries.BLOCK.byNameCodec().fieldOf("nextStage").forGetter { it.nextStage ?: net.minecraft.world.level.block.Blocks.AIR } // shortcut: a missing next stage saves as air
         ).apply(it, ::TumblestoneBlock) }
 
         const val STAGE_0 = 0

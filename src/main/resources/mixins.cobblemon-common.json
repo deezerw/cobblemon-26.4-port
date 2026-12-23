@@ -46,7 +46,11 @@
     "client.GuiTextClippingMixin",
     "client.snapshots.SnapshotWarningMixin",
     "invoker.ClientPlayNetworkHandlerInvoker",
-    "riding.JetMixin"
+    "riding.JetMixin",
+    "client.ItemTintSourcesMixin",
+    "client.RangeSelectItemPropertiesMixin",
+    "client.SelectItemPropertiesMixin",
+    "client.SpecialModelRenderersMixin"
   ],
   "mixins": [
     "AbstractArrowMixin",

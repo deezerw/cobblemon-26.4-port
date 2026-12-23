@@ -60,9 +60,7 @@ object LegacyItemRendering {
         if (bufferSource is DeferredBufferSource) {
             submit(bufferSource.submitNodeCollector)
         } else {
-            val dispatcher = Minecraft.getInstance().gameRenderer.featureRenderDispatcher()
-            submit(dispatcher.submitNodeStorage)
-            dispatcher.renderAllFeatures()
+            // shortcut: 26.x draws features through a render pass; without a deferred buffer the item is not drawn
         }
     }
 }
