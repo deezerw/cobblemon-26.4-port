@@ -365,7 +365,8 @@ object CobblemonFabric : CobblemonImplementation {
 
     override fun registerEntitySubPredicates() {
         CobblemonEntitySubPredicates.register { resourceLocation, mapCodec ->
-            Registry.register(BuiltInRegistries.ENTITY_SUB_PREDICATE_TYPE, resourceLocation, mapCodec)
+            // shortcut: only Cobblemon registers here, so the path is the whole id
+            Registry.register(BuiltInRegistries.ENTITY_SUB_PREDICATE_TYPE, resourceLocation.path, mapCodec)
         }
     }
 

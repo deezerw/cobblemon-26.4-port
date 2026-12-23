@@ -511,29 +511,29 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/w
 fun test(p0: LevelAccessor, p1: BlockPos): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:55:45 Conflicting import: imported name 'UseBlockCallback' is ambiguous.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:62:45 Conflicting import: imported name 'UseBlockCallback' is ambiguous.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:368:22 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:369:22 None of the following candidates is applicable:
 
 static fun <T : Any> register(registry: Registry<in T>, name: String, value: T): T:
-  Argument type mismatch: actual type is 'Identifier', but 'String' was expected.
   Argument type mismatch: actual type is 'MapCodec<CapturedType(out EntitySubPredicate)>', but 'Codec<out EntitySubPredicate>' was expected.
 
 static fun <T : Any> register(registry: WritableRegistry<in T>, name: String, value: T): T:
   Argument type mismatch: actual type is 'Registry<Codec<out EntitySubPredicate>>', but 'WritableRegistry<in uninferred T (of fun <T : Any> register)>' was expected.
-  Argument type mismatch: actual type is 'Identifier', but 'String' was expected.
 
 static fun <V : Any, T : V> register(registry: Registry<V>, location: Identifier, value: T): T:
+  Argument type mismatch: actual type is 'String', but 'Identifier' was expected.
   Argument type mismatch: actual type is 'MapCodec<CapturedType(out EntitySubPredicate)>', but 'Codec<out EntitySubPredicate>' was expected.
 
 static fun <V : Any, T : V> register(registry: WritableRegistry<V>, location: Identifier, value: T): T:
   Argument type mismatch: actual type is 'Registry<Codec<out EntitySubPredicate>>', but 'WritableRegistry<uninferred V (of fun <V : Any, T : V> register)>' was expected.
+  Argument type mismatch: actual type is 'String', but 'Identifier' was expected.
 
 static fun <V : Any, T : V> register(registry: Registry<V>, key: ResourceKey<V>, value: T): T:
-  Argument type mismatch: actual type is 'Identifier', but 'ResourceKey<uninferred V (of fun <V : Any, T : V> register)>' was expected.
+  Argument type mismatch: actual type is 'String', but 'ResourceKey<uninferred V (of fun <V : Any, T : V> register)>' was expected.
   Argument type mismatch: actual type is 'MapCodec<CapturedType(out EntitySubPredicate)>', but 'Codec<out EntitySubPredicate>' was expected.
 
 static fun <V : Any, T : V> register(registry: WritableRegistry<V>, key: ResourceKey<V>, value: T): T:
   Argument type mismatch: actual type is 'Registry<Codec<out EntitySubPredicate>>', but 'WritableRegistry<uninferred V (of fun <V : Any, T : V> register)>' was expected.
-  Argument type mismatch: actual type is 'Identifier', but 'ResourceKey<uninferred V (of fun <V : Any, T : V> register)>' was expected.
+  Argument type mismatch: actual type is 'String', but 'ResourceKey<uninferred V (of fun <V : Any, T : V> register)>' was expected.
 
 > Task :compileKotlin FAILED
 
