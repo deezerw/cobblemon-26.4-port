@@ -41,3 +41,7 @@ fun <T : net.minecraft.world.level.block.Block> simpleCodec(factory: (net.minecr
 /** BlockPos.getBottomCenter was removed in 26.x; same value as Vec3.atBottomCenterOf. */
 val net.minecraft.core.BlockPos.bottomCenter: net.minecraft.world.phys.Vec3
     get() = net.minecraft.world.phys.Vec3.atBottomCenterOf(this)
+
+/** BlockPos.getCenter was removed in 26.x; same value as Vec3.atCenterOf. */
+val net.minecraft.core.BlockPos.center: net.minecraft.world.phys.Vec3
+    get() = net.minecraft.world.phys.Vec3.atCenterOf(this)

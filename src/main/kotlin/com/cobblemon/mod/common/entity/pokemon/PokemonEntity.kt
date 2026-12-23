@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.entity.pokemon
 
+import com.cobblemon.mod.common.util.center
 import com.cobblemon.mod.common.util.shoulderEntityLeft
 import com.cobblemon.mod.common.util.shoulderEntityRight
 import com.cobblemon.mod.common.api.net.serializers.OptionalUUIDDataSerializer

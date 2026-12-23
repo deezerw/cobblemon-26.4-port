@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.entity
 
+import com.cobblemon.mod.common.util.center
 import com.cobblemon.mod.common.util.bottomCenter
 import com.cobblemon.mod.common.util.loadAllItems
 import com.cobblemon.mod.common.util.saveAllItems

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.campfirepot
 
+import com.cobblemon.mod.common.util.center
 import com.cobblemon.mod.common.util.bottomCenter
 import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.redstone.Orientation

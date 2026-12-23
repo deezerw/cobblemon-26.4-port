@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.multiblock
 
+import com.cobblemon.mod.common.util.center
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.util.readBlockPos
 import com.cobblemon.mod.common.util.writeBlockPos

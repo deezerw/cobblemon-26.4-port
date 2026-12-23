@@ -58,3 +58,4 @@ and the feature list below is checked off.
   - Block entity NBT: ContainerHelper.load/saveAllItems now take ValueInput/ValueOutput, not HolderLookup.Provider (~10 errors, CampfireBlockEntity, DiscShelfBlockEntity).
   - Worldgen: FeaturePlaceContext, BlockStateConfiguration, ConfiguredFeature, PlacementModifierType, NoneFeatureConfiguration are not in the 26.4 jar at those names.
   - Rendering: 255 'extractRenderState' arg-count errors, 47 'extractWidgetRenderState', MultiBufferSource 99, getBuffer 31; needs the submit/RenderState pipeline.
+- Tick (04:1x): BlockPos.center shim (Vec3.atCenterOf) + imports in affected files. 2156 errors.

@@ -140,10 +140,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:24:71 Initializer type mismatch: expected 'Registry<MapCodec<out EntitySubPredicate>>', actual 'Registry<Codec<out EntitySubPredicate>>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:26:87 Initializer type mismatch: expected 'ResourceKey<Registry<MapCodec<out EntitySubPredicate>>>', actual 'ResourceKey<Registry<Codec<out EntitySubPredicate>>>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/FishingBobberPredicate.kt:22:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:62:28 No value passed for parameter 'y'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:62:28 No value passed for parameter 'z'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:62:37 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:64:54 Unresolved reference 'center' on receiver of type 'BlockPos'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:28 No value passed for parameter 'y'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:28 No value passed for parameter 'z'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:37 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:21:51 Unresolved reference 'ConfiguredFeature'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:89:42 Unresolved reference 'ConfiguredFeature'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/callback/PartySelectCallback.kt:151:101 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
@@ -722,10 +721,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedDirectionalShapeBlock.kt:60:29 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedStackableItemBlock.kt:46:96 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedStackableItemBlock.kt:47:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WallAttachedStackableItemBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:66:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:67:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CampfireBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:162:47 Unresolved reference 'center' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:230:5 'codec' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:67:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:68:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CampfireBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:231:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:39:82 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:39:88 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CampfirePotBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:112:5 'codec' overrides nothing.
@@ -788,10 +786,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:58:30 Unresolved reference 'LOGGER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/BerryBlockEntity.kt:320:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:450:39 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:464:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:451:39 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:465:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:489:37 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/DiscShelfBlockEntity.kt:238:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/DiscShelfBlockEntity.kt:263:34 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
@@ -810,9 +807,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:324:42 Argument type mismatch: actual type is 'Tag?', but 'Tag' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:340:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokemonPastureBlockEntity.kt:86:62 Unresolved reference 'center' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokemonPastureBlockEntity.kt:177:82 Unresolved reference 'center' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokemonPastureBlockEntity.kt:183:45 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/RestorationTankBlockEntity.kt:56:38 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/TMMachineBlockEntity.kt:280:58 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/TMMachineBlockEntity.kt:297:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
@@ -847,8 +841,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:162:28 Unresolved reference 'BlockPredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:166:36 Unresolved reference 'BlockPredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:171:37 Unresolved reference 'BlockPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockStructure.kt:235:82 Unresolved reference 'center' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockStructure.kt:241:45 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:108:22 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:109:28 Unresolved reference 'CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:109:71 Unresolved reference 'properties'.
@@ -2951,31 +2943,37 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/e
 fun checkFallDamage(onGround: Boolean, onState: BlockState, pos: BlockPos): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/boat/CobblemonChestBoatEntity.kt:78:51 Too many arguments for 'fun chestVehicleDestroyed(source: DamageSource, level: ServerLevel): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokeball/EmptyPokeBallEntity.kt:191:65 Unresolved reference 'WOOD_PLACE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:766:107 Unresolved reference 'center' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:770:21 Unresolved reference 'not' for operator '!'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:797:37 One type argument expected for 'class MoveControl<T : Mob> : Any, Control'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2041:5 'checkFallDamage' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:771:21 Unresolved reference 'not' for operator '!'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:771:27 None of the following candidates is applicable:
+
+fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, avoidanceTag: TagKey<Block>): Boolean:
+  No value passed for parameter 'avoidanceTag'.
+
+fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, isInvalidPosition: Predicate<BlockState>): Boolean:
+  No value passed for parameter 'isInvalidPosition'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:798:37 One type argument expected for 'class MoveControl<T : Mob> : Any, Control'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2042:5 'checkFallDamage' overrides nothing. Potential signatures for overriding:
 fun checkFallDamage(onGround: Boolean, onState: BlockState, pos: BlockPos): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2042:31 Argument type mismatch: actual type is 'Double', but 'Boolean' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2042:34 Argument type mismatch: actual type is 'Boolean', but 'BlockState' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2042:44 Argument type mismatch: actual type is 'BlockState', but 'BlockPos' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2042:51 Too many arguments for 'fun checkFallDamage(onGround: Boolean, onState: BlockState, pos: BlockPos): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2177:34 Unresolved reference 'BLACK_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2178:33 Unresolved reference 'BLUE_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2179:34 Unresolved reference 'BROWN_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2180:33 Unresolved reference 'CYAN_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2181:33 Unresolved reference 'GRAY_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2182:34 Unresolved reference 'GREEN_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2183:39 Unresolved reference 'LIGHT_BLUE_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2184:39 Unresolved reference 'LIGHT_GRAY_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2185:33 Unresolved reference 'LIME_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2186:36 Unresolved reference 'MAGENTA_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2187:35 Unresolved reference 'ORANGE_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2188:35 Unresolved reference 'PURPLE_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2189:32 Unresolved reference 'RED_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2190:35 Unresolved reference 'YELLOW_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2191:33 Unresolved reference 'PINK_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2192:31 Unresolved reference 'WHITE_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2043:31 Argument type mismatch: actual type is 'Double', but 'Boolean' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2043:34 Argument type mismatch: actual type is 'Boolean', but 'BlockState' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2043:44 Argument type mismatch: actual type is 'BlockState', but 'BlockPos' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2043:51 Too many arguments for 'fun checkFallDamage(onGround: Boolean, onState: BlockState, pos: BlockPos): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2178:34 Unresolved reference 'BLACK_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2179:33 Unresolved reference 'BLUE_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2180:34 Unresolved reference 'BROWN_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2181:33 Unresolved reference 'CYAN_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2182:33 Unresolved reference 'GRAY_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2183:34 Unresolved reference 'GREEN_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2184:39 Unresolved reference 'LIGHT_BLUE_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2185:39 Unresolved reference 'LIGHT_GRAY_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2186:33 Unresolved reference 'LIME_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2187:36 Unresolved reference 'MAGENTA_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2188:35 Unresolved reference 'ORANGE_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2189:35 Unresolved reference 'PURPLE_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2190:32 Unresolved reference 'RED_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2191:35 Unresolved reference 'YELLOW_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2192:33 Unresolved reference 'PINK_WOOL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2193:31 Unresolved reference 'WHITE_WOOL'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/sensors/FlowerSensor.kt:51:33 No value passed for parameter 'y'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/sensors/FlowerSensor.kt:51:33 No value passed for parameter 'z'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/sensors/FlowerSensor.kt:51:42 Argument type mismatch: actual type is 'BlockPos!', but 'Int' was expected.
@@ -3206,8 +3204,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/u
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:104 Argument type mismatch: actual type is 'A (of fun <A, B> A.toDF)', but 'Any' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:110 Argument type mismatch: actual type is 'B (of fun <A, B> A.toDF)', but 'Any' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:151:78 No value passed for parameter 'repeat'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/PlayerExtensions.kt:388:44 Unresolved reference 'center' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/PlayerExtensions.kt:441:14 No value passed for parameter 'prediction'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/PlayerExtensions.kt:442:14 No value passed for parameter 'prediction'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:29:1 Object 'WholeCompoundCodec' is not abstract and does not implement abstract base class member:
 fun <T : Any> keys(p0: DynamicOps<T>): Stream<T>
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:29:1 Object 'WholeCompoundCodec' is not abstract and does not implement abstract members:
@@ -3685,6 +3682,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 50s
+BUILD FAILED in 51s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1
