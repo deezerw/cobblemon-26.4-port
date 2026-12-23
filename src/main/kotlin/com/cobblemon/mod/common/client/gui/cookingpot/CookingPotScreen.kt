@@ -88,7 +88,10 @@ class CookingPotScreen(
         guiGraphics.text(this.font, this.title, this.titleLabelX, this.titleLabelY, legacyTextColour(4210752), false)
     }
 
-    override fun extractBackground(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
+    override fun extractBackground(graphics: GuiGraphicsExtractor) =
+        extractBackground(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractBackground(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
         super.extractBackground(context, mouseX, mouseY, partialTick)
         renderBg(context, partialTick, mouseX, mouseY)
     }

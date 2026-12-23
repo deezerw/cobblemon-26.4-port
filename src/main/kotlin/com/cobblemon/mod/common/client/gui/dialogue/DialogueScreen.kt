@@ -143,7 +143,10 @@ class DialogueScreen(var dialogueDTO: DialogueDTO) : Screen("gui.dialogue".asTra
         )
     }
 
-    override fun extractBackground(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {}
+    override fun extractBackground(graphics: GuiGraphicsExtractor) =
+        extractBackground(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractBackground(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {}
 
     override fun extractBlurredBackground(graphics: GuiGraphicsExtractor) {}
 

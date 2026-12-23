@@ -1168,7 +1168,10 @@ class TMMachineScreen(containerMenu: TMMachineMenu, val inventory: Inventory, ti
         return super.keyPressed(event)
     }
 
-    override fun extractBackground(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {}
+    override fun extractBackground(graphics: GuiGraphicsExtractor) =
+        extractBackground(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractBackground(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {}
 
 
     override fun extractRenderState(graphics: GuiGraphicsExtractor) =
