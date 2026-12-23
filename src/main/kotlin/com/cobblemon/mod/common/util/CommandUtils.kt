@@ -10,18 +10,20 @@ package com.cobblemon.mod.common.util
 
 import com.mojang.brigadier.builder.ArgumentBuilder
 import java.util.function.Predicate
-import net.fabricmc.fabric.api.permission.v1.PermissionContext
-import net.fabricmc.fabric.api.permission.v1.PermissionPredicates
+import net.fabricmc.fabric.impl.permission.FabricPermissionCommandCheck
 import com.mojang.brigadier.builder.LiteralArgumentBuilder
 import com.mojang.brigadier.tree.LiteralCommandNode
 import net.minecraft.commands.CommandSourceStack
 
 /**
  * Wraps a check in a requirement that 26.x's command tree accepts. Plain lambdas are rejected by the server.
- * Denies when the command source is missing from the permission context.
+ * shortcut: uses Fabric's impl [FabricPermissionCommandCheck] because the public PermissionPredicates.custom takes a constant fallback,
+ * and CommandSourceStack is not a PermissionContextOwner in 26.4. Revisit if Fabric exposes a predicate fallback.
  */
-fun commandRequirement(check: (CommandSourceStack) -> Boolean): Predicate<CommandSourceStack> =
-    PermissionPredicates.custom<CommandSourceStack>({ ctx -> ctx.get(PermissionContext.COMMAND_SOURCE_STACK)?.let(check) ?: false }, false)
+fun commandRequirement(check: (CommandSourceStack) -> Boolean): Predicate<CommandSourceStack> {
+    val test = { candidate: Any? -> candidate is CommandSourceStack && check(candidate) }
+    return FabricPermissionCommandCheck(Predicate { test(it) }, Predicate { test(it) })
+}
 
 fun <T : ArgumentBuilder<CommandSourceStack, T>> ArgumentBuilder<CommandSourceStack, T>.appendRequirement(requirement: (src: CommandSourceStack) -> Boolean): T {
     val previous = this.requirement
