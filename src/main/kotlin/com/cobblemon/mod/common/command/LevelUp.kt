@@ -17,7 +17,7 @@ import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.player
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -33,12 +33,12 @@ object LevelUp {
                 Commands.argument("player", EntityArgument.player())
                     .permission(CobblemonPermissions.LEVEL_UP_OTHER)
                     .then(
-                        Commands.argument("slot", IntegerArgumentType.integer(1, 99))
+                        Commands.argument("slot", IntegerArgument.integer(1, 99))
                             .executes { execute(it, it.player()) }
                     )
             )
             .then(
-                Commands.argument("slot", IntegerArgumentType.integer(1, 99))
+                Commands.argument("slot", IntegerArgument.integer(1, 99))
                     .requires(commandRequirement { it.entity is ServerPlayer && it.player != null })
                     .executes { execute(it, it.source.playerOrException) }
             )
@@ -47,7 +47,7 @@ object LevelUp {
     }
 
     private fun execute(context: CommandContext<CommandSourceStack>, player: ServerPlayer) : Int {
-        val slot = IntegerArgumentType.getInteger(context, "slot")
+        val slot = IntegerArgument.getInteger(context, "slot")
         val party = player.party()
         if (slot > party.size()) {
             // todo translate

@@ -18,7 +18,7 @@ import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.toBlockPos
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.StringArgumentType
+import net.minecraft.commands.arguments.StringArgument
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.world.entity.Entity
 import net.minecraft.commands.Commands
@@ -44,11 +44,11 @@ object BedrockParticleCommand {
                                 return@executes entities.sumOf { entity -> execute(it.source, effectId, entity.level() as ServerLevel, entity.position()) }
                             }
                             .then(
-                                Commands.argument("locator", StringArgumentType.word())
+                                Commands.argument("locator", StringArgument.word())
                                     .executes {
                                         val effectId = IdentifierArgument.getId(it, "effect")
                                         val entities = EntityArgument.getEntities(it, "target")
-                                        val locator = StringArgumentType.getString(it, "locator")
+                                        val locator = StringArgument.getString(it, "locator")
 
                                         return@executes entities.sumOf { entity -> execute(it.source, effectId, entity.level() as ServerLevel, entity, listOf(locator)) }
                                     }

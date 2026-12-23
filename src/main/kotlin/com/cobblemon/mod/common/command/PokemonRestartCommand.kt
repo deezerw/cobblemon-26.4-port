@@ -24,7 +24,7 @@ import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.player
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.BoolArgumentType
+import net.minecraft.commands.arguments.BooleanArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands.argument
@@ -44,8 +44,8 @@ object PokemonRestartCommand {
     fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
         val selfCommand = dispatcher.register(literal(NAME)
             .permission(CobblemonPermissions.POKEMON_EDIT_SELF)
-            .then(argument(STARTERS, BoolArgumentType.bool())
-                .executes { execute(it, it.source.playerOrException, BoolArgumentType.getBool(it, STARTERS)) }
+            .then(argument(STARTERS, BooleanArgument.bool())
+                .executes { execute(it, it.source.playerOrException, BooleanArgument.getBool(it, STARTERS)) }
             )
         )
         dispatcher.register(selfCommand.alias(ALIAS))
@@ -53,8 +53,8 @@ object PokemonRestartCommand {
         val otherCommand = dispatcher.register(literal(NAME_OTHER)
             .permission(CobblemonPermissions.POKEMON_EDIT_OTHER)
             .then(argument(PLAYER, EntityArgument.player())
-                .then(argument(STARTERS, BoolArgumentType.bool())
-                    .executes { execute(it, it.player(), BoolArgumentType.getBool(it, STARTERS)) }
+                .then(argument(STARTERS, BooleanArgument.bool())
+                    .executes { execute(it, it.player(), BooleanArgument.getBool(it, STARTERS)) }
                 )
             )
         )

@@ -11,7 +11,7 @@ package com.cobblemon.mod.common.command
 import com.cobblemon.mod.common.util.commandRequirement
 import com.cobblemon.mod.common.api.text.textClickHandlers
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.StringArgumentType
+import net.minecraft.commands.arguments.StringArgument
 import com.mojang.brigadier.builder.RequiredArgumentBuilder
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -25,7 +25,7 @@ object ClickTextCommand {
                 .requires(commandRequirement { src -> src.entity is ServerPlayer })
                 .then(
                     RequiredArgumentBuilder
-                        .argument<CommandSourceStack, String>("callback", StringArgumentType.greedyString())
+                        .argument<CommandSourceStack, String>("callback", StringArgument.greedyString())
                         .executes { ctx ->
                             val player = ctx.source.entity as ServerPlayer
                             textClickHandlers[UUID.fromString(ctx.getArgument("callback", String::class.java))]?.invoke(player)

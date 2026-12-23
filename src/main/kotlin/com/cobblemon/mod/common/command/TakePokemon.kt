@@ -14,7 +14,7 @@ import com.cobblemon.mod.common.util.party
 import com.cobblemon.mod.common.util.permission
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -28,7 +28,7 @@ object TakePokemon {
             .then(
                 Commands.argument("player", EntityArgument.player())
                     .then(
-                        Commands.argument("slot", IntegerArgumentType.integer(1, 99))
+                        Commands.argument("slot", IntegerArgument.integer(1, 99))
                             .executes(::execute)
                     )
             )
@@ -39,7 +39,7 @@ object TakePokemon {
     private fun execute(context: CommandContext<CommandSourceStack>) : Int {
         try {
             val target = EntityArgument.getPlayer(context, "player")
-            val slot = IntegerArgumentType.getInteger(context, "slot")
+            val slot = IntegerArgument.getInteger(context, "slot")
             val party = target.party()
 
             if (slot > party.size()) {

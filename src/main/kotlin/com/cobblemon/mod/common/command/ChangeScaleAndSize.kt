@@ -14,7 +14,7 @@ import com.cobblemon.mod.common.pokemon.FormData
 import com.cobblemon.mod.common.util.permission
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.FloatArgumentType
+import net.minecraft.commands.arguments.FloatArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -27,9 +27,9 @@ object ChangeScaleAndSize {
             .then(
                 Commands.argument("pokemon", SpeciesArgumentType.species())
                     .then(
-                        Commands.argument("scale", FloatArgumentType.floatArg())
-                            .then(Commands.argument("width", FloatArgumentType.floatArg())
-                                .then(Commands.argument("height", FloatArgumentType.floatArg()).executes(::execute))
+                        Commands.argument("scale", FloatArgument.floatArg())
+                            .then(Commands.argument("width", FloatArgument.floatArg())
+                                .then(Commands.argument("height", FloatArgument.floatArg()).executes(::execute))
                             )
                     )
 
@@ -39,9 +39,9 @@ object ChangeScaleAndSize {
 
     private fun execute(context: CommandContext<CommandSourceStack>) : Int {
         val pkm = SpeciesArgumentType.getPokemon(context, "pokemon")
-        val scale = FloatArgumentType.getFloat(context, "scale")
-        val width = FloatArgumentType.getFloat(context, "width")
-        val height = FloatArgumentType.getFloat(context, "height")
+        val scale = FloatArgument.getFloat(context, "scale")
+        val width = FloatArgument.getFloat(context, "width")
+        val height = FloatArgument.getFloat(context, "height")
 
         pkm.baseScale = scale
         pkm.hitbox = EntityDimensions.scalable(width, height)

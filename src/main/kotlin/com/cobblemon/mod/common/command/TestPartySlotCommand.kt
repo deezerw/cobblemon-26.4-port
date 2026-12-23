@@ -15,7 +15,7 @@ import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.player
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -34,7 +34,7 @@ object TestPartySlotCommand {
             Commands.literal(NAME)
                 .permission(CobblemonPermissions.TEST_PARTY_SLOT)
                 .then(Commands.argument(PLAYER, EntityArgument.player())
-                    .then(Commands.argument(SLOT, IntegerArgumentType.integer(1, 6))
+                    .then(Commands.argument(SLOT, IntegerArgument.integer(1, 6))
                         .then(Commands.argument(PROPERTIES, PokemonPropertiesArgumentType.properties())
                             .executes(this::execute))))
         )
@@ -42,7 +42,7 @@ object TestPartySlotCommand {
 
     private fun execute(context: CommandContext<CommandSourceStack>): Int {
         val player = context.player(PLAYER)
-        val slot = IntegerArgumentType.getInteger(context, SLOT)
+        val slot = IntegerArgument.getInteger(context, SLOT)
         val properties = PokemonPropertiesArgumentType.getPokemonProperties(context, PROPERTIES)
         val target = player.party().get(slot - 1) ?: return NO_SUCCESS
         return if (properties.matches(target)) Command.SINGLE_SUCCESS else NO_SUCCESS

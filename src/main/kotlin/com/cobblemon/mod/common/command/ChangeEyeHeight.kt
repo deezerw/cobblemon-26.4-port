@@ -15,7 +15,7 @@ import com.cobblemon.mod.common.pokemon.Species
 import com.cobblemon.mod.common.util.permission
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.FloatArgumentType
+import net.minecraft.commands.arguments.FloatArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -27,15 +27,15 @@ object ChangeEyeHeight {
             .then(
                 Commands.argument("pokemon", SpeciesArgumentType.species())
                     .then(
-                        Commands.literal("standing").then(Commands.argument("height", FloatArgumentType.floatArg())
+                        Commands.literal("standing").then(Commands.argument("height", FloatArgument.floatArg())
                             .executes { setEyeHeight(it) { species, height -> species.standingEyeHeight = height } })
                     )
                     .then(
-                        Commands.literal("flying").then(Commands.argument("height", FloatArgumentType.floatArg())
+                        Commands.literal("flying").then(Commands.argument("height", FloatArgument.floatArg())
                             .executes { setEyeHeight(it) { species, height -> species.flyingEyeHeight = height } })
                     )
                     .then(
-                        Commands.literal("swimming").then(Commands.argument("height", FloatArgumentType.floatArg())
+                        Commands.literal("swimming").then(Commands.argument("height", FloatArgument.floatArg())
                             .executes { setEyeHeight(it) { species, height -> species.swimmingEyeHeight = height } })
                     ))
         dispatcher.register(command)
@@ -43,7 +43,7 @@ object ChangeEyeHeight {
 
     private fun setEyeHeight(context: CommandContext<CommandSourceStack>, applicator: (species: Species, height: Float) -> Unit) : Int {
         val pkm = SpeciesArgumentType.getPokemon(context, "pokemon")
-        val height = FloatArgumentType.getFloat(context, "height")
+        val height = FloatArgument.getFloat(context, "height")
 
         applicator.invoke(pkm, height)
         pkm.forms.clear()

@@ -20,8 +20,8 @@ import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.player
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
-import com.mojang.brigadier.arguments.StringArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
+import net.minecraft.commands.arguments.StringArgument
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import com.mojang.brigadier.suggestion.SuggestionProvider
 import net.minecraft.commands.CommandSourceStack
@@ -39,8 +39,8 @@ object ChangeBoxWallpaperCommand {
         dispatcher.register(Commands.literal("changewallpaper")
             .permission(CobblemonPermissions.CHANGE_WALLPAPER)
             .then(Commands.argument("player", EntityArgument.player())
-                .then(Commands.argument("box", IntegerArgumentType.integer(1))
-                    .then(Commands.argument("wallpaper", StringArgumentType.greedyString())
+                .then(Commands.argument("box", IntegerArgument.integer(1))
+                    .then(Commands.argument("wallpaper", StringArgument.greedyString())
                         .suggests(SuggestionProvider { context, builder ->
                             Cobblemon.wallpapers[EntityArgument.getPlayer(context, "player").uuid]?.forEach {
                                 builder.suggest(it.toString())
@@ -49,8 +49,8 @@ object ChangeBoxWallpaperCommand {
                         })
                         .executes { context ->
                             val player = context.player()
-                            val box = IntegerArgumentType.getInteger(context, "box")
-                            val wallpaper = Identifier.tryParse(StringArgumentType.getString(context, "wallpaper"))
+                            val box = IntegerArgument.getInteger(context, "box")
+                            val wallpaper = Identifier.tryParse(StringArgument.getString(context, "wallpaper"))
                             execute(player, box, wallpaper)
                         }
                     )

@@ -16,7 +16,7 @@ import com.cobblemon.mod.common.api.text.red
 import com.cobblemon.mod.common.util.*
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import net.minecraft.commands.CommandSourceStack
@@ -33,9 +33,9 @@ object PcTakeCommand {
             .then(
                 Commands.argument("player", EntityArgument.player())
                     .then(
-                        Commands.argument("box", IntegerArgumentType.integer(1))
+                        Commands.argument("box", IntegerArgument.integer(1))
                             .then(
-                                Commands.argument("slot", IntegerArgumentType.integer(1, POKEMON_PER_BOX))
+                                Commands.argument("slot", IntegerArgument.integer(1, POKEMON_PER_BOX))
                                     .executes(::execute)
                             )
                     )
@@ -56,8 +56,8 @@ object PcTakeCommand {
                 throw IN_BATTLE_EXCEPTION.create()
             }
             
-            val box = IntegerArgumentType.getInteger(context, "box")
-            val slot = IntegerArgumentType.getInteger(context, "slot")
+            val box = IntegerArgument.getInteger(context, "box")
+            val slot = IntegerArgument.getInteger(context, "slot")
             val pc = target.pc()
             
             if (box > pc.boxes.size) {

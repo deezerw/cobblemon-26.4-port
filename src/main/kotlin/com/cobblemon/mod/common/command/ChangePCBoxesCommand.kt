@@ -15,7 +15,7 @@ import com.cobblemon.mod.common.api.text.*
 import com.cobblemon.mod.common.util.*
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands.argument
@@ -34,15 +34,15 @@ object ChangePCBoxesCommand {
                     )
                     .then(literal("add").then(
                         argument("player", EntityArgument.player()).then(
-                        argument("amount", IntegerArgumentType.integer(1, 1000)).executes(::executeAdd)))
+                        argument("amount", IntegerArgument.integer(1, 1000)).executes(::executeAdd)))
                     )
                     .then(literal("remove").then(
                         argument("player", EntityArgument.player()).then(
-                        argument("amount", IntegerArgumentType.integer(1, 1000)).executes(::executeRemove)))
+                        argument("amount", IntegerArgument.integer(1, 1000)).executes(::executeRemove)))
                     )
                     .then(literal("set").then(
                         argument("player", EntityArgument.player()).then(
-                        argument("amount", IntegerArgumentType.integer(1, 1000)).executes(::executeSet)))
+                        argument("amount", IntegerArgument.integer(1, 1000)).executes(::executeSet)))
                     )
         )
     }

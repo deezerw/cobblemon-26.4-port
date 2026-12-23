@@ -16,7 +16,7 @@ import com.cobblemon.mod.common.net.messages.client.storage.RemoveClientPokemonP
 import com.cobblemon.mod.common.pokemon.Pokemon
 import com.cobblemon.mod.common.util.*
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import net.minecraft.commands.CommandSourceStack
@@ -47,11 +47,11 @@ object PokeboxCommand {
             .permission(CobblemonPermissions.POKEBOX)
             .then(Commands.argument("player", EntityArgument.player())
                 .then(Commands.argument("slot", PartySlotArgumentType.partySlot())
-                    .then(Commands.argument("box", IntegerArgumentType.integer(1))
+                    .then(Commands.argument("box", IntegerArgument.integer(1))
                         .executes { context ->
                             val player = context.player()
                             val pokemon = PartySlotArgumentType.getPokemonOf(context, "slot", player)
-                            val box = IntegerArgumentType.getInteger(context, "box")
+                            val box = IntegerArgument.getInteger(context, "box")
                             execute(context, player, listOf(pokemon), box)
                         })
                     .executes { context ->
@@ -65,10 +65,10 @@ object PokeboxCommand {
         dispatcher.register(literal("pokeboxall")
             .permission(CobblemonPermissions.POKEBOX)
             .then(Commands.argument("player", EntityArgument.player())
-                .then(Commands.argument("box", IntegerArgumentType.integer(1))
+                .then(Commands.argument("box", IntegerArgument.integer(1))
                     .executes { context ->
                         val player = context.player()
-                        val box = IntegerArgumentType.getInteger(context, "box")
+                        val box = IntegerArgument.getInteger(context, "box")
                         execute(context, player, player.party().toList(), box)
                     })
                 .executes { context ->

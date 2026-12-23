@@ -14,7 +14,7 @@ import com.cobblemon.mod.common.util.party
 import com.cobblemon.mod.common.util.requiresWithPermission
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -25,14 +25,14 @@ object GiveAllPokemon {
             Commands.literal("giveallpokemon")
                 .requiresWithPermission(CobblemonPermissions.GIVE_ALL_POKEMON) { it.player != null }
                 .then(
-                    Commands.argument("min", IntegerArgumentType.integer(1))
+                    Commands.argument("min", IntegerArgument.integer(1))
                         .then(
-                            Commands.argument("max", IntegerArgumentType.integer(1))
+                            Commands.argument("max", IntegerArgument.integer(1))
                                 .executes {
-                                    execute(it, IntegerArgumentType.getInteger(it, "min")..IntegerArgumentType.getInteger(it, "max"))
+                                    execute(it, IntegerArgument.getInteger(it, "min")..IntegerArgument.getInteger(it, "max"))
                                 }
                         )
-                        .executes { execute(it, IntegerArgumentType.getInteger(it, "min")..Int.MAX_VALUE) }
+                        .executes { execute(it, IntegerArgument.getInteger(it, "min")..Int.MAX_VALUE) }
                 )
                 .executes { execute(it, 1..Int.MAX_VALUE) }
         )

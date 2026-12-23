@@ -15,7 +15,7 @@ import com.cobblemon.mod.common.util.asExpression
 import com.cobblemon.mod.common.util.permission
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.FloatArgumentType
+import net.minecraft.commands.arguments.FloatArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -27,7 +27,7 @@ object ChangeWalkSpeed {
             .permission(CobblemonPermissions.CHANGE_WALK_SPEED)
             .then(
                 Commands.argument("pokemon", SpeciesArgumentType.species())
-                    .then(Commands.argument("walkSpeed", FloatArgumentType.floatArg()).executes(::execute))
+                    .then(Commands.argument("walkSpeed", FloatArgument.floatArg()).executes(::execute))
             )
 
             .executes(::execute)
@@ -38,7 +38,7 @@ object ChangeWalkSpeed {
 
     private fun execute(context: CommandContext<CommandSourceStack>) : Int {
         val pkm = SpeciesArgumentType.getPokemon(context, "pokemon")
-        val walkSpeed = FloatArgumentType.getFloat(context, "walkSpeed")
+        val walkSpeed = FloatArgument.getFloat(context, "walkSpeed")
 
         pkm.behaviour.moving.walk.walkSpeed = walkSpeed.toString().asExpression()
         pkm.forms.clear()

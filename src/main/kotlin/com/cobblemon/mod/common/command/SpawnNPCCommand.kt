@@ -18,7 +18,7 @@ import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.toBlockPos
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import net.minecraft.commands.CommandSourceStack
@@ -46,8 +46,8 @@ object SpawnNPCCommand {
             .permission(CobblemonPermissions.SPAWN_NPC)
             .then(argument(CLASS, NPCClassArgumentType.npcClass())
                 .then(
-                    argument(LEVEL, IntegerArgumentType.integer(1))
-                        .executes { context -> execute(context, context.source.position, IntegerArgumentType.getInteger(context, LEVEL)) }
+                    argument(LEVEL, IntegerArgument.integer(1))
+                        .executes { context -> execute(context, context.source.position, IntegerArgument.getInteger(context, LEVEL)) }
                 )
                 .executes { context -> execute(context, context.source.position, 1) }
             )
@@ -58,8 +58,8 @@ object SpawnNPCCommand {
             .then(argument(POSITION, Vec3Argument.vec3())
                 .then(argument(CLASS, NPCClassArgumentType.npcClass())
                     .then(
-                        argument(LEVEL, IntegerArgumentType.integer(1))
-                            .executes { context -> execute(context, Vec3Argument.getVec3(context, POSITION), IntegerArgumentType.getInteger(context, LEVEL)) }
+                        argument(LEVEL, IntegerArgument.integer(1))
+                            .executes { context -> execute(context, Vec3Argument.getVec3(context, POSITION), IntegerArgument.getInteger(context, LEVEL)) }
                     )
                     .executes { context -> execute(context, Vec3Argument.getVec3(context, POSITION), 1) }
                 )

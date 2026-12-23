@@ -16,7 +16,7 @@ import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.traceFirstEntityCollision
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.StringArgumentType
+import net.minecraft.commands.arguments.StringArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -28,13 +28,13 @@ object ApplyPlayerTextureCommand {
     fun register(dispatcher : CommandDispatcher<CommandSourceStack>) {
         val command = Commands.literal(NAME)
             .permission(CobblemonPermissions.APPLY_PLAYER_TEXTURE)
-            .then(Commands.argument(PLAYER, StringArgumentType.word()).executes(::execute))
+            .then(Commands.argument(PLAYER, StringArgument.word()).executes(::execute))
         dispatcher.register(command)
     }
 
     private fun execute(context: CommandContext<CommandSourceStack>) : Int {
         val player = context.source.playerOrException
-        val target = StringArgumentType.getString(context, "player")
+        val target = StringArgument.getString(context, "player")
         val targetEntity = player.traceFirstEntityCollision(entityClass = NPCEntity::class.java)
         if (targetEntity == null) {
             player.sendSystemMessage(commandLang("npcedit.non_npc").red())

@@ -16,7 +16,7 @@ import com.cobblemon.mod.common.util.permission
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
 import com.mojang.brigadier.context.CommandContext
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
 import net.minecraft.commands.arguments.EntityArgument
@@ -40,9 +40,9 @@ object GiveTmCommand {
                         execute(ctx, ctx.source.playerOrException, 1)
                     }
                     .then(
-                        Commands.argument(QUANTITY, IntegerArgumentType.integer(1, 2304))
+                        Commands.argument(QUANTITY, IntegerArgument.integer(1, 2304))
                             .executes { ctx ->
-                                execute(ctx, ctx.source.playerOrException, IntegerArgumentType.getInteger(ctx, QUANTITY))
+                                execute(ctx, ctx.source.playerOrException, IntegerArgument.getInteger(ctx, QUANTITY))
                             }
                     )
                     .then(
@@ -51,12 +51,12 @@ object GiveTmCommand {
                                 execute(ctx, EntityArgument.getPlayer(ctx, PLAYER), 1)
                             }
                             .then(
-                                Commands.argument(QUANTITY, IntegerArgumentType.integer(1, 2304))
+                                Commands.argument(QUANTITY, IntegerArgument.integer(1, 2304))
                                     .executes { ctx ->
                                         execute(
                                             ctx,
                                             EntityArgument.getPlayer(ctx, PLAYER),
-                                            IntegerArgumentType.getInteger(ctx, QUANTITY)
+                                            IntegerArgument.getInteger(ctx, QUANTITY)
                                         )
                                     }
                             )

@@ -20,7 +20,7 @@ import com.cobblemon.mod.common.util.effectiveName
 import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.spawner
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -43,8 +43,8 @@ object SpawnPokemonFromPool {
     fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
         val spawnPokemonFromPoolCommand = dispatcher.register(literal(NAME)
             .permission(CobblemonPermissions.SPAWN_POKEMON)
-            .then(Commands.argument("amount", IntegerArgumentType.integer(1))
-                .executes { context -> execute(context, IntegerArgumentType.getInteger(context, "amount")) }
+            .then(Commands.argument("amount", IntegerArgument.integer(1))
+                .executes { context -> execute(context, IntegerArgument.getInteger(context, "amount")) }
             )
             .executes { context -> execute(context, 1) }
         )

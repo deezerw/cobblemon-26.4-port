@@ -16,7 +16,7 @@ import com.cobblemon.mod.common.util.requiresWithPermission
 import com.cobblemon.mod.common.util.traceFirstEntityCollision
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.FloatArgumentType
+import net.minecraft.commands.arguments.FloatArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -29,8 +29,8 @@ object FreezePokemonCommand {
                 .requiresWithPermission(CobblemonPermissions.FREEZE_POKEMON) { it.player != null }
                 .then(
                     Commands
-                        .argument("seconds", FloatArgumentType.floatArg(-1F))
-                        .executes { execute(it, it.source.playerOrException, freezeFrame = FloatArgumentType.getFloat(it, "seconds")) }
+                        .argument("seconds", FloatArgument.floatArg(-1F))
+                        .executes { execute(it, it.source.playerOrException, freezeFrame = FloatArgument.getFloat(it, "seconds")) }
                 )
                 .executes { execute(it, it.source.playerOrException) }
         )

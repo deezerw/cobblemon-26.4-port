@@ -17,7 +17,7 @@ import com.cobblemon.mod.common.command.argument.TransformTypeArgumentType.Compa
 import com.cobblemon.mod.common.util.permission
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.FloatArgumentType
+import net.minecraft.commands.arguments.FloatArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -29,9 +29,9 @@ object TransformModelPartCommand {
             .permission(CobblemonPermissions.TRANSFORM_MODEL_PART)
             .then(Commands.argument("transform", TransformTypeArgumentType.transformType())
                 .then(Commands.argument("part", ModelPartArgumentType.modelPart())
-                    .then(Commands.argument("x", FloatArgumentType.floatArg())
-                        .then(Commands.argument("y", FloatArgumentType.floatArg())
-                            .then(Commands.argument("z", FloatArgumentType.floatArg())
+                    .then(Commands.argument("x", FloatArgument.floatArg())
+                        .then(Commands.argument("y", FloatArgument.floatArg())
+                            .then(Commands.argument("z", FloatArgument.floatArg())
                                 .executes(::execute)
                             )
                         )
@@ -44,9 +44,9 @@ object TransformModelPartCommand {
     private fun execute(context: CommandContext<CommandSourceStack>) : Int {
         val transformType = TransformTypeArgumentType.getTransform(context, "transform")
         val targetModelPart = ModelPartArgumentType.getModelPart(context, "part")?: return 0
-        val x = FloatArgumentType.getFloat(context, "x")
-        val y = FloatArgumentType.getFloat(context, "y")
-        val z = FloatArgumentType.getFloat(context, "z")
+        val x = FloatArgument.getFloat(context, "x")
+        val y = FloatArgument.getFloat(context, "y")
+        val z = FloatArgument.getFloat(context, "z")
 
         val model = ModelPartArgumentType.getModel(context)?: return 0
 

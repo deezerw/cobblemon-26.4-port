@@ -18,7 +18,7 @@ import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.player
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands.argument
@@ -39,8 +39,8 @@ object TestPcSlotCommand {
             literal(NAME)
             .permission(CobblemonPermissions.TEST_PC_SLOT)
             .then(argument(PLAYER, EntityArgument.player())
-            .then(argument(BOX, IntegerArgumentType.integer(1, Cobblemon.config.defaultBoxCount))
-            .then(argument(SLOT, IntegerArgumentType.integer(1, POKEMON_PER_BOX))
+            .then(argument(BOX, IntegerArgument.integer(1, Cobblemon.config.defaultBoxCount))
+            .then(argument(SLOT, IntegerArgument.integer(1, POKEMON_PER_BOX))
             .then(argument(PROPERTIES, PokemonPropertiesArgumentType.properties())
             .executes(this::execute)))))
         )
@@ -48,8 +48,8 @@ object TestPcSlotCommand {
 
     private fun execute(context: CommandContext<CommandSourceStack>): Int {
         val player = context.player(PLAYER)
-        val boxNumber = IntegerArgumentType.getInteger(context, BOX)
-        val slot = IntegerArgumentType.getInteger(context, SLOT)
+        val boxNumber = IntegerArgument.getInteger(context, BOX)
+        val slot = IntegerArgument.getInteger(context, SLOT)
         val properties = PokemonPropertiesArgumentType.getPokemonProperties(context, PROPERTIES)
         return if (player.pc().boxes[boxNumber - 1][slot - 1]?.createPokemonProperties(PokemonPropertyExtractor.ALL)
                 ?.let { properties.isSubSetOf(it) } == true) Command.SINGLE_SUCCESS else NO_SUCCESS

@@ -16,7 +16,7 @@ import com.cobblemon.mod.common.util.pc
 import com.cobblemon.mod.common.util.permission
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.BoolArgumentType
+import net.minecraft.commands.arguments.BooleanArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -32,8 +32,8 @@ object UnlockPCBoxWallpaperCommand {
                         Commands.argument("wallpaper", UnlockablePCBoxWallpaperArgumentType.wallpaper())
                             .executes { execute(it, playSound = true) }
                             .then(
-                                Commands.argument("playsSound", BoolArgumentType.bool())
-                                    .executes { execute(it, BoolArgumentType.getBool(it, "playsSound"))}
+                                Commands.argument("playsSound", BooleanArgument.bool())
+                                    .executes { execute(it, BooleanArgument.getBool(it, "playsSound"))}
                             )
                     )
             )

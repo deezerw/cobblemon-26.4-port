@@ -24,7 +24,7 @@ import com.cobblemon.mod.common.util.string
 import com.cobblemon.mod.common.util.withQueryValue
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.StringArgumentType
+import net.minecraft.commands.arguments.StringArgument
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands.argument
@@ -44,7 +44,7 @@ object RunMolangCommand {
         dispatcher.register(literal(NAME)
             .permission(CobblemonPermissions.RUN_MOLANG)
             .then(
-                argument(MOLANG, StringArgumentType.string())
+                argument(MOLANG, StringArgument.string())
                     .executes { execute(it, it.string(MOLANG), null, null, null) }
                     .then(argument(PLAYER, EntityArgument.player())
                         .executes { execute(it, it.string(MOLANG), it.player(PLAYER), null, null) }
@@ -72,7 +72,7 @@ object RunMolangCommand {
                             )) }
                         )
                     )
-                    .then(argument(POKEMON, StringArgumentType.string())
+                    .then(argument(POKEMON, StringArgument.string())
                         .executes { execute(it, it.string(MOLANG), null, null, it.entity(POKEMON)) }
                     )
             )

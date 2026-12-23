@@ -16,7 +16,7 @@ import com.cobblemon.mod.common.net.messages.client.storage.pc.OpenPCPacket
 import com.cobblemon.mod.common.util.*
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
 import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import net.minecraft.commands.CommandSourceStack
@@ -31,7 +31,7 @@ object PcCommand {
     fun register(dispatcher : CommandDispatcher<CommandSourceStack>) {
         dispatcher.register(literal(NAME)
             .permission(CobblemonPermissions.PC)
-            .then(argument("box", IntegerArgumentType.integer(1))
+            .then(argument("box", IntegerArgument.integer(1))
                 .executes(this::execute)
             )
             .executes(this::execute)
@@ -41,7 +41,7 @@ object PcCommand {
     private fun execute(context: CommandContext<CommandSourceStack>): Int {
         val player = context.source.playerOrException
         val box = try {
-            IntegerArgumentType.getInteger(context, "box")
+            IntegerArgument.getInteger(context, "box")
         } catch (e: IllegalArgumentException) {
             null
         }

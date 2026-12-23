@@ -19,8 +19,8 @@ import com.cobblemon.mod.common.util.permission
 import com.cobblemon.mod.common.util.player
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.CommandDispatcher
-import com.mojang.brigadier.arguments.IntegerArgumentType
-import com.mojang.brigadier.arguments.StringArgumentType
+import net.minecraft.commands.arguments.IntegerArgument
+import net.minecraft.commands.arguments.StringArgument
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
@@ -35,12 +35,12 @@ object RenameBoxCommand {
         dispatcher.register(Commands.literal("renamebox")
             .permission(CobblemonPermissions.RENAMEBOX)
             .then(Commands.argument("player", EntityArgument.player())
-                .then(Commands.argument("box", IntegerArgumentType.integer(1))
-                    .then(Commands.argument("name", StringArgumentType.greedyString())
+                .then(Commands.argument("box", IntegerArgument.integer(1))
+                    .then(Commands.argument("name", StringArgument.greedyString())
                         .executes { context ->
                             val player = context.player()
-                            val box = IntegerArgumentType.getInteger(context, "box")
-                            val name = StringArgumentType.getString(context, "name")
+                            val box = IntegerArgument.getInteger(context, "box")
+                            val name = StringArgument.getString(context, "name")
                             execute(player, box, name)
                         }
                     )
