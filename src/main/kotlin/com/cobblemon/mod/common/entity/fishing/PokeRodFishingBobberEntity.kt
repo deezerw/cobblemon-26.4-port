@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.entity.fishing
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.util.itemHolder
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonEntities
@@ -140,7 +141,7 @@ class PokeRodFishingBobberEntity(type: EntityType<out PokeRodFishingBobberEntity
         val posZ = thrower.z - cosYaw.toDouble() * 0.3
         this.snapTo(posX, posY, posZ, throwerYaw, throwerPitch)
         var vec3d =
-            Vec3((-sinYaw).toDouble(), Mth.clamp(-(sinPitch / cosPitch), -5.0f, 5.0f).toDouble(), (-cosYaw).toDouble())
+            Vec3((-sinYaw).toDouble(), clamp(-(sinPitch / cosPitch), -5.0f, 5.0f).toDouble(), (-cosYaw).toDouble())
         val m = vec3d.length()
         vec3d = vec3d.multiply(
             0.6 / m + random.triangle(0.5, 0.0103365),

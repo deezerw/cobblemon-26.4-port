@@ -67,7 +67,7 @@ fun ByteBuf.readEntityDimensions(): EntityDimensions {
 }
 
 
-fun <T> ByteBuf.writeCollection(collection: Collection<T> , writer: (ByteBuf, T) -> Unit) {
+fun <T> ByteBuf.writeCollectionInt(collection: Collection<T> , writer: (ByteBuf, T) -> Unit) {
     this.writeInt(collection.size)
     collection.forEach {
         writer(this, it)

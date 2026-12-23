@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.pokedex.widgets
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.api.drop.DropTable
 import net.minecraft.util.ARGB
 import com.cobblemon.mod.common.api.drop.ItemDropEntry
@@ -76,7 +77,7 @@ class DropsScrollingWidget(val pX: Int, val pY: Int): ScrollingWidget<DropsScrol
         val barHeight = this.bottom - yStart
 
         var yBottom = ((barHeight * barHeight).toFloat() / this.maxPosition.toFloat()).toInt()
-        yBottom = Mth.clamp(yBottom, 32, barHeight - 8)
+        yBottom = clamp(yBottom, 32, barHeight - 8)
         var yTop = scrollAmount.toInt() * (barHeight - yBottom) / this.maxScroll + yStart
         if (yTop < yStart) yTop = yStart
 

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.riding.behaviour.types.air
 
+import com.cobblemon.mod.common.util.clamp
 import com.bedrockk.molang.Expression
 import com.bedrockk.molang.runtime.MoLangMath.lerp
 import com.bedrockk.molang.runtime.value.DoubleValue
@@ -148,7 +149,7 @@ class RocketBehaviour : RidingBehaviour<RocketSettings, RocketState> {
     ) {
         val f = Mth.wrapDegrees(driver.yRot - vehicle.yRot)
         val lookYawLimit = 90.0f
-        val g = Mth.clamp(f, -lookYawLimit, lookYawLimit)
+        val g = clamp(f, -lookYawLimit, lookYawLimit)
 
         val ticksBeforeCorrection = 40
 

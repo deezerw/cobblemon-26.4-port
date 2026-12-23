@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.tmmachine
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonItems
 import com.cobblemon.mod.common.CobblemonMenuType
 import com.cobblemon.mod.common.CobblemonNetwork.sendPacket
@@ -139,7 +140,7 @@ class TMMachineMenu(menuType: MenuType<*>, syncId: Int) : AbstractContainerMenu(
         val amount = getBurnProgressValue()
         val max = TMMachineBlockEntity.BURN_TOTAL_TIME
         return if (amount != 0) {
-            Mth.clamp((amount.toFloat() / max.toFloat()), 0.0F, 1.0F)
+            clamp((amount.toFloat() / max.toFloat()), 0.0F, 1.0F)
         } else {
             0.0F
         }

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.riding.behaviour.types.liquid
 
+import com.cobblemon.mod.common.util.clamp
 import com.bedrockk.molang.Expression
 import com.bedrockk.molang.runtime.value.DoubleValue
 import com.cobblemon.mod.common.CobblemonRideSettings
@@ -173,7 +174,7 @@ class BoatBehaviour : RidingBehaviour<BoatSettings, BoatState> {
         return Vec3(
             velocity.x,
             velocity.y,
-            Mth.clamp(velocity.z + delta, -speed * 0.25, speed * activeSprintModifier)
+            clamp(velocity.z + delta, -speed * 0.25, speed * activeSprintModifier)
         )
     }
 
@@ -252,7 +253,7 @@ class BoatBehaviour : RidingBehaviour<BoatSettings, BoatState> {
     ) {
         driver.setYBodyRot(vehicle.yRot)
         val f: Float = Mth.wrapDegrees(driver.yRot - vehicle.yRot)
-        val g = Mth.clamp(f, -105.0f, 105.0f)
+        val g = clamp(f, -105.0f, 105.0f)
         driver.yRotO += g - f
         driver.yRot = driver.yRot + g - f
         driver.setYHeadRot(driver.yRot)

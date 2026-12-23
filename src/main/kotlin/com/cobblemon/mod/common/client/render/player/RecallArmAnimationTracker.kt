@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.player
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.client.battle.ClientBallDisplay
 import net.minecraft.client.renderer.rendertype.RenderTypes
 import com.cobblemon.mod.common.client.render.models.blockbench.repository.RenderContext
@@ -51,8 +52,8 @@ object RecallArmAnimationTracker {
     fun raiseFactor(playerUuid: UUID): Float {
         val anim = get(playerUuid) ?: return 0F
         val elapsed = secondsSince(anim)
-        val riseIn = Mth.clamp((elapsed / EASE_SECONDS).toFloat(), 0F, 1F)
-        val fallOut = Mth.clamp(((HOLD_SECONDS - elapsed) / EASE_SECONDS).toFloat(), 0F, 1F)
+        val riseIn = clamp((elapsed / EASE_SECONDS).toFloat(), 0F, 1F)
+        val fallOut = clamp(((HOLD_SECONDS - elapsed) / EASE_SECONDS).toFloat(), 0F, 1F)
         return minOf(riseIn, fallOut)
     }
 

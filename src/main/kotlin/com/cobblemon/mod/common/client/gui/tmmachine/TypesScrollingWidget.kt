@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.tmmachine
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonSounds
 import net.minecraft.util.ARGB
 import com.cobblemon.mod.common.api.gui.blitk
@@ -54,7 +55,7 @@ class TypesScrollingWidget(val pX: Int, val pY: Int, val setType: (ElementalType
         val barHeight = this.bottom - this.y
 
         var yBottom = ((barHeight * barHeight).toFloat() / this.maxPosition.toFloat()).toInt()
-        yBottom = Mth.clamp(yBottom, 32, barHeight - 8)
+        yBottom = clamp(yBottom, 32, barHeight - 8)
         var yTop = scrollAmount.toInt() * (barHeight - yBottom) / this.maxScroll + this.y
         if (yTop < this.y) {
             yTop = this.y

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.campfirepot
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonMenuType
 import com.cobblemon.mod.common.CobblemonRecipeTypes
 import com.cobblemon.mod.common.api.cooking.Seasonings
@@ -217,7 +218,7 @@ class CookingPotMenu : RecipeBookMenu, ContainerListener {
         val i = this.containerData.get(0)
         val j = this.containerData.get(1)
         return if (j != 0 && i != 0) {
-            Mth.clamp((i.toFloat() / j.toFloat()), 0.0F, 1.0F)
+            clamp((i.toFloat() / j.toFloat()), 0.0F, 1.0F)
         } else {
             0.0F;
         }

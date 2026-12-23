@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.summary.widgets.screens.marks
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.api.gui.blitk
 import net.minecraft.util.ARGB
 import com.cobblemon.mod.common.api.mark.Mark
@@ -55,7 +56,7 @@ class MarksScrollingWidget(val pX: Int, val pY: Int, val setSelectedMark: () -> 
             val barHeight = this.bottom - this.y
 
             var yBottom = ((barHeight * barHeight).toFloat() / this.maxPosition.toFloat()).toInt()
-            yBottom = Mth.clamp(yBottom, 32, barHeight - 8)
+            yBottom = clamp(yBottom, 32, barHeight - 8)
             var yTop = scrollAmount.toInt() * (barHeight - yBottom) / this.maxScroll + this.y
             if (yTop < this.y) {
                 yTop = this.y

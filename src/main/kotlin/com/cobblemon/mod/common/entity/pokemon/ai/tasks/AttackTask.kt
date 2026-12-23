@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.entity.pokemon.ai.tasks
 
+import com.cobblemon.mod.common.util.clamp
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.util.Mth
 import net.minecraft.world.entity.LivingEntity
@@ -40,7 +41,7 @@ object AttackTask {
                     if (livingEntity.closerThan(entity, distance.toDouble()) && (context.get(visibleMobs) as NearestVisibleLivingEntities).contains(livingEntity)) {
                         lookTarget.set(EntityTracker(livingEntity, true))
                         entity.moveControl.strafe(-forwardMovement, 0.0f)
-                        entity.yRot = Mth.clamp(entity.yRot, entity.yHeadRot, 0.0f)
+                        entity.yRot = clamp(entity.yRot, entity.yHeadRot, 0.0f)
                         return@Trigger true
                     } else {
                         return@Trigger false

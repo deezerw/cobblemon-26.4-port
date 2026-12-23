@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.api.gui.drawText
 import net.minecraft.client.renderer.rendertype.RenderTypes
 import com.cobblemon.mod.common.api.gui.drawTextJustifiedRight
@@ -113,7 +114,7 @@ fun renderScrollingString(
     val centerY = (minY + maxY - 9) / 2 + 1
     val boxWidth = maxX - minX
     if (textWidth <= boxWidth) {
-        val centerX = Mth.clamp((minX + maxX) / 2, minX + textWidth / 2, maxX - textWidth / 2)
+        val centerX = clamp((minX + maxX) / 2, minX + textWidth / 2, maxX - textWidth / 2)
         context.centeredText(font, text, centerX, centerY, legacyTextColour(colour))
         return
     }

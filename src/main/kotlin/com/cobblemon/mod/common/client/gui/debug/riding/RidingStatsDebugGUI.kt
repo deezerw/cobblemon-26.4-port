@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.debug.riding
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonNetwork
 import com.cobblemon.mod.common.api.riding.RidingStyle
 import com.cobblemon.mod.common.api.riding.stats.RidingStat
@@ -275,7 +276,7 @@ class SettingsSlider(x: Int, y: Int, width: Int, val label: Component, value: In
     var currentValue: Int
         get() = ((this.value * (maxValue - minValue)) + minValue).toInt()
         set(value) {
-            this.value = ((Mth.clamp(value.toFloat(), minValue, maxValue) - minValue) / (maxValue - minValue)).toDouble()
+            this.value = ((clamp(value.toFloat(), minValue, maxValue) - minValue) / (maxValue - minValue)).toDouble()
         }
 
     init {

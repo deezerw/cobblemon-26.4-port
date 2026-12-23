@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui
 
+import com.cobblemon.mod.common.util.clamp
 import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.GuiGraphicsExtractor
 import net.minecraft.client.gui.components.ObjectSelectionList
@@ -111,7 +112,7 @@ abstract class ScrollingWidget<T : ObjectSelectionList.Entry<T>>(
         val barHeight = this.bottom - this.y
 
         var j2 = ((barHeight * barHeight).toFloat() / this.maxPosition.toFloat()).toInt()
-        j2 = Mth.clamp(j2, 32, barHeight - 8)
+        j2 = clamp(j2, 32, barHeight - 8)
         var k1 = scrollAmount.toInt() * (barHeight - j2) / this.maxScroll + this.y
         if (k1 < this.y) {
             k1 = this.y

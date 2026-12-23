@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.tmmachine
 
+import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonItems
 import com.cobblemon.mod.common.CobblemonNetwork
 import com.cobblemon.mod.common.CobblemonSounds
@@ -1317,7 +1318,7 @@ class TMMachineScreen(containerMenu: TMMachineMenu, val inventory: Inventory, ti
             val barHeight = this.bottom - y
 
             var yBottom = ((barHeight * barHeight).toFloat() / this.maxPosition.toFloat()).toInt()
-            yBottom = Mth.clamp(yBottom, 16, barHeight - 6)
+            yBottom = clamp(yBottom, 16, barHeight - 6)
             var yTop = scrollAmount.toInt() * (barHeight - yBottom) / this.maxScroll + y
             if (yTop < y) yTop = y
 
