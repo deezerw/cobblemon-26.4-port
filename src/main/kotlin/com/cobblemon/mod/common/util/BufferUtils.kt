@@ -361,3 +361,6 @@ fun <T> FriendlyByteBuf.readCollection(reader: (FriendlyByteBuf) -> T): List<T> 
     repeat(size) { list.add(reader(this)) }
     return list
 }
+
+/** Same VarInt-prefixed list as [RegistryFriendlyByteBuf.readList], for plain buffers; callers assign to MutableList fields. */
+fun <T> FriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): MutableList<T> = readCollection(reader).toMutableList()

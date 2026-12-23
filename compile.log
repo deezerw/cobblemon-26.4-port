@@ -203,14 +203,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:324:30 Unresolved reference 'endBatch'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:334:54 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:338:31 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:48:39 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:48:39 Candidate 'fun <T> RegistryFriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): List<T>' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:48:77 Inapplicable candidate(s): fun decode(buffer: FriendlyByteBuf): Requirement
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:49:39 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:49:39 Candidate 'fun <T> RegistryFriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): List<T>' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:49:68 Inapplicable candidate(s): fun decode(buffer: FriendlyByteBuf): PokemonInteraction
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:76:39 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:76:39 Candidate 'fun <T> RegistryFriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): List<T>' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/MoLangFunctions.kt:494:11 Return type mismatch: expected 'Any', actual 'MoValue?'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/GeneralMoLangFunctions.kt:119:60 Argument type mismatch: actual type is 'CommandSourceStack?', but 'CommandSourceStack' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/PlayerMoLangFunctions.kt:142:28 No value passed for parameter 'prediction'.
@@ -2053,14 +2045,6 @@ static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: 
 
 static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
   No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/FormData.kt:354:32 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/FormData.kt:354:53 Argument type mismatch: actual type is 'FriendlyByteBuf', but 'RegistryFriendlyByteBuf' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/FormData.kt:354:56 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/FormData.kt:354:56 Candidate 'fun <T> RegistryFriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): List<T>' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/FormData.kt:359:20 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/FormData.kt:359:20 Candidate 'fun <T> RegistryFriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): List<T>' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/FormData.kt:367:19 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/FormData.kt:367:27 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/IVs.kt:84:69 None of the following candidates is applicable:
 
 static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
