@@ -734,7 +734,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
     }
 
     fun playSound(soundEvent: SoundEvent) {
-        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F))
+        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F, 1.0F))
     }
 
     override fun onClose() {

@@ -822,7 +822,7 @@ class PCGUI(
     }
 
     fun playSound(soundEvent: SoundEvent) {
-        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F))
+        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F, 1.0F))
     }
 
     private fun saveMarkings(isParty: Boolean = false) {

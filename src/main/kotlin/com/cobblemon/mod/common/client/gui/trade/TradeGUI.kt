@@ -559,7 +559,7 @@ class TradeGUI(
     }
 
     private fun playSound(soundEvent: SoundEvent): SoundInstance {
-        val soundInstance = SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F)
+        val soundInstance = SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F, 1.0F)
         Minecraft.getInstance().soundManager.play(soundInstance)
         return soundInstance
     }

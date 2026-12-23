@@ -219,7 +219,7 @@ class CategoryList(
             val hoveredButton = getButtonHovered(x, entryY, mouseX, mouseY)
             if (hoveredButton != -1) {
                 starterSelectionScreen.selectPokemon(category, hoveredButton)
-                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F))
+                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 1.0F))
                 return true
             }
             return false

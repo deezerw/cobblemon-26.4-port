@@ -59,7 +59,7 @@ abstract class BattleGimmickButton(gimmick: ShowdownMoveset.Gimmick, val x: Floa
 
     abstract val tiles: List<BattleMoveSelection.MoveTile>
     var toggled = false
-    private val sfx = SimpleSoundInstance.forUI(Holder.direct(SoundEvents.ANVIL_LAND), 1.0F)
+    private val sfx = SimpleSoundInstance.forUI(Holder.direct(SoundEvents.ANVIL_LAND), 1.0F, 1.0F)
     private val texture = gimmick.id
 
     fun render(matrices: Matrix3x2fStack, mouseX: Int, mouseY: Int, delta: Float) {

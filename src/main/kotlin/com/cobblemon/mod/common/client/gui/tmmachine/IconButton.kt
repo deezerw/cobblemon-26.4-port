@@ -77,6 +77,6 @@ class IconButton(
     }
 
     override fun playDownSound(soundManager: SoundManager) {
-        if (visible && !this.silent) soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F))
+        if (visible && !this.silent) soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 1.0F))
     }
 }

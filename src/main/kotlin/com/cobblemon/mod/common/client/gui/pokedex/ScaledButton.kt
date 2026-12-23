@@ -85,7 +85,7 @@ class ScaledButton(
 
     override fun playDownSound(soundManager: SoundManager) {
         if (isVisible && active && !this.silent) {
-            soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.POKEDEX_CLICK_SHORT), 1.0F))
+            soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.POKEDEX_CLICK_SHORT), 1.0F, 1.0F))
         }
     }
 
