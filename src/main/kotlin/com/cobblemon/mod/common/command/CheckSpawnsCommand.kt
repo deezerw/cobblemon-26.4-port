@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command
 
+import com.cobblemon.mod.common.util.commandRequirement
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.Cobblemon.config
 import com.cobblemon.mod.common.api.permission.CobblemonPermissions
@@ -49,7 +50,7 @@ object CheckSpawnsCommand {
             .permission(CobblemonPermissions.CHECKSPAWNS)
             .then(
                 Commands.argument("bucket", SpawnBucketArgumentType.spawnBucket())
-                    .requires { it.player != null }
+                    .requires(commandRequirement { it.player != null })
                     .executes { execute(it, it.source.playerOrException) }
             ))
     }

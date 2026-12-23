@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command
 
+import com.cobblemon.mod.common.util.commandRequirement
 import com.cobblemon.mod.common.util.hasPermission
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonEntities
@@ -62,7 +63,7 @@ object TestCommand {
 
     fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
         val command = Commands.literal("testcommand")
-            .requires { it.hasPermission(4) }
+            .requires(commandRequirement { it.hasPermission(4) })
             .executes(::execute)
         dispatcher.register(command)
     }

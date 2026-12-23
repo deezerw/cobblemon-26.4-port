@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command
 
+import com.cobblemon.mod.common.util.commandRequirement
 import com.cobblemon.mod.common.api.permission.CobblemonPermissions
 import com.cobblemon.mod.common.api.pokemon.experience.CommandExperienceSource
 import com.cobblemon.mod.common.api.text.text
@@ -38,7 +39,7 @@ object LevelUp {
             )
             .then(
                 Commands.argument("slot", IntegerArgumentType.integer(1, 99))
-                    .requires { it.entity is ServerPlayer && it.player != null }
+                    .requires(commandRequirement { it.entity is ServerPlayer && it.player != null })
                     .executes { execute(it, it.source.playerOrException) }
             )
 

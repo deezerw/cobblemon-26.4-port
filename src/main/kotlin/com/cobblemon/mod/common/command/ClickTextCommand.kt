@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command
 
+import com.cobblemon.mod.common.util.commandRequirement
 import com.cobblemon.mod.common.api.text.textClickHandlers
 import com.mojang.brigadier.CommandDispatcher
 import com.mojang.brigadier.arguments.StringArgumentType
@@ -21,7 +22,7 @@ object ClickTextCommand {
     fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
         dispatcher.register(
             Commands.literal("cobblemonclicktext")
-                .requires { src -> src.entity is ServerPlayer }
+                .requires(commandRequirement { src -> src.entity is ServerPlayer })
                 .then(
                     RequiredArgumentBuilder
                         .argument<CommandSourceStack, String>("callback", StringArgumentType.greedyString())

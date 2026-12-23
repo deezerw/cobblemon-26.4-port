@@ -9,11 +9,24 @@
 package com.cobblemon.mod.common.util
 
 import com.mojang.brigadier.builder.ArgumentBuilder
+import java.util.function.Predicate
+import net.fabricmc.fabric.api.permission.v1.PermissionContext
+import net.fabricmc.fabric.api.permission.v1.PermissionPredicates
 import com.mojang.brigadier.builder.LiteralArgumentBuilder
 import com.mojang.brigadier.tree.LiteralCommandNode
 import net.minecraft.commands.CommandSourceStack
 
-fun <T : ArgumentBuilder<CommandSourceStack, T>> ArgumentBuilder<CommandSourceStack, T>.appendRequirement(requirement: (src: CommandSourceStack) -> Boolean): T = this.requires(this.requirement.and(requirement))
+/**
+ * Wraps a check in a requirement that 26.x's command tree accepts. Plain lambdas are rejected by the server.
+ * Denies when the command source is missing from the permission context.
+ */
+fun commandRequirement(check: (CommandSourceStack) -> Boolean): Predicate<CommandSourceStack> =
+    PermissionPredicates.custom<CommandSourceStack>({ ctx -> ctx.get(PermissionContext.COMMAND_SOURCE_STACK)?.let(check) ?: false }, false)
+
+fun <T : ArgumentBuilder<CommandSourceStack, T>> ArgumentBuilder<CommandSourceStack, T>.appendRequirement(requirement: (src: CommandSourceStack) -> Boolean): T {
+    val previous = this.requirement
+    return this.requires(commandRequirement { previous.test(it) && requirement(it) })
+}
 
 // Taken from the Velocity project
 /**
