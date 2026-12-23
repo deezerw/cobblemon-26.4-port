@@ -216,8 +216,8 @@ object CobblemonFabric : CobblemonImplementation {
             return@register InteractionResult.PASS
         }
 
-        LootTableEvents.MODIFY.register { key, tableBuilder, _, _ ->
-            LootInjector.attemptInjection(key.identifier(), tableBuilder::withPool)
+        LootTableEvents.MODIFY.register { key, tableBuilder, _, lookup ->
+            LootInjector.attemptInjection(key.identifier(), lookup, tableBuilder::withPool)
         }
 
         CommandRegistrationCallback.EVENT.register(CobblemonCommands::register)

@@ -10,6 +10,7 @@ package com.cobblemon.mod.common.loot
 
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.util.cobblemonResource
+import net.minecraft.core.HolderLookup
 import net.minecraft.core.registries.Registries
 import net.minecraft.resources.ResourceKey
 import net.minecraft.resources.Identifier
@@ -72,13 +73,13 @@ object LootInjector {
      * @param provider The job invoked if the injection is possible, this is what the platform needs to do to append the loot table.
      * @return If the injection was made.
      */
-    fun attemptInjection(id: Identifier, provider: (LootPool.Builder) -> Unit): Boolean {
+    fun attemptInjection(id: Identifier, lookup: HolderLookup.Provider, provider: (LootPool.Builder) -> Unit): Boolean {
         if (!this.injectionIds.contains(id)) {
             return false
         }
         val resulting = this.convertToPotentialInjected(id)
         Cobblemon.LOGGER.debug("{}: Injected {} to {}", this::class.simpleName, resulting, id)
-        provider(this.injectLootPool(resulting))
+        provider(this.injectLootPool(resulting, lookup))
         return true
     }
 
@@ -101,11 +102,11 @@ object LootInjector {
      * @param resulting The [Identifier] for our injection table.
      * @return A [LootPool.Builder] with the [resulting] table.
      */
-    private fun injectLootPool(resulting: Identifier): LootPool.Builder {
+    private fun injectLootPool(resulting: Identifier, lookup: HolderLookup.Provider): LootPool.Builder {
         return LootPool.lootPool()
             .add(
                 NestedLootTable
-                    .lootTableReference(net.minecraft.core.Holder.Reference.createStandAlone(object : net.minecraft.core.HolderOwner<net.minecraft.world.level.storage.loot.LootTable> {}, ResourceKey.create(Registries.LOOT_TABLE, resulting))) // shortcut: the table holder is unbound until the loot registry resolves it
+                    .lootTableReference(lookup.lookupOrThrow(Registries.LOOT_TABLE).getOrThrow(ResourceKey.create(Registries.LOOT_TABLE, resulting)))
                     .setWeight(1)
             )
             .setBonusRolls(net.minecraft.core.Holder.direct(net.minecraft.world.level.storage.loot.providers.number.floats.UniformGenerator(net.minecraft.core.Holder.direct(net.minecraft.world.level.storage.loot.providers.number.floats.ConstantValue(0F)), net.minecraft.core.Holder.direct(net.minecraft.world.level.storage.loot.providers.number.floats.ConstantValue(1F)))))
