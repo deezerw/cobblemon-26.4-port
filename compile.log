@@ -270,27 +270,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleEventTrigger.kt:80:68 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleEventTrigger.kt:80:68 Candidate 'fun <T> RegistryFriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): List<T>' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleEventTrigger.kt:80:97 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:13:36 Unresolved reference 'BlendFunction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:14:36 Unresolved reference 'ColorTargetState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:16:36 Unresolved reference 'DestFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:17:36 Unresolved reference 'SourceFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:41:35 Unresolved reference 'BlendFunction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:41:49 Unresolved reference 'SourceFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:41:73 Unresolved reference 'DestFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:42:31 Unresolved reference 'BlendFunction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:42:45 Unresolved reference 'SourceFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:42:69 Unresolved reference 'DestFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:43:35 Unresolved reference 'BlendFunction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:43:49 Unresolved reference 'SourceFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:43:73 Unresolved reference 'DestFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:44:37 Unresolved reference 'BlendFunction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:44:51 Unresolved reference 'SourceFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:44:75 Unresolved reference 'DestFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:59:49 Unresolved reference 'BlendFunction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:60:26 No value passed for parameter 'shorthand'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:62:79 Unresolved reference 'PARTICLE_SNIPPET'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:64:35 Unresolved reference 'ColorTargetState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:70:33 Argument type mismatch: actual type is 'RenderPipeline', but 'Function<OitStage?, RenderPipeline?>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:59:26 No value passed for parameter 'shorthand'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:61:79 Unresolved reference 'PARTICLE_SNIPPET'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:69:33 Argument type mismatch: actual type is 'RenderPipeline', but 'Function<OitStage?, RenderPipeline?>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/SpawnCause.kt:28:42 Unresolved reference 'PLAYER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/position/SpawnablePosition.kt:117:29 No value passed for parameter 'sectionZ'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/position/SpawnablePosition.kt:117:48 Argument type mismatch: actual type is 'ChunkPos', but 'Int' was expected.
@@ -1049,25 +1031,13 @@ fun mulPose(matrix: Matrix4fc): Unit:
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/ClientPlayerIcon.kt:148:37 Argument type mismatch: actual type is 'RenderPipeline', but 'Function<OitStage?, RenderPipeline?>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:12:36 Unresolved reference 'BlendFunction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:13:36 Unresolved reference 'ColorTargetState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:15:36 Unresolved reference 'DepthStencilState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:29:84 Unresolved reference 'ENTITY_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:33:10 Unresolved reference 'withSampler' on receiver of type 'RenderPipeline.Builder'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:34:31 Unresolved reference 'ColorTargetState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:34:48 Unresolved reference 'BlendFunction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:36:32 Unresolved reference 'DepthStencilState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:41:93 Unresolved reference 'ENTITY_EMISSIVE_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:45:10 Unresolved reference 'withSampler' on receiver of type 'RenderPipeline.Builder'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:46:31 Unresolved reference 'ColorTargetState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:46:48 Unresolved reference 'BlendFunction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:48:32 Unresolved reference 'DepthStencilState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:53:81 Unresolved reference 'ENTITY_EMISSIVE_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:57:10 Unresolved reference 'withSampler' on receiver of type 'RenderPipeline.Builder'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:59:32 Unresolved reference 'DepthStencilState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:64:78 Unresolved reference 'GUI_TEXTURED_SNIPPET'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:67:32 Unresolved reference 'DepthStencilState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:68:10 Unresolved reference 'build'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:72:72 Unresolved reference 'BLOCK_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/RenderHelper.kt:289:17 None of the following candidates is applicable:
 

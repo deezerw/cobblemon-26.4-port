@@ -8,13 +8,12 @@
 
 package com.cobblemon.mod.common.api.snowstorm
 
+import com.mojang.renderpearl.api.pipeline.BlendFactor
 import com.cobblemon.mod.common.client.render.legacy.RecordingVertexConsumer
 import com.cobblemon.mod.common.util.cobblemonResource
-import com.mojang.blaze3d.pipeline.BlendFunction
-import com.mojang.blaze3d.pipeline.ColorTargetState
+import com.mojang.renderpearl.api.pipeline.BlendFunction
+import com.mojang.renderpearl.api.pipeline.ColorTargetState
 import com.mojang.blaze3d.pipeline.RenderPipeline
-import com.mojang.blaze3d.platform.DestFactor
-import com.mojang.blaze3d.platform.SourceFactor
 import com.mojang.blaze3d.vertex.PoseStack
 import net.fabricmc.fabric.api.client.particle.v1.ParticleGroupRegistry
 import net.minecraft.client.Camera
@@ -38,10 +37,10 @@ import net.minecraft.client.renderer.texture.TextureAtlas
  * particle group that collects its particles' quads and submits them.
  */
 object ParticleMaterials {
-    val ALPHA = Material("alpha", BlendFunction(SourceFactor.SRC_ALPHA, DestFactor.ONE_MINUS_SRC_ALPHA), cull = true)
-    val ADD = Material("add", BlendFunction(SourceFactor.SRC_ALPHA, DestFactor.ONE), cull = false)
-    val BLEND = Material("blend", BlendFunction(SourceFactor.SRC_ALPHA, DestFactor.ONE_MINUS_SRC_ALPHA), cull = false)
-    val OPAQUE = Material("opaque", BlendFunction(SourceFactor.SRC_COLOR, DestFactor.ZERO), cull = true)
+    val ALPHA = Material("alpha", BlendFunction(BlendFactor.SRC_ALPHA, BlendFactor.ONE_MINUS_SRC_ALPHA), cull = true)
+    val ADD = Material("add", BlendFunction(BlendFactor.SRC_ALPHA, BlendFactor.ONE), cull = false)
+    val BLEND = Material("blend", BlendFunction(BlendFactor.SRC_ALPHA, BlendFactor.ONE_MINUS_SRC_ALPHA), cull = false)
+    val OPAQUE = Material("opaque", BlendFunction(BlendFactor.SRC_COLOR, BlendFactor.ZERO), cull = true)
 
     // The order ParticleManagerMixin appended them to vanilla's render order in 1.21.1
     val ALL = listOf(ADD, ALPHA, BLEND, OPAQUE)
