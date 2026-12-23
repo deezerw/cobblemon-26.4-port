@@ -597,51 +597,8 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/p
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/ai/OmniPathNodeMaker.kt:143:209 Unresolved reference 'TRAPDOOR'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:62:64 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/sherds/CobblemonSherds.kt:53:42 Unresolved reference 'DECORATED_POT_PATTERN'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/CompatShims.kt:83:53 Unresolved reference 'BlockAndTintGetter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/CompatShims.kt:85:15 Unresolved reference 'getBrightness'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/CompatShims.kt:86:15 Unresolved reference 'getBrightness'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:27 No value passed for parameter 'y'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:27 No value passed for parameter 'z'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:36 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MinecraftCompat.kt:125:134 Expression 'value' of type 'Holder<SoundEvent>!' cannot be invoked as a function. Function 'invoke()' is not found.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:64 Type argument is not within its bounds: type parameter 'F (of class Pair<F : Any, S : Any>)' must be subtype of 'Any', but actual: 'A (of fun <A, B> A.toDF)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:67 Type argument is not within its bounds: type parameter 'S (of class Pair<F : Any, S : Any>)' must be subtype of 'Any', but actual: 'B (of fun <A, B> A.toDF)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:99 Cannot infer type for type parameter 'F'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:99 Cannot infer type for type parameter 'S'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:104 Argument type mismatch: actual type is 'A (of fun <A, B> A.toDF)', but 'Any' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:110 Argument type mismatch: actual type is 'B (of fun <A, B> A.toDF)', but 'Any' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:151:78 No value passed for parameter 'repeat'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/PlayerExtensions.kt:442:14 No value passed for parameter 'prediction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:19:46 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of class CodecBackedAdapter<T>)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:27:26 Cannot infer type for type parameter 'E'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:27:38 Argument type mismatch: actual type is 'Codec<T (of class CodecBackedAdapter<T>)>', but 'Decoder<uninferred E (of fun <E : Any> withDecoder)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:39:26 Cannot infer type for type parameter 'E'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:39:38 Argument type mismatch: actual type is 'Codec<T (of class CodecBackedAdapter<T>)>', but 'Encoder<uninferred E (of fun <E : Any> withEncoder)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:18:15 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of fun <T> Codec<T>.kotlinOptionalFieldOf)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:18:64 Type argument is not within its bounds: type parameter 'A (of class MapCodec<A : Any>)' must be subtype of 'Any', but actual: 'T? (of fun <T> Codec<T>.kotlinOptionalFieldOf)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:19:18 Inapplicable candidate(s): static fun <F : Any> optionalField(p0: String, p1: Codec<F>, p2: Boolean): MapCodec<Optional<F>>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:19:32 Type argument is not within its bounds: type parameter 'F (of fun <F : Any> optionalField)' must be subtype of 'Any', but actual: 'T (of fun <T> Codec<T>.kotlinOptionalFieldOf)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:19:59 Type argument is not within its bounds: type parameter 'S (of fun <S : Any> xmap)' must be subtype of 'Any', but actual: 'T? (of fun <T> Codec<T>.kotlinOptionalFieldOf)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:20:9 Argument type mismatch: actual type is '(Optional<T (of fun <T> Codec<T>.kotlinOptionalFieldOf)>) -> T! (of fun <T> Codec<T>.kotlinOptionalFieldOf)', but '(Optional<T (of fun <T> Codec<T>.kotlinOptionalFieldOf)>) -> T? (of fun <T> Codec<T>.kotlinOptionalFieldOf)' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:21:9 Argument type mismatch: actual type is '(T? (of fun <T> Codec<T>.kotlinOptionalFieldOf)) -> Optional<T (of fun <T> Codec<T>.kotlinOptionalFieldOf)>', but '(T? (of fun <T> Codec<T>.kotlinOptionalFieldOf)) -> Optional<T (of fun <T> Codec<T>.kotlinOptionalFieldOf)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:27:132 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of fun <T> createByIdentifierCodec)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:28:16 Return type mismatch: expected 'Codec<T (of fun <T> createByIdentifierCodec)>', actual 'Codec<T (of fun <T> createByIdentifierCodec) & Any>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:35:116 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of fun <T> createByStringCodec)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:36:16 Return type mismatch: expected 'Codec<T (of fun <T> createByStringCodec)>', actual 'Codec<T (of fun <T> createByStringCodec) & Any>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:14:36 Type argument is not within its bounds: type parameter 'A#2 (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'A#1 (of fun <A, B> pairCodec)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:14:54 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'B (of fun <A, B> pairCodec)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:16:18 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:16:18 Cannot infer type for type parameter 'T2'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:17:13 Argument type mismatch: actual type is 'RecordCodecBuilder<uninferred O (of fun <O : Any> forGetter), A (of fun <A, B> pairCodec)>', but 'App<RecordCodecBuilder.Mu<Pair<A (of fun <A, B> pairCodec), B (of fun <A, B> pairCodec)>>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:17:37 Cannot infer type for type parameter 'O'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:17:47 Cannot infer type for type parameter 'O'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:17:52 Function invocation 'first()' expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:18:13 Argument type mismatch: actual type is 'RecordCodecBuilder<uninferred O (of fun <O : Any> forGetter), B (of fun <A, B> pairCodec)>', but 'App<RecordCodecBuilder.Mu<Pair<A (of fun <A, B> pairCodec), B (of fun <A, B> pairCodec)>>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:18:38 Cannot infer type for type parameter 'O'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:18:48 Cannot infer type for type parameter 'O'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:18:53 Unresolved reference 'second'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:19:29 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/PairCodec.kt:19:32 Cannot infer type for type parameter 'T2'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/internal/PokemonP2.kt:88:43 Class '<anonymous>' is not abstract and does not implement abstract member:
 fun <T : Any> coApply(p0: DynamicOps<T>, p1: A, p2: DataResult<T>): DataResult<T>
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/internal/PokemonP2.kt:100:21 'coApply' overrides nothing. Potential signatures for overriding:
@@ -843,6 +800,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 50s
+BUILD FAILED in 51s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1

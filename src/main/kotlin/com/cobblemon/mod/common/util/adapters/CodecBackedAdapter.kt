@@ -16,7 +16,7 @@ import net.minecraft.core.HolderLookup
 import net.minecraft.resources.RegistryOps
 import java.lang.reflect.Type
 
-class CodecBackedAdapter<T>(val codec: Codec<T>, val registryAccess: HolderGetter.Provider = RegistryAccessResolver.getAccess()) : JsonDeserializer<T>, JsonSerializer<T> {
+class CodecBackedAdapter<T : Any>(val codec: Codec<T>, val registryAccess: HolderGetter.Provider = RegistryAccessResolver.getAccess()) : JsonDeserializer<T>, JsonSerializer<T> {
 
     override fun deserialize(
         jElement: JsonElement,

@@ -87,7 +87,7 @@ fun Random.nextBetween(min: Int, max: Int): Int {
     return nextInt(max - min + 1) + min
 }
 
-infix fun <A, B> A.toDF(b: B): com.mojang.datafixers.util.Pair<A, B> = com.mojang.datafixers.util.Pair(this, b)
+infix fun <A : Any, B : Any> A.toDF(b: B): com.mojang.datafixers.util.Pair<A, B> = com.mojang.datafixers.util.Pair(this, b)
 
 fun isUuid(string: String) : Boolean {
     return Regex("^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\$").matches(string)
@@ -148,7 +148,7 @@ val PosableState.isInWaterOrRain: Boolean
     get() = getEntity()?.isInWaterOrRain == true
 
 fun Screen.isInventoryKeyPressed(client: Minecraft?, keyCode: Int, scanCode: Int): Boolean {
-    return client?.options?.keyInventory?.matches(net.minecraft.client.input.KeyEvent(keyCode, scanCode, 0)) == true
+    return client?.options?.keyInventory?.matches(net.minecraft.client.input.KeyEvent(keyCode, scanCode, 0, false)) == true
 }
 
 fun InteractionHand.toEquipmentSlot(): EquipmentSlot {

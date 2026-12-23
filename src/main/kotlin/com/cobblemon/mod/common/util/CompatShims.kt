@@ -80,7 +80,7 @@ val net.minecraft.world.item.DyeColor.textureDiffuseColor: Int
     }
 
 /** LevelRenderer.getLightCoords was removed in 26.x; packs the block and sky light at [pos] as 1.21.1 did. */
-fun getLightCoords(level: net.minecraft.world.level.BlockAndTintGetter, pos: net.minecraft.core.BlockPos): Int =
+fun getLightCoords(level: net.minecraft.world.level.BlockAndLightGetter, pos: net.minecraft.core.BlockPos): Int =
     net.minecraft.util.LightCoordsUtil.pack(
         level.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, pos),
         level.getBrightness(net.minecraft.world.level.LightLayer.SKY, pos)

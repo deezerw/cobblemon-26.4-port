@@ -11,7 +11,7 @@ package com.cobblemon.mod.common.util.codec
 import com.mojang.serialization.Codec
 import com.mojang.serialization.codecs.RecordCodecBuilder
 
-fun <A, B> pairCodec(codecA: Codec<A>, codecB: Codec<B>): Codec<Pair<A, B>> {
+fun <A : Any, B : Any> pairCodec(codecA: Codec<A>, codecB: Codec<B>): Codec<Pair<A, B>> {
     return RecordCodecBuilder.create { instance ->
         instance.group(
             codecA.fieldOf("first").forGetter { it.first },
