@@ -92,7 +92,10 @@ class PasturePokemonScrollList(
     public override fun removeEntry(entry: PastureSlot) = super.removeEntry(entry)
     override fun extractSelection(context: GuiGraphicsExtractor, entry: PastureSlot, outlineColor: Int) {}
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         correctSize()
 
         context.pose().pushPose()
@@ -106,7 +109,7 @@ class PasturePokemonScrollList(
 
 
         context.pose().popPose()
-        super.extractWidgetRenderState(context, mouseX, mouseY, partialTicks)
+        super.extractRenderState(context)
 
         context.disableScissor()
 
@@ -290,11 +293,11 @@ class PasturePokemonScrollList(
             if (canUnpasture()) {
                 if (canDefend() == true) {
                     conflictButton.setPos(x + 44, y + 3)
-                    conflictButton.extractRenderState(context, mouseX, mouseY, partialTicks)
+                    conflictButton.extractRenderState(context)
                 }
 
                 moveButton.setPos(x + 2, y + 11)
-                moveButton.extractRenderState(context, mouseX, mouseY, partialTicks)
+                moveButton.extractRenderState(context)
             }
         }
 

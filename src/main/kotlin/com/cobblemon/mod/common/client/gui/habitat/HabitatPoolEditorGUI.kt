@@ -206,13 +206,13 @@ class HabitatPoolEditorGUI(
         }
 
         optionWidgets.forEach { widget ->
-            widget.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+            widget.extractRenderState(guiGraphics)
         }
 
         guiGraphics.disableScissor()
 
         footerWidgets.forEach { widget ->
-            widget.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+            widget.extractRenderState(guiGraphics)
         }
     }
 

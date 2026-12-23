@@ -341,7 +341,7 @@ class PCGUI(
 
         // Render Model Portrait
         if (search.passes(previewPokemon)) {
-            modelWidget?.extractRenderState(context, mouseX, mouseY, delta)
+            modelWidget?.extractWidgetRenderState(context, mouseX, mouseY, delta)
         }
 
         // Render Base Resource
@@ -696,7 +696,7 @@ class PCGUI(
             for (button in optionButtons) button.showAlt = hasShiftDown()
         }
 
-        super.extractRenderState(context, mouseX, mouseY, delta)
+        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
 
         // Item Tooltip
         if (pokemon != null) {

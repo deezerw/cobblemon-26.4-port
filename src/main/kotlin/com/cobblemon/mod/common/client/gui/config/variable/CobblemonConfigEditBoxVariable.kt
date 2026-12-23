@@ -63,7 +63,7 @@ abstract class CobblemonConfigEditBoxVariable(
 
         editBox.x = resetButton.x - editBox.width - PADDING
         editBox.y = getY(top) + WIDGET_Y_OFFSET
-        editBox.extractRenderState(context, mouseX, mouseY, partialTick)
+        editBox.extractRenderState(context)
     }
 }
 

@@ -437,7 +437,7 @@ class BattleConfigureGUI(
             blue = (battleTypeData.color and 0b11111111) / 255F,
         )
 
-        super.extractRenderState(context, mouseX, mouseY, delta)
+        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
     }
 
     private fun getDimensions(): Pair<Int, Int> {

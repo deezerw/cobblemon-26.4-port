@@ -33,7 +33,10 @@ class DialogueOptionWidget(
     height: Int,
     val texture: Identifier
 ) : ParentWidget(x, y, width, height, text) {
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         if (!dialogueScreen.renderInput()) {
             return
         }

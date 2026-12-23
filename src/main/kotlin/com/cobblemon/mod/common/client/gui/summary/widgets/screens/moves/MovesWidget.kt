@@ -80,7 +80,10 @@ class MovesWidget(
     )
 
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         val matrices = context.pose()
 
         blitk(
@@ -93,7 +96,7 @@ class MovesWidget(
         )
 
         moves.forEach {
-            it.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+            it.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
         }
 
         // Move icons
@@ -187,7 +190,7 @@ class MovesWidget(
 
          // Render move description
         if (selectedMove != null) {
-            descriptionScrollList.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+            descriptionScrollList.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
         }
     }
 

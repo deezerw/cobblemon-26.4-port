@@ -226,7 +226,10 @@ class StorageWidget(
         }
     }
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         val matrices = context.pose()
         // Party  Label
         if (pcGui.configuration.showParty) {
@@ -260,9 +263,9 @@ class StorageWidget(
                 )
             }
 
-            this.releaseButton.extractRenderState(context, mouseX, mouseY, delta)
-            this.releaseYesButton.extractRenderState(context, mouseX, mouseY, delta)
-            this.releaseNoButton.extractRenderState(context, mouseX, mouseY, delta)
+            this.releaseButton.extractRenderState(context)
+            this.releaseYesButton.extractRenderState(context)
+            this.releaseNoButton.extractRenderState(context)
         }
 
         val boxWallpaper = pc.boxes[box].wallpaper
@@ -314,7 +317,7 @@ class StorageWidget(
 
         if (screenLoaded) {
             this.boxSlots.forEach { slot ->
-                slot.extractRenderState(context, mouseX, mouseY, delta)
+                slot.extractRenderState(context)
                 val pokemon = slot.getPokemon()
                 if (grabbedSlot == null && slot.isHovered(mouseX, mouseY)
                     && pokemon != null && pokemon != pcGui.previewPokemon
@@ -330,7 +333,7 @@ class StorageWidget(
         // Party slots
         if (pcGui.configuration.showParty) {
             this.partySlots.forEach { slot ->
-                slot.extractRenderState(context, mouseX, mouseY, delta)
+                slot.extractRenderState(context)
                 val pokemon = slot.getPokemon()
                 if (grabbedSlot == null && slot.isHovered(mouseX, mouseY)
                     && pokemon != null && pokemon != pcGui.previewPokemon
@@ -341,10 +344,10 @@ class StorageWidget(
             }
         }
 
-        pastureWidget?.extractRenderState(context, mouseX, mouseY, delta)
+        pastureWidget?.extractWidgetRenderState(context, mouseX, mouseY, delta)
         matrices.pushPose()
         matrices.translate(0.0, 0.0, 1000.0)
-        grabbedSlot?.extractRenderState(context, mouseX, mouseY, delta)
+        grabbedSlot?.extractRenderState(context)
         matrices.popPose()
     }
 

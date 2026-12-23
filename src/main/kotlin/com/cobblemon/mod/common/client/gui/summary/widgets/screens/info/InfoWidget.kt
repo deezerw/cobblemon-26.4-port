@@ -50,7 +50,10 @@ class InfoWidget(
         private val infoBaseResource = cobblemonResource("textures/gui/summary/summary_info_base.png")
     }
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         val matrices = context.pose()
         // Base texture
         blitk(
@@ -76,7 +79,7 @@ class InfoWidget(
             label = lang("ui.info.pokedex_number"),
             value = dexNo.text()
         )
-        pokedexNumberWidget.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        pokedexNumberWidget.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
 
         // Size
         val size = if (pokemon.isAlpha) "alpha" else pokemon.getSizeCategory().name.lowercase()
@@ -98,7 +101,7 @@ class InfoWidget(
             label = lang("ui.info.species"),
             value = pokemon.species.translatedName
         )
-        speciesWidget.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        speciesWidget.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
 
         // Type
         val type = pokemon.types.map { it.displayName.copy() }.reduce { acc, next -> acc.plus("/").plus(next) }
@@ -109,7 +112,7 @@ class InfoWidget(
             label = lang("ui.info.type"),
             value = type
         )
-        typeWidget.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        typeWidget.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
 
         // Original Trainer
         val otName: MutableComponent = pokemon.originalTrainerName?.let { name ->
@@ -125,7 +128,7 @@ class InfoWidget(
             label = lang("ui.info.original_trainer"),
             value = otName
         )
-        otWidget.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        otWidget.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
 
 
         // Nature
@@ -139,7 +142,7 @@ class InfoWidget(
             label = lang("ui.info.nature"),
             value = natureText,
         )
-        natureWidget.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        natureWidget.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
 
 
         // Ability
@@ -150,7 +153,7 @@ class InfoWidget(
             label = lang("ui.info.ability").bold(),
             value = pokemon.ability.displayName.asTranslated().bold()
         )
-        abilityWidget.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        abilityWidget.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
 
         matrices.pushPose()
         matrices.scale(HALF_SCALE, HALF_SCALE, 1F)

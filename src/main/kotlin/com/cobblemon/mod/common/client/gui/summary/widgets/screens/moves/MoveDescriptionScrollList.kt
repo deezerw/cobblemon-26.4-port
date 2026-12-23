@@ -38,7 +38,10 @@ class MoveDescriptionScrollList(
         return x + width - 3
     }
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, f: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, f: Float) {
         isHovered = pMouseX >= x && pMouseY >= y && pMouseX < x + width && pMouseY < y + height
         context.enableScissor(
             x,
@@ -46,7 +49,7 @@ class MoveDescriptionScrollList(
             x + width,
             y + height
         )
-        super.extractWidgetRenderState(context, pMouseX, pMouseY, f)
+        super.extractRenderState(context)
         context.disableScissor()
     }
 

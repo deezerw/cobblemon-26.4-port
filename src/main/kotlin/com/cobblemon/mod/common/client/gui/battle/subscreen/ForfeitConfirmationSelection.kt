@@ -74,7 +74,10 @@ class ForfeitConfirmationSelection(
         return false
     }
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         if (opacity <= 0.05F) return
 
         val xPos = (Minecraft.getInstance().window.guiScaledWidth / 2) - (WIDTH / 2)
@@ -100,7 +103,7 @@ class ForfeitConfirmationSelection(
             shadow = true
         )
 
-        acceptButton.extractRenderState(context, mouseX, mouseY, delta)
-        declineButton.extractRenderState(context, mouseX, mouseY, delta)
+        acceptButton.extractRenderState(context)
+        declineButton.extractRenderState(context)
     }
 }

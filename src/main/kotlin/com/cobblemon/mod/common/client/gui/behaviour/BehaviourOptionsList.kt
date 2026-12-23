@@ -121,7 +121,7 @@ class BehaviourOptionsList(
             applyButton.x = parent.left + 5 + (if (alignButtonRight) SLOT_WIDTH - (if (parent.children().size > 6) 7 else (1)) else 0)
             applyButton.y = top + 1
 
-            applyButton.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+            applyButton.extractRenderState(guiGraphics)
 
             blitk(
                 matrixStack = guiGraphics.pose(),
@@ -135,7 +135,7 @@ class BehaviourOptionsList(
                 scale = 0.5F
             )
 
-            slotRow.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+            slotRow.extractRenderState(guiGraphics)
 
             if (hovering) {
                 tooltipHolder.refreshTooltipForNextRenderPass(guiGraphics, mouseX, mouseY, hovering, false, ScreenRectangle(left, top, width, height))

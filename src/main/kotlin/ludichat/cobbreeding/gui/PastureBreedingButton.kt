@@ -44,7 +44,10 @@ class PastureBreedingButton(
         super.setTooltip(Tooltip.create(Component.translatable("cobbreeding.msg.pasture_button.tooltip")))
     }
 
-    override fun extractWidgetRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
         blitk(matrixStack = guiGraphics.pose(), texture = texture, x = x, y = y, width = width, height = height)
         state = Minecraft.getInstance().level!!.getBlockState(blockPos)
         if (!state.getOptionalValue(CustomProperties.BREEDING_ACTIVATED).orElse(false)) {

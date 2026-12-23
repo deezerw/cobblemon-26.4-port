@@ -217,7 +217,7 @@ class RidingStatsDebugGUI(val vehicle: PokemonEntity) : Screen(lang("ui.debug.ri
 
     override fun extractRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
         guiGraphics.fill(0, 0, width, height, Color(0, 0, 0, 100).rgb)
-        super.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+        super.extractWidgetRenderState(guiGraphics, mouseX, mouseY, partialTick)
         drawScaledText(
             context = guiGraphics,
             text = "Pokemon Stats Editor".text(),

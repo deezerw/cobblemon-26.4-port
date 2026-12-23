@@ -333,7 +333,7 @@ class StarterSelectionScreen(private val categories: List<RenderableStarterCateg
         )
         matrices.popPose()
 
-        super.extractRenderState(context, mouseX, mouseY, delta)
+        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
     }
 
     fun getPlatformResource(type: ElementalType): Identifier? {

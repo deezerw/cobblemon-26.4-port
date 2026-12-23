@@ -34,7 +34,10 @@ class ToggleNeuterButton(
         Cobblemon.implementation.networkManager.sendToServer(ToggleNeuterPacket(pokemon.uuid))
     }
 
-    override fun extractWidgetRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
         blitk(matrixStack = guiGraphics.pose(), texture = texture, x = x, y = y, width = width, height = height)
         if (NeuterProperty.get(pokemon)) {
             blitk(matrixStack = guiGraphics.pose(), texture = cross, x = x + 3, y = y + 3, width = 14, height = 14)

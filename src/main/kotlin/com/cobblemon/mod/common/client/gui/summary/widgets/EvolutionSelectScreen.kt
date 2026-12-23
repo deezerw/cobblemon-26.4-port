@@ -64,7 +64,10 @@ class EvolutionSelectScreen(
         return super.addEntry(entry)
     }
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         if (!entriesCreated) {
             entriesCreated = true
             pokemon.evolutionProxy.client().map { EvolveSlot(pokemon, it) }.forEach { entry -> this.addEntry(entry) }
@@ -141,7 +144,7 @@ class EvolutionSelectScreen(
             ).render(context)
 
             selectButton.setPosFloat(x + 23F, y + 13F)
-            selectButton.extractRenderState(context, mouseX, mouseY, partialTicks)
+            selectButton.extractRenderState(context)
 
             // Render Pokémon
             matrices.pushPose()

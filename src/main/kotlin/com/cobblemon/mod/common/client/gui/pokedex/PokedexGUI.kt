@@ -450,7 +450,7 @@ class PokedexGUI private constructor(
             )
         }
 
-        super.extractRenderState(context, mouseX, mouseY, delta)
+        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
 
         // Search type tooltip
         if (searchByTypeButton.isButtonHovered(mouseX, mouseY)) {

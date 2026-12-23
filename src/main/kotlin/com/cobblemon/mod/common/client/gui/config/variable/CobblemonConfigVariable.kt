@@ -99,6 +99,6 @@ abstract class CobblemonConfigVariable(
 
         resetButton.x = x + SLOT_WIDTH - RESET_SLOT_WIDTH
         resetButton.y = y + WIDGET_Y_OFFSET
-        resetButton.extractRenderState(context, mouseX, mouseY, partialTick)
+        resetButton.extractRenderState(context)
     }
 }

@@ -59,7 +59,10 @@ abstract class SummaryScrollList<T : ObjectSelectionList.Entry<T>>(
 
     override fun extractListBackground(context: GuiGraphicsExtractor) {}
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         val matrices = context.pose()
         correctSize()
 
@@ -77,7 +80,7 @@ abstract class SummaryScrollList<T : ObjectSelectionList.Entry<T>>(
             x + width,
             y + height
         )
-        super.extractWidgetRenderState(context, mouseX, mouseY, partialTicks)
+        super.extractRenderState(context)
         context.disableScissor()
 
         // Scroll Overlay

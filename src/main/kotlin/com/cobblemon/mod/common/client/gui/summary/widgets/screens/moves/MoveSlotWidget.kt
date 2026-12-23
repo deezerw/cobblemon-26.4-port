@@ -72,7 +72,10 @@ class MoveSlotWidget(
     }
 
     val elementalType:ElementalType = Moves.getByNameOrDummy(move?.name ?: "").getEffectiveElementalType(pokemon)
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         val matrices = context.pose()
         isHovered = pMouseX >= x && pMouseY >= y && pMouseX < x + width && pMouseY < y + height
         if (move != null) {
@@ -153,12 +156,12 @@ class MoveSlotWidget(
             )
 
             // Reorder Buttons
-            moveUpButton.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
-            moveDownButton.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+            moveUpButton.extractRenderState(context)
+            moveDownButton.extractRenderState(context)
         }
 
         // Switch Move Button
-        switchMoveButton.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        switchMoveButton.extractRenderState(context)
     }
 
     override fun mouseClicked(event: MouseButtonEvent, doubleClick: Boolean): Boolean  {

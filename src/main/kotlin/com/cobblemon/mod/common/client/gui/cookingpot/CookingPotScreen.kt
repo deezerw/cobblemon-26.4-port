@@ -128,7 +128,7 @@ class CookingPotScreen(
         cookButton.selected = menu.containerData.get(IS_LID_OPEN_INDEX) == 0
         cookButton.setPosition(this.leftPos + 97, topPos + 56)
 
-        super.extractRenderState(context, mouseX, mouseY, partialTicks)
+        super.extractWidgetRenderState(context, mouseX, mouseY, partialTicks)
     }
 
     // Slots are drawn relative to the menu's corner.

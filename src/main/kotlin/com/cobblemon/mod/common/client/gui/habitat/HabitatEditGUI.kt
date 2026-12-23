@@ -355,7 +355,7 @@ class HabitatEditGUI(
 
         guiGraphics.enableScissor(0, getOptionsTop(), width, getOptionsBottom())
         optionWidgets.forEach { widget ->
-            widget.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+            widget.extractRenderState(guiGraphics)
         }
         val optionsBottom = getOptionsBottom()
         labels.forEach { (label, pos) ->
@@ -366,7 +366,7 @@ class HabitatEditGUI(
         guiGraphics.disableScissor()
 
         footerWidgets.forEach { widget ->
-            widget.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+            widget.extractRenderState(guiGraphics)
         }
 
         validationErrors.values.firstOrNull()?.let { errorKey ->

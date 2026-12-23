@@ -108,7 +108,10 @@ class PartyWidget(
         }
     }
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         val matrices = context.pose()
         blitk(
             matrixStack = matrices,
@@ -130,7 +133,7 @@ class PartyWidget(
             shadow = true
         )
 
-        swapButton.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        swapButton.extractRenderState(context)
 
         blitk(
             matrixStack = matrices,
@@ -142,12 +145,12 @@ class PartyWidget(
             scale = SCALE
         )
 
-        partySlots.forEach { it.extractRenderState(context, pMouseX, pMouseY, pPartialTicks) }
+        partySlots.forEach { it.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks) }
 
         if (draggedSlot != null) {
             matrices.pushPose()
             matrices.translate(0.0, 0.0, 500.0)
-            draggedSlot!!.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+            draggedSlot!!.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
             matrices.popPose()
         }
     }

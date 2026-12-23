@@ -155,7 +155,7 @@ class PartySelectGUI(
         )
 
         // Render all added Widgets
-        super.extractRenderState(context, mouseX, mouseY, partialTicks)
+        super.extractWidgetRenderState(context, mouseX, mouseY, partialTicks)
     }
 
     private fun onPress(pokemon: PartySelectPokemonDTO) {

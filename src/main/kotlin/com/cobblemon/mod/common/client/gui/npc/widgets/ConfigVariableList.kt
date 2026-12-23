@@ -71,10 +71,13 @@ class ConfigVariableList(
 
     override fun extractListSeparators(guiGraphics: GuiGraphicsExtractor) {}
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         correctSize()
 
-        super.extractWidgetRenderState(context, mouseX, mouseY, partialTicks)
+        super.extractRenderState(context)
     }
 
     override fun mouseClicked(event: MouseButtonEvent, doubleClick: Boolean): Boolean  {
@@ -197,7 +200,7 @@ class ConfigVariableList(
             if (variable.type == MoLangVariableType.BOOLEAN) {
                 toggleButton.x = x
                 toggleButton.y = y + 9
-                toggleButton.extractRenderState(context, mouseX, mouseY, partialTicks)
+                toggleButton.extractRenderState(context)
             } else {
                 drawScaledText(
                     context = context,
@@ -213,7 +216,7 @@ class ConfigVariableList(
 
                 editBox.x = x + 4
                 editBox.y = y + 18
-                editBox.extractRenderState(context, mouseX, mouseY, partialTicks)
+                editBox.extractRenderState(context)
 
                 // Manually renders the tooltip for the edit box because disabling its border messes everything up
                 val isEditBoxHovered = mouseX >= x && mouseX <= x + SLOT_WIDTH - 1 && mouseY >= y + 15 && mouseY <= y + 15 + 14

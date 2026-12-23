@@ -143,7 +143,7 @@ class PokeNav : Screen(Component.translatable("cobblemon.ui.pokenav.title")), Co
             width = backgroundWidth, height = backgroundHeight
         )
 
-        super.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        super.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
 
         /**
          * Rendering Selection

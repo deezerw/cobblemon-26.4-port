@@ -32,7 +32,10 @@ class InfoOneLineWidget(
     }
 
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
 
         // Label
         val label = InfoBlockWidget(
@@ -44,7 +47,7 @@ class InfoOneLineWidget(
             font = FONT,
             withinRowVerticalTextOffset = WITHIN_ROW_VERTICAL_OFFSET
         )
-        label.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        label.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
 
         // Value
         val value = InfoBlockWidget(
@@ -56,7 +59,7 @@ class InfoOneLineWidget(
             font = FONT,
             withinRowVerticalTextOffset = WITHIN_ROW_VERTICAL_OFFSET
         )
-        value.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        value.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
     }
 
 }

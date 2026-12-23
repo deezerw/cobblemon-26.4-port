@@ -237,7 +237,10 @@ class StatWidget(
         }
     }
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         val renderOtherStats = statOptions.get(statTabIndex) == OTHER
         val renderPentagonStats = statOptions.get(statTabIndex) == RIDE
         val matrices = context.pose()
@@ -290,8 +293,8 @@ class StatWidget(
                     width = 134,
                     height = 115
                 )
-                otherStatLeftButton?.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
-                otherStatRightButton?.extractRenderState(context, pMouseX, pMouseY, pPartialTicks)
+                otherStatLeftButton?.extractRenderState(context)
+                otherStatRightButton?.extractRenderState(context)
             }
         } else {
             if (renderPentagonStats) {

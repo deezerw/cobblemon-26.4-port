@@ -128,7 +128,7 @@ class InteractWheelGUI(private val options: Multimap<Orientation, InteractWheelO
             width = SIZE,
             height = SIZE
         )
-        super.extractRenderState(context, mouseX, mouseY, delta)
+        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
     }
 
     private fun getBasePosition(): Pair<Int, Int> {

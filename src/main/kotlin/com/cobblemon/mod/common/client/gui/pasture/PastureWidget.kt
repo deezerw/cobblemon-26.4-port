@@ -50,7 +50,10 @@ class PastureWidget(
         parent = this
     )
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         blitk(
             matrixStack = context.pose(),
             texture = baseResource,
@@ -69,9 +72,9 @@ class PastureWidget(
             centered = true
         )
 
-        pastureScrollList.extractRenderState(context, mouseX, mouseY, delta)
+        pastureScrollList.extractWidgetRenderState(context, mouseX, mouseY, delta)
 
-        recallButton.extractRenderState(context, mouseX, mouseY, delta)
+        recallButton.extractRenderState(context)
     }
 
     override fun mouseClicked(event: MouseButtonEvent, doubleClick: Boolean): Boolean  {

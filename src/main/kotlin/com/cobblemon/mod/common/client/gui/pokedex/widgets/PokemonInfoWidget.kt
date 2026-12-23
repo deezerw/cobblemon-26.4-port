@@ -261,7 +261,10 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
         clickAction = { switchPose(true) }
     ).apply { addWidget(this) }
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         val currentEntry = this.currentEntry ?: return
 
         val hasKnowledge = CobblemonClient.clientPokedexData.getKnowledgeForSpecies(currentEntry.speciesId) != PokedexEntryProgress.UNREGISTERED
@@ -410,12 +413,12 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
             }
 
             if (hasKnowledge) {
-                if (genderButton.visible) genderButton.extractRenderState(context, mouseX, mouseY, delta)
+                if (genderButton.visible) genderButton.extractRenderState(context)
 
-                shinyButton.extractRenderState(context, mouseX, mouseY, delta)
+                shinyButton.extractRenderState(context)
 
                 variationButtons.forEach {
-                    it.getWidget().extractRenderState(context, mouseX, mouseY, delta)
+                    it.getWidget().extractRenderState(context)
 
                     // Tooltip
                     if (it.isVisible() && it.getWidget().isButtonHovered(mouseX, mouseY)) {
@@ -435,8 +438,8 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
                 val showableForms = CobblemonClient.clientPokedexData.getEncounteredForms(currentEntry)
 
                 if (showableForms.size > 1 && showableForms.size > selectedFormIndex) {
-                    formLeftButton.extractRenderState(context, mouseX, mouseY, delta)
-                    formRightButton.extractRenderState(context, mouseX, mouseY, delta)
+                    formLeftButton.extractRenderState(context)
+                    formRightButton.extractRenderState(context)
 
                     val form = showableForms[selectedFormIndex]
                     val formName = if (form.displayForm.lowercase() == "normal") "" else "-${
@@ -463,7 +466,7 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
                     scale = SCALE
                 )
 
-                cryButton.extractRenderState(context, mouseX, mouseY, delta)
+                cryButton.extractRenderState(context)
 
                 // Animation
                 blitk(
@@ -476,8 +479,8 @@ class PokemonInfoWidget(val parent: PokedexGUI, val pX: Int, val pY: Int, val up
                     scale = SCALE
                 )
 
-                animationLeftButton.extractRenderState(context, mouseX, mouseY, delta)
-                animationRightButton.extractRenderState(context, mouseX, mouseY, delta)
+                animationLeftButton.extractRenderState(context)
+                animationRightButton.extractRenderState(context)
             } else if (renderablePokemon == null) {
                 // Render unimplemented label
                 if (!species.implemented) {

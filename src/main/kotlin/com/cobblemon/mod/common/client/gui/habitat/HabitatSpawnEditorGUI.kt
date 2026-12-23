@@ -284,7 +284,7 @@ class HabitatSpawnEditorGUI(
 
         guiGraphics.enableScissor(0, getOptionsTop(), width, getOptionsBottom())
         optionWidgets.forEach { widget ->
-            widget.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+            widget.extractRenderState(guiGraphics)
         }
 
         labels.forEach { (label, pos) ->
@@ -295,7 +295,7 @@ class HabitatSpawnEditorGUI(
         guiGraphics.disableScissor()
 
         footerWidgets.forEach { widget ->
-            widget.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+            widget.extractRenderState(guiGraphics)
         }
 
         validationErrors.values.firstOrNull()?.let { errorKey ->

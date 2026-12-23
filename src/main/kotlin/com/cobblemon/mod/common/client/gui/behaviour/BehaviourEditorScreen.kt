@@ -123,7 +123,7 @@ class BehaviourEditorScreen(
             shadow = true
         )
 
-        super.extractRenderState(context, mouseX, mouseY, delta)
+        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
     }
 
     fun add(resourceLocation: Identifier, alignButtonRight: Boolean) {

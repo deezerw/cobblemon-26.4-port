@@ -50,7 +50,7 @@ abstract class CobblemonConfigButtonVariable(
 
         button.x = resetButton.x - button.width - PADDING
         button.y = getY(top) + WIDGET_Y_OFFSET
-        button.extractRenderState(context, mouseX, mouseY, partialTick)
+        button.extractRenderState(context)
     }
 }
 

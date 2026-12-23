@@ -669,7 +669,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
         matrices.translate(0.0, 0.0, 1000.0)
 
         // Render all added Widgets
-        super.extractRenderState(context, mouseX, mouseY, delta)
+        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
 
         // Render Item Tooltip
         if (!displayedItem.isEmpty) {

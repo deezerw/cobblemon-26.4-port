@@ -121,12 +121,10 @@ class EvolutionTreeWidget(
         updatePositioning()
     }
 
-    override fun extractWidgetRenderState(
-        guiGraphics: GuiGraphicsExtractor,
-        mouseX: Int,
-        mouseY: Int,
-        partialTick: Float,
-    ) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
         drawScaledText(
             context = guiGraphics,
             font = CobblemonResources.DEFAULT_LARGE,
@@ -136,7 +134,7 @@ class EvolutionTreeWidget(
             shadow = true
         )
 
-        expandButton.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+        expandButton.extractRenderState(guiGraphics)
 
         rootTreeDrawingNode?.let {
             enableScissors(guiGraphics)

@@ -76,7 +76,7 @@ class RideSettingsEditorGUI(val parentScreen: Screen, val vehicle: PokemonEntity
         // Make the background blank and transparent?
         guiGraphics.fill(0, 0, width, height, Color(0, 0, 0, 100).rgb)
 
-        super.extractRenderState(guiGraphics, mouseX, mouseY, partialTick)
+        super.extractWidgetRenderState(guiGraphics, mouseX, mouseY, partialTick)
 
         for ((name, editBox) in settingWidgets) {
             // Position the text next to the EditBox

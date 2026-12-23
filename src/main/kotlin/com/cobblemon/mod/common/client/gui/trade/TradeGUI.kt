@@ -324,11 +324,11 @@ class TradeGUI(
             context.enableScissor(backgroundX, backgroundY, backgroundX + BASE_BACKGROUND_WIDTH, backgroundY +  BASE_BACKGROUND_HEIGHT)
             offeredPokemonModel?.baseScale = scale
             offeredPokemonModel?.offsetY = scaleOffsetY
-            offeredPokemonModel?.extractRenderState(context, mouseX, mouseY, delta)
+            offeredPokemonModel?.extractWidgetRenderState(context, mouseX, mouseY, delta)
 
             opposingOfferedPokemonModel?.baseScale = scale
             opposingOfferedPokemonModel?.offsetY = scaleOffsetY
-            opposingOfferedPokemonModel?.extractRenderState(context, mouseX, mouseY, delta)
+            opposingOfferedPokemonModel?.extractWidgetRenderState(context, mouseX, mouseY, delta)
             context.disableScissor()
         }
 
@@ -431,7 +431,7 @@ class TradeGUI(
             shadow = true
         )
 
-        super.extractRenderState(context, mouseX, mouseY, delta)
+        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
 
         // Item Tooltip
         if (offeredPokemon != null && !offeredPokemon!!.heldItemNoCopy().isEmpty) {

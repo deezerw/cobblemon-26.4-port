@@ -209,7 +209,10 @@ class MovesLearnsetWidget(val pX: Int, val pY: Int) : SoundlessWidget(
         selectMove(null)
     }
 
-    override fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
+        extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         val matrices = context.pose()
 
         blitk(
@@ -243,8 +246,8 @@ class MovesLearnsetWidget(val pX: Int, val pY: Int) : SoundlessWidget(
                 centered = true
             )
 
-            formLeftButton.extractRenderState(context, mouseX, mouseY, delta)
-            formRightButton.extractRenderState(context, mouseX, mouseY, delta)
+            formLeftButton.extractRenderState(context)
+            formRightButton.extractRenderState(context)
         }
 
         blitk(
@@ -275,22 +278,22 @@ class MovesLearnsetWidget(val pX: Int, val pY: Int) : SoundlessWidget(
             shadow = true
         )
 
-        categoryUpButton.extractRenderState(context, mouseX, mouseY, delta)
-        categoryDownButton.extractRenderState(context, mouseX, mouseY, delta)
+        categoryUpButton.extractRenderState(context)
+        categoryDownButton.extractRenderState(context)
 
         sortButtons.forEachIndexed { index, button ->
-            button.extractRenderState(context, mouseX, mouseY, delta)
+            button.extractRenderState(context)
 
             if (button.isButtonHovered(mouseX, mouseY)) {
                 renderTooltip(context, lang("ui.sort.${LearnsetSort.entries[index].name.lowercase()}").bold(), mouseX, mouseY, delta, -14)
             }
         }
 
-        if (filteredEntries.isNotEmpty()) listWidget.extractRenderState(context, mouseX, mouseY, delta)
+        if (filteredEntries.isNotEmpty()) listWidget.extractWidgetRenderState(context, mouseX, mouseY, delta)
 
         renderDataSection(context)
 
-        descriptionWidget.extractRenderState(context, mouseX, mouseY, delta)
+        descriptionWidget.extractWidgetRenderState(context, mouseX, mouseY, delta)
 
         matrices.pushPose()
         matrices.translate(0.0, 0.0, 500.0) // Translate on top of other elements
