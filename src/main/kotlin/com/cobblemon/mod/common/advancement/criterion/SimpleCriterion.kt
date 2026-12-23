@@ -9,7 +9,7 @@
 package com.cobblemon.mod.common.advancement.criterion
 
 import com.mojang.serialization.Codec
-import net.minecraft.advancements.criterion.ContextAwarePredicate
+import net.minecraft.advancements.predicates.entity.EntityPredicate
 import net.minecraft.advancements.triggers.SimpleCriterionTrigger
 import net.minecraft.server.level.ServerPlayer
 import java.util.*
@@ -27,7 +27,7 @@ class SimpleCriterionTrigger<T, C : SimpleCriterionCondition<T>>(
 }
 
 abstract class SimpleCriterionCondition<T>(
-    val playerCtx: Optional<ContextAwarePredicate>
+    val playerCtx: Optional<EntityPredicate>
 ) : SimpleCriterionTrigger.SimpleInstance {
     override fun player() = playerCtx
 

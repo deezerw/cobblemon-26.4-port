@@ -114,80 +114,29 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/C
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:292:56 Unresolved reference 'SignItem'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:349:32 Cannot infer type for type parameter 'E'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:349:60 Unresolved reference 'SignItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/AspectCriterion.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/AspectCriterion.kt:20:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/AspectCriterion.kt:26:76 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/AspectCriterion.kt:28:13 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/BattleCountableCriterion.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/BattleCountableCriterion.kt:22:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/BattleCountableCriterion.kt:28:85 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/BattleCountableCriterion.kt:29:13 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:23:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:28:90 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:29:33 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:31:23 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:27:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:34:83 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:35:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:21:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:26:97 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:27:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/EvolvePokemonCriterion.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/EvolvePokemonCriterion.kt:22:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/EvolvePokemonCriterion.kt:29:83 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/EvolvePokemonCriterion.kt:30:13 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:23:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:27:77 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:28:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:41:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:44:80 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:45:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:22:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:28:77 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:29:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:22:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:27:80 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:28:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTumblestoneCriterionCondition.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTumblestoneCriterionCondition.kt:22:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTumblestoneCriterionCondition.kt:26:86 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTumblestoneCriterionCondition.kt:27:13 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTypeGemCriterionCondition.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTypeGemCriterionCondition.kt:23:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTypeGemCriterionCondition.kt:27:82 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTypeGemCriterionCondition.kt:28:13 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:21:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:27:77 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:28:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:23:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:28:85 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:29:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:23:29 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:29:92 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:30:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:30:88 Unresolved reference 'playerCtx' on receiver of type 'RecordCodecBuilder.Instance<ReelInPokemonCriterionCondition>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:33:23 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:16:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:24:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:32:92 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:33:29 Unresolved reference 'ADVANCEMENT_CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:33:88 Unresolved reference 'playerCtx' on receiver of type 'RecordCodecBuilder.Instance<RidingStatBoostCriterion>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:12:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:30:29 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:32:18 Return type of 'fun player(): Optional<??? (Unresolved qualified name: ContextAwarePredicate)>' is not a subtype of the return type of the overridden member 'fun player(): Optional<Holder<LootItemCondition>>' defined in 'net.minecraft.advancements.triggers.SimpleCriterionTrigger.SimpleInstance'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:23:25 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:31:82 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:32:29 Unresolved reference 'ADVANCEMENT_CODEC'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:15:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:16:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:13:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:14:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:13:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:14:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:14:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:15:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:14:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:15:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:15:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:16:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:15:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:16:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:14:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:15:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:15:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:16:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:16:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:17:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:32:18 Return type of 'fun player(): Optional<EntityPredicate>' is not a subtype of the return type of the overridden member 'fun player(): Optional<Holder<LootItemCondition>>' defined in 'net.minecraft.advancements.triggers.SimpleCriterionTrigger.SimpleInstance'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:15:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:16:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:24:71 Initializer type mismatch: expected 'Registry<MapCodec<out EntitySubPredicate>>', actual 'Registry<Codec<out EntitySubPredicate>>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:26:87 Initializer type mismatch: expected 'ResourceKey<Registry<MapCodec<out EntitySubPredicate>>>', actual 'ResourceKey<Registry<Codec<out EntitySubPredicate>>>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/FishingBobberPredicate.kt:22:5 'codec' overrides nothing.

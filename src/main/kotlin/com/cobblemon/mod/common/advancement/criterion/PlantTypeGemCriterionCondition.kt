@@ -12,7 +12,7 @@ import com.cobblemon.mod.common.block.TypeGemClusterBlock
 import com.cobblemon.mod.common.block.TypeGemCoreBlock
 import com.mojang.serialization.Codec
 import com.mojang.serialization.codecs.RecordCodecBuilder
-import net.minecraft.advancements.criterion.ContextAwarePredicate
+import net.minecraft.advancements.predicates.entity.EntityPredicate
 import net.minecraft.core.BlockPos
 import net.minecraft.server.level.ServerPlayer
 import java.util.*
@@ -20,12 +20,12 @@ import java.util.*
 class PlantTypeGemContext(val pos: BlockPos, val block: TypeGemClusterBlock)
 
 class PlantTypeGemCriterion(
-    playerCtx: Optional<ContextAwarePredicate>
+    playerCtx: Optional<EntityPredicate>
 ): SimpleCriterionCondition<PlantTypeGemContext>(playerCtx) {
 
     companion object {
         val CODEC: Codec<PlantTypeGemCriterion> = RecordCodecBuilder.create { it.group(
-            ContextAwarePredicate.CODEC.optionalFieldOf("player").forGetter(PlantTypeGemCriterion::playerCtx)
+            EntityPredicate.CODEC.optionalFieldOf("player").forGetter(PlantTypeGemCriterion::playerCtx)
         ).apply(it, ::PlantTypeGemCriterion) }
     }
 

@@ -11,7 +11,7 @@ package com.cobblemon.mod.common.advancement.criterion
 import com.cobblemon.mod.common.util.asIdentifierDefaultingNamespace
 import com.mojang.serialization.Codec
 import com.mojang.serialization.codecs.RecordCodecBuilder
-import net.minecraft.advancements.criterion.ContextAwarePredicate
+import net.minecraft.advancements.predicates.entity.EntityPredicate
 import net.minecraft.advancements.predicates.entity.EntityPredicate
 import net.minecraft.resources.Identifier
 import net.minecraft.server.level.ServerPlayer
@@ -20,12 +20,12 @@ import java.util.Optional
 class LearnTMContext(val tm: Identifier)
 
 class LearnTMCriterion(
-    playerCtx: Optional<ContextAwarePredicate>,
+    playerCtx: Optional<EntityPredicate>,
     val tm: String
 ) : SimpleCriterionCondition<LearnTMContext>(playerCtx) {
     companion object {
         val CODEC: Codec<LearnTMCriterion> = RecordCodecBuilder.create { it.group(
-            EntityPredicate.ADVANCEMENT_CODEC.optionalFieldOf("player").forGetter(LearnTMCriterion::playerCtx),
+            EntityPredicate.CODEC.optionalFieldOf("player").forGetter(LearnTMCriterion::playerCtx),
             Codec.STRING.optionalFieldOf("tm", "any").forGetter(LearnTMCriterion::tm)
         ).apply(it, ::LearnTMCriterion) }
     }
@@ -38,11 +38,11 @@ class LearnTMCriterion(
 class LearnAllTMContext
 
 class LearnAllTMCriterion(
-    playerCtx: Optional<ContextAwarePredicate>
+    playerCtx: Optional<EntityPredicate>
 ) : SimpleCriterionCondition<LearnAllTMContext>(playerCtx) {
     companion object {
         val CODEC: Codec<LearnAllTMCriterion> = RecordCodecBuilder.create { it.group(
-            EntityPredicate.ADVANCEMENT_CODEC.optionalFieldOf("player").forGetter(LearnAllTMCriterion::playerCtx)
+            EntityPredicate.CODEC.optionalFieldOf("player").forGetter(LearnAllTMCriterion::playerCtx)
         ).apply(it, ::LearnAllTMCriterion) }
     }
 
