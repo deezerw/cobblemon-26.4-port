@@ -8,7 +8,8 @@
 
 package com.cobblemon.mod.common.client.render.gui
 
-import com.mojang.blaze3d.buffers.GpuBuffer
+import net.minecraft.client.gui.GuiPipeline
+
 import com.mojang.blaze3d.buffers.Std140Builder
 import com.mojang.blaze3d.platform.Lighting
 import com.mojang.blaze3d.pipeline.RenderPipeline
@@ -86,7 +87,7 @@ fun Matrix3x2fc.to4f(): Matrix4f = Matrix4f(
 
 /** A textured quad with float coordinates, submitted with the given 2D pose. */
 class FloatBlitRenderState(
-    private val pipeline: RenderPipeline,
+    private val pipeline: GuiPipeline,
     private val textureSetup: TextureSetup,
     private val pose: Matrix3x2fc,
     private val x0: Float,
@@ -147,7 +148,7 @@ class ColoredTriangleRenderState(
         vertexConsumer.addVertexWith2DPose(pose, x2, y2).setColor(color)
     }
 
-    override fun pipeline(): RenderPipeline = RenderPipelines.GUI
+    override fun pipeline(): GuiPipeline = GuiPipeline.DEFAULT
     override fun textureSetup(): TextureSetup = TextureSetup.noTexture()
     override fun scissorArea() = scissorArea
     override fun bounds() = bounds
@@ -164,13 +165,13 @@ fun GuiGraphicsExtractor.blitFloat(
     x0: Float, y0: Float, x1: Float, y1: Float,
     u0: Float, u1: Float, v0: Float, v1: Float,
     color: Int = -1,
-    pipeline: RenderPipeline = RenderPipelines.GUI_TEXTURED
+    pipeline: GuiPipeline = GuiPipeline.TEXTURED
 ) {
     val abstractTexture = Minecraft.getInstance().textureManager.getTexture(texture)
     guiRenderState.addGuiElement(
         FloatBlitRenderState(
             pipeline,
-            TextureSetup.singleTexture(abstractTexture.textureView, abstractTexture.sampler),
+            TextureSetup.singleTexture(abstractTexture.textureView(), abstractTexture.sampler()),
             Matrix3x2f(pose()),
             x0, y0, x1, y1, u0, u1, v0, v1,
             color,

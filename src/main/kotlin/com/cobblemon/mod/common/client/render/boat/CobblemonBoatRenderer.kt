@@ -64,19 +64,19 @@ class CobblemonBoatRenderer(ctx: EntityRendererProvider.Context, private val has
     override fun submit(state: CobblemonBoatRenderState, matrices: PoseStack, submitNodeCollector: SubmitNodeCollector, camera: CameraRenderState) {
         matrices.pushPose()
         matrices.translate(0F, 0.375F, 0F)
-        matrices.mulPose(Axis.YP.rotationDegrees(180F - state.yRot))
+        matrices.rotate(Axis.YP.rotationDegrees(180F - state.yRot))
         val h = state.hurtTime
         val j = state.damageTime
         if (h > 0F) {
-            matrices.mulPose(Axis.XP.rotationDegrees(Mth.sin(h.toDouble()) * h * j / 10F * state.hurtDir))
+            matrices.rotate(Axis.XP.rotationDegrees(Mth.sin(h.toDouble()) * h * j / 10F * state.hurtDir))
         }
         val k = state.bubbleAngle
         if (!Mth.equal(k, 0F)) {
-            matrices.mulPose(Quaternionf().setAngleAxis(k * 0.017453292F, 1F, 0F, 1F))
+            matrices.rotate(Quaternionf().setAngleAxis(k * 0.017453292F, 1F, 0F, 1F))
         }
         val (identifier, entityModel) = this.boatModels[state.boatType]!!
         matrices.scale(-1F, -1F, 1F)
-        matrices.mulPose(Axis.YP.rotationDegrees(90F))
+        matrices.rotate(Axis.YP.rotationDegrees(90F))
         submitNodeCollector.submitModel(entityModel, state, matrices, identifier, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor, null)
         if (!state.isUnderWater) {
             submitNodeCollector.submitModel(waterPatchModel, net.minecraft.util.Unit.INSTANCE, matrices, identifier, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor, null)

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.toast
 
+import net.minecraft.client.gui.GuiPipeline
 import net.minecraft.client.renderer.pipeline.RenderPipelines
 import com.cobblemon.mod.common.net.messages.client.toast.ToastPacket
 import com.cobblemon.mod.common.api.gui.legacyTextColour
@@ -78,11 +79,11 @@ class CobblemonToast(
         val localDuration = this.durationMs
         if (expired) return
 
-        context.blitSprite(RenderPipelines.GUI_TEXTURED, this.frameTexture, 0, 0, this.width(), this.height())
+        context.blitSprite(GuiPipeline.TEXTURED, this.frameTexture, 0, 0, this.width(), this.height())
 
         val maxWidth = 125
 
-        context.blitSprite(RenderPipelines.GUI_TEXTURED, this.frameTexture, 0, 0, this.width(), this.height() + (getLines(textRenderer, maxWidth).size - 1) * 10)
+        context.blitSprite(GuiPipeline.TEXTURED, this.frameTexture, 0, 0, this.width(), this.height() + (getLines(textRenderer, maxWidth).size - 1) * 10)
 
         context.text(textRenderer, this.title, 30, 7, legacyTextColour(this.title.style.color?.value ?: -1), false)
         context.textWithWordWrap(textRenderer, this.description, 30, 18, maxWidth, legacyTextColour(this.description.style.color?.value ?: -1), false)

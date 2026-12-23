@@ -164,7 +164,7 @@ fun drawProfilePokemon(
                 poseStack.scale(profileScale, profileScale, 1 / profileScale)
             }
 
-            poseStack.mulPose(rotation)
+            poseStack.rotate(rotation)
 
             model.applyAnimations(null, state, 0F, 0F, 0F, headYaw, headPitch)
 

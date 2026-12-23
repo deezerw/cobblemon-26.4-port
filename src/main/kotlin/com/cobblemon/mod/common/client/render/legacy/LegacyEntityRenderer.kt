@@ -111,7 +111,7 @@ abstract class LegacyEntityRenderer<T : Entity>(context: EntityRendererProvider.
         val j = if ("deadmau5" == component.string) -10 else 0
         poseStack.pushPose()
         poseStack.translate(vec3.x, vec3.y + 0.5, vec3.z)
-        poseStack.mulPose(this.cameraOrientation())
+        poseStack.rotate(this.cameraOrientation())
         poseStack.scale(0.025F, -0.025F, 0.025F)
         val matrix4f = poseStack.last().pose()
         val g = Minecraft.getInstance().options.getBackgroundOpacity(0.25F)
@@ -273,7 +273,7 @@ abstract class LegacyLivingEntityRenderer<T : LivingEntity, M : LegacyEntityMode
         }
 
         if (!entity.hasPose(Pose.SLEEPING)) {
-            poseStack.mulPose(Axis.YP.rotationDegrees(180.0F - g))
+            poseStack.rotate(Axis.YP.rotationDegrees(180.0F - g))
         }
 
         if (entity.deathTime > 0) {
@@ -282,19 +282,19 @@ abstract class LegacyLivingEntityRenderer<T : LivingEntity, M : LegacyEntityMode
             if (j > 1.0F) {
                 j = 1.0F
             }
-            poseStack.mulPose(Axis.ZP.rotationDegrees(j * this.getFlipDegrees(entity)))
+            poseStack.rotate(Axis.ZP.rotationDegrees(j * this.getFlipDegrees(entity)))
         } else if (entity.isAutoSpinAttack) {
-            poseStack.mulPose(Axis.XP.rotationDegrees(-90.0F - entity.xRot))
-            poseStack.mulPose(Axis.YP.rotationDegrees((entity.tickCount + partialTick) * -75.0F))
+            poseStack.rotate(Axis.XP.rotationDegrees(-90.0F - entity.xRot))
+            poseStack.rotate(Axis.YP.rotationDegrees((entity.tickCount + partialTick) * -75.0F))
         } else if (entity.hasPose(Pose.SLEEPING)) {
             val direction = entity.bedOrientation
             val k = if (direction != null) sleepDirectionToRotation(direction) else g
-            poseStack.mulPose(Axis.YP.rotationDegrees(k))
-            poseStack.mulPose(Axis.ZP.rotationDegrees(this.getFlipDegrees(entity)))
-            poseStack.mulPose(Axis.YP.rotationDegrees(270.0F))
+            poseStack.rotate(Axis.YP.rotationDegrees(k))
+            poseStack.rotate(Axis.ZP.rotationDegrees(this.getFlipDegrees(entity)))
+            poseStack.rotate(Axis.YP.rotationDegrees(270.0F))
         } else if (isEntityUpsideDown(entity)) {
             poseStack.translate(0.0F, (entity.bbHeight + 0.1F) / scale, 0.0F)
-            poseStack.mulPose(Axis.ZP.rotationDegrees(180.0F))
+            poseStack.rotate(Axis.ZP.rotationDegrees(180.0F))
         }
     }
 

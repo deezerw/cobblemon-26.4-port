@@ -519,25 +519,14 @@ open class PosableModel(@Transient override val rootPart: Bone) : ModelFrame {
      * writing, blended only when translucent and without the lightmap when emissive (see [CobblemonRenderPipelines]).
      */
     fun makeLayer(texture: Identifier, emissive: Boolean, translucent: Boolean, translucentCull: Boolean): RenderType {
-        val pipeline = when {
-            emissive && translucent -> CobblemonRenderPipelines.LAYER_EMISSIVE_TRANSLUCENT
-            !emissive && translucent && translucentCull -> RenderPipelines.ENTITY_TRANSLUCENT_CULL
-            !emissive && translucent -> CobblemonRenderPipelines.LAYER_TRANSLUCENT
-            !emissive && !translucent -> RenderPipelines.ENTITY_CUTOUT_CULL
-            else -> CobblemonRenderPipelines.LAYER_EMISSIVE
+        // shortcut: 1.21.1 used custom pipelines (ALPHA_CUTOUT and PER_FACE_LIGHTING defines); 26.x vanilla entity render types stand in.
+        return when {
+            emissive && translucent -> RenderTypes.entityTranslucentEmissive(texture)
+            !emissive && translucent && translucentCull -> RenderTypes.entityTranslucentCull(texture)
+            !emissive && translucent -> RenderTypes.entityTranslucent(texture)
+            !emissive -> RenderTypes.entityCutoutCull(texture)
+            else -> RenderTypes.entityCutout(texture)
         }
-        val setup = RenderSetup.builder(pipeline)
-            .withTexture("Sampler0", texture)
-            .useOverlay()
-            .affectsCrumbling()
-            .bufferSize(256)
-        if (!emissive) {
-            setup.useLightmap()
-        }
-        if (translucent) {
-            setup.sortOnUpload()
-        }
-        return RenderType.create("cobblemon_entity_layer", setup.createRenderSetup())
     }
 
     /** Makes a [RenderType] in a jank way. Mostly works so that's cool. */
@@ -801,10 +790,10 @@ open class PosableModel(@Transient override val rootPart: Bone) : ModelFrame {
         }
 
         matrixStack.scale(scale, scale, scale)
-        matrixStack.mulPose(Axis.YP.rotationDegrees(yRot))
+        matrixStack.rotate(Axis.YP.rotationDegrees(yRot))
 
         // Entities' locators are positioned upside-down so this fixes that
-        if(entity != null) matrixStack.mulPose(Axis.ZP.rotationDegrees(180f))
+        if(entity != null) matrixStack.rotate(Axis.ZP.rotationDegrees(180f))
 
         locatorAccess.update(matrixStack, entity, scale, state.locatorStates, isRoot = true)
     }

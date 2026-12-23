@@ -146,9 +146,9 @@ class HabitatBlockRenderer(ctx: BlockEntityRendererProvider.Context) : LegacyBlo
         poseStack.translate(0.5, VISUAL_Y_OFFSET + MODEL_Y_ADJUST, 0.5)
         val scale = computeFittedModelScale(pokemonEntity)
         poseStack.translate(0.0, 0.4, 0.0)
-        poseStack.mulPose(Axis.YP.rotationDegrees(interpolatedSpin))
+        poseStack.rotate(Axis.YP.rotationDegrees(interpolatedSpin))
         poseStack.translate(0.0, -0.2, 0.0)
-        poseStack.mulPose(Axis.XP.rotationDegrees(SPAWNER_X_TILT_DEGREES))
+        poseStack.rotate(Axis.XP.rotationDegrees(SPAWNER_X_TILT_DEGREES))
         poseStack.scale(scale, scale, scale)
 
         // Rendered without a shadow, as before.

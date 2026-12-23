@@ -43,7 +43,7 @@ open class PokeSnackBlockEntityRenderer(ctx: BlockEntityRendererProvider.Context
         }
 
         poseStack.translate(0.5, 0.5, 0.5)
-        poseStack.mulPose(com.mojang.math.Axis.YP.rotationDegrees(rotationAngle))
+        poseStack.rotate(com.mojang.math.Axis.YP.rotationDegrees(rotationAngle))
         poseStack.translate(-0.5, -0.5, -0.5)
 
         val hasCandle = renderCandle(blockEntity, poseStack, bufferSource, packedLight, packedOverlay)

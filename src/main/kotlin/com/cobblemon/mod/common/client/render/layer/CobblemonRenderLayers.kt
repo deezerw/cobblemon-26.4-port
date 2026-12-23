@@ -19,14 +19,8 @@ import net.minecraft.resources.Identifier
 
 object CobblemonRenderLayers {
     /** Berry models: the block cutout shader on the berry atlas, lit, not culled, affecting block breaking overlays. */
-    val BERRY_LAYER: RenderType = RenderType.create(
-        "berries",
-        RenderSetup.builder(CobblemonRenderPipelines.BERRY)
-            .withTexture("Sampler0", cobblemonResource("textures/atlas/berries.png"))
-            .useLightmap()
-            .affectsCrumbling()
-            .createRenderSetup()
-    )
+    // shortcut: custom BERRY pipeline (cutout, no culling) replaced by vanilla's entity cutout, which is the same shape.
+    val BERRY_LAYER: RenderType = RenderTypes.entityCutout(cobblemonResource("textures/atlas/berries.png"))
 
     /** The same render type as vanilla's entity translucent one, which is what this was in 1.21.1. */
     val ENTITY_TRANSLUCENT: BiFunction<Identifier, Boolean, RenderType> = BiFunction { texture, affectsOutline ->

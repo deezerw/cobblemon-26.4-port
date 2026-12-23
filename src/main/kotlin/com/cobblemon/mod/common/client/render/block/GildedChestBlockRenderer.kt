@@ -54,10 +54,10 @@ class GildedChestBlockRenderer(context: BlockEntityRendererProvider.Context) : L
         context.put(RenderContext.POSABLE_STATE, state)
 
         matrices.pushPose()
-        matrices.mulPose(Axis.ZP.rotationDegrees(180f))
+        matrices.rotate(Axis.ZP.rotationDegrees(180f))
         matrices.translate(-0.5, 0.0, 0.5)
-        matrices.mulPose(Axis.YP.rotationDegrees(entity.blockState.getValue(BlockStateProperties.HORIZONTAL_FACING).toYRot()))
-        matrices.mulPose(Axis.YP.rotationDegrees(180f))
+        matrices.rotate(Axis.YP.rotationDegrees(entity.blockState.getValue(BlockStateProperties.HORIZONTAL_FACING).toYRot()))
+        matrices.rotate(Axis.YP.rotationDegrees(180f))
 
         model.applyAnimations(
             entity = null,

@@ -245,8 +245,8 @@ fun drawPosablePortrait(
                 model.portraitTranslation.z - 4
             )
             poseStack.scale(model.portraitScale, model.portraitScale, 1 / model.portraitScale)
-            poseStack.mulPose(quaternion1)
-            poseStack.mulPose(quaternion2)
+            poseStack.rotate(quaternion1)
+            poseStack.rotate(quaternion2)
 
             val light1 = Vector3f(0.2F, 1.0F, -1.0F)
             val light2 = Vector3f(0.1F, 0.0F, 8.0F)
@@ -310,8 +310,8 @@ fun drawProfile(
             poseStack.scale(model.profileScale, model.profileScale, 1 / model.profileScale)
             val quaternion1 = Axis.YP.rotationDegrees(-32F * if (false) -1F else 1F)
             val quaternion2 = Axis.XP.rotationDegrees(5F)
-            poseStack.mulPose(quaternion1)
-            poseStack.mulPose(quaternion2)
+            poseStack.rotate(quaternion1)
+            poseStack.rotate(quaternion2)
 
             val buffer = bufferSource.getBuffer(renderType)
             val light1 = Vector3f(-1F, 1F, 1.0F)

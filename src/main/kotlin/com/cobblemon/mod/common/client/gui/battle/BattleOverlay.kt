@@ -520,8 +520,8 @@ class BattleOverlay : Gui(Minecraft.getInstance()), Schedulable {
 
             poseStack.scale(scale * state.scale, scale * state.scale, 0.1F)
 
-            poseStack.mulPose(quaternion1)
-            poseStack.mulPose(quaternion2)
+            poseStack.rotate(quaternion1)
+            poseStack.rotate(quaternion2)
 
             val light1 = Vector3f(2.2F, 4.0F, -4.0F)
             val light2 = Vector3f(1.1F, -4.0F, 7.0F)

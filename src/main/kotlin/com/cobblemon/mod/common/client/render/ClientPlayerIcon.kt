@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render
 
+import net.minecraft.client.renderer.rendertype.RenderTypes
 import net.minecraft.client.renderer.rendertype.RenderSetup
 import net.minecraft.client.renderer.rendertype.RenderType
 import net.minecraft.client.renderer.SubmitNodeCollector
@@ -98,7 +99,7 @@ abstract class ClientPlayerIcon(expiryTime: Int? = null) {
         poseStack.translate(-camera.position().x, -camera.position().y, -camera.position().z) // event posestack does not have PlayerRenderer context
 
         // billboard
-        poseStack.mulPose(Axis.YP.rotationDegrees((180f - camera.yRot())))
+        poseStack.rotate(Axis.YP.rotationDegrees((180f - camera.yRot())))
         poseStack.scale(SCALE, -SCALE, SCALE)
     }
 
@@ -143,10 +144,8 @@ abstract class ClientPlayerIcon(expiryTime: Int? = null) {
 
         /** Textured, translucent and depth tested, as the icons were drawn with the position_tex_color shader. */
         private fun renderType(texture: Identifier) = renderTypes.getOrPut(texture) {
-            RenderType.create(
-                "cobblemon_player_icon",
-                RenderSetup.builder(CobblemonRenderPipelines.PLAYER_ICON).withTexture("Sampler0", texture).createRenderSetup()
-            )
+            // shortcut: unlit translucent icon, approximated with vanilla's emissive translucent entity type.
+            RenderTypes.entityTranslucentEmissive(texture)
         }
 
         private val trackedIcons = mutableMapOf<UUID, ClientPlayerIcon>()

@@ -45,12 +45,12 @@ class PlayerRecallBallRenderer(
 
         matrixStack.pushPose()
         getParentModel().translateToHand(renderState, HumanoidArm.RIGHT, matrixStack)
-        matrixStack.mulPose(Axis.XP.rotationDegrees(-90F))
-        matrixStack.mulPose(Axis.YP.rotationDegrees(180F))
+        matrixStack.rotate(Axis.XP.rotationDegrees(-90F))
+        matrixStack.rotate(Axis.YP.rotationDegrees(180F))
         matrixStack.translate(0.0625, 0.125, -0.625)
         matrixStack.scale(0.54F, -0.54F, -0.54F)
         matrixStack.translate(0.0, 0.5, 0.0)
-        matrixStack.mulPose(Axis.YP.rotationDegrees(180F))
+        matrixStack.rotate(Axis.YP.rotationDegrees(180F))
 
         RecallArmAnimationTracker.renderBall(anim, matrixStack, buffer, packedLight, partialTicks)
 

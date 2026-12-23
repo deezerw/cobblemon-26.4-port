@@ -156,13 +156,13 @@ class RestorationTankRenderer(ctx: BlockEntityRendererProvider.Context) : Legacy
 
                 matrices.pushPose()
                 matrices.translate(0.5, 1.0 + fossilFetusModel.yTranslation,  0.5);
-                matrices.mulPose(Axis.ZP.rotationDegrees(180F))
+                matrices.rotate(Axis.ZP.rotationDegrees(180F))
                 if (tankDirection.getCounterClockWise(Direction.Axis.Y) == connectionDir) {
-                    matrices.mulPose(Axis.YP.rotationDegrees(-90F))
+                    matrices.rotate(Axis.YP.rotationDegrees(-90F))
                 } else if (tankDirection == connectionDir) {
-                    matrices.mulPose(Axis.YP.rotationDegrees(180F))
+                    matrices.rotate(Axis.YP.rotationDegrees(180F))
                 } else if (tankDirection.opposite != connectionDir) {
-                    matrices.mulPose(Axis.YP.rotationDegrees(90F))
+                    matrices.rotate(Axis.YP.rotationDegrees(90F))
                 }
 
                 model.context = context

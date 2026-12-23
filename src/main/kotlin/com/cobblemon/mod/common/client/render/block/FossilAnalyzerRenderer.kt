@@ -55,9 +55,9 @@ class FossilAnalyzerRenderer(ctx: BlockEntityRendererProvider.Context) : LegacyB
                 else -> Vec3.ZERO
             }
             matrices.translate(0.5 + dirOffset.x,0.4 + (index * 0.1) + dirOffset.y, 0.5 + dirOffset.z)
-            matrices.mulPose(Axis.YP.rotationDegrees(yRot))
-            matrices.mulPose(Axis.ZP.rotationDegrees(180F))
-            matrices.mulPose(Axis.XP.rotationDegrees(90F))
+            matrices.rotate(Axis.YP.rotationDegrees(yRot))
+            matrices.rotate(Axis.ZP.rotationDegrees(180F))
+            matrices.rotate(Axis.XP.rotationDegrees(90F))
             matrices.scale(0.7F, 0.7F, 0.7F)
 
             LegacyItemRendering.renderStatic(fossilStack, ItemDisplayContext.NONE, light, overlay, matrices, vertexConsumers, entity.level, 0)

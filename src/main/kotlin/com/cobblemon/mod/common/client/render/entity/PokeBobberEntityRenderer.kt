@@ -100,11 +100,11 @@ class PokeBobberEntityRenderer(context: EntityRendererProvider.Context?) : Legac
         }
 
         // Apply random pitch and yaw before rendering the Poke Ball
-        matrixStack.mulPose(Axis.XN.rotationDegrees(fishingBobberEntity.randomPitch))
-        matrixStack.mulPose(Axis.YN.rotationDegrees(fishingBobberEntity.randomYaw))
+        matrixStack.rotate(Axis.XN.rotationDegrees(fishingBobberEntity.randomPitch))
+        matrixStack.rotate(Axis.YN.rotationDegrees(fishingBobberEntity.randomYaw))
 
         // Apply rotation based on last spin angle
-        matrixStack.mulPose(Axis.YN.rotationDegrees(fishingBobberEntity.lastSpinAngle))
+        matrixStack.rotate(Axis.YN.rotationDegrees(fishingBobberEntity.lastSpinAngle))
 
         // Scale down the Poke Ball to 70% of its original size
         matrixStack.scale(0.7f, 0.7f, 0.7f) // Apply the scaling transformation
@@ -165,7 +165,7 @@ class PokeBobberEntityRenderer(context: EntityRendererProvider.Context?) : Legac
 
         // Rotate the bait 90 degrees around the Y-axis
         val rotation = Quaternionf().rotateY(Math.toRadians(0.0).toFloat())
-        matrixStack.mulPose(rotation)
+        matrixStack.rotate(rotation)
 
 
         // render the bait

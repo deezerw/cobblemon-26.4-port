@@ -282,13 +282,13 @@ class PokemonRenderer(
         }
         val dir = beamSourcePosition.subtract(entity.position()).normalize()
         val angle = Mth.atan2(dir.z, dir.x) - PI / 2
-        poseMatrix.mulPose(Axis.YP.rotation(-angle.toFloat() + (180 * Math.PI / 180).toFloat()))
+        poseMatrix.rotate(Axis.YP.rotation(-angle.toFloat() + (180 * Math.PI / 180).toFloat()))
 
         if (beamMode == 1 && !clientDelegate.ballDone){
             if(entity.pokemon.caughtBall.name.toString().contains("beast")){
                 // get rotation angle on x-axis for facingDir
                 val xAngleFacingDir = Mth.atan2(facingDir.y, sqrt(facingDir.x * facingDir.x + facingDir.z * facingDir.z))
-                poseMatrix.mulPose(Axis.XP.rotation(-xAngleFacingDir.toFloat()))
+                poseMatrix.rotate(Axis.XP.rotation(-xAngleFacingDir.toFloat()))
             }
             drawPokeBall(
                 ClientBallDisplay(entity.pokemon.caughtBall, setOf()),
@@ -385,7 +385,7 @@ class PokemonRenderer(
         val dot = direction.dot(yAxis)
         val cross = yAxis.cross(direction)
         val q = Quaternionf(cross.x, cross.y, cross.z, 1 + dot).normalize()
-        matrixStack.mulPose(q)
+        matrixStack.rotate(q)
 
         renderBeaconBeam(
             matrixStack = matrixStack,
@@ -446,7 +446,7 @@ class PokemonRenderer(
             val entityHeight = entity.boundingBox.ysize + 0.5f
             matrices.pushPose()
             matrices.translate(0.0, entityHeight, 0.0)
-            matrices.mulPose(cameraOrientation())
+            matrices.rotate(cameraOrientation())
             matrices.translate(0.0, 0.0 + (offsetScale / 2), -(scale + offsetScale))
             matrices.scale((0.025 * sizeScale).toFloat(), (-0.025 * sizeScale).toFloat(), (1 * sizeScale).toFloat())
             val matrix4f = matrices.last().pose()
@@ -507,9 +507,9 @@ class PokemonRenderer(
             matrixStack.translate(0.0, -0.2, 0.0)
             val rot = 360F * distance
             if(ball.name.toString().contains("beast")){
-                matrixStack.mulPose(Axis.ZN.rotationDegrees(Math.lerp(0F, rot, scale)))
+                matrixStack.rotate(Axis.ZN.rotationDegrees(Math.lerp(0F, rot, scale)))
             } else {
-                matrixStack.mulPose(Axis.XN.rotationDegrees(Math.lerp(0F, rot, scale)))
+                matrixStack.rotate(Axis.XN.rotationDegrees(Math.lerp(0F, rot, scale)))
             }
             matrixStack.translate(0.0, 0.2, 0.0)
         }
@@ -539,7 +539,7 @@ class PokemonRenderer(
         val (modelResource, textureResource) = PlatformType.getModelWithTexture(entity.platform)
         val model = MiscModelRepository.modelOf(modelResource) ?: return
         matrixStack.pushPose()
-        matrixStack.mulPose(Axis.ZP.rotationDegrees(180f))
+        matrixStack.rotate(Axis.ZP.rotationDegrees(180f))
         matrixStack.rotateAround(Axis.YP.rotationDegrees(entity.entityData.get(SPAWN_DIRECTION)), 0.0f, 0f, 0.0f)
         matrixStack.scale(scale, scale, scale)
         val buffer = buff.getBuffer(RenderTypes.entityCutoutCull(textureResource))

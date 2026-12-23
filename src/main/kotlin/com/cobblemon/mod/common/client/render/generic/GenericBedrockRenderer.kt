@@ -41,7 +41,7 @@ class GenericBedrockRenderer(context: EntityRendererProvider.Context) : LegacyEn
         poseStack.pushPose()
         poseStack.scale(1.0F, -1.0F, 1.0F)
         poseStack.scale(entity.scale, entity.scale, entity.scale)
-        poseStack.mulPose(Axis.YP.rotationDegrees(yaw))
+        poseStack.rotate(Axis.YP.rotationDegrees(yaw))
         val vertexConsumer = buffer.getBuffer(RenderTypes.entityCutoutCull(getTextureLocation(entity)))
 
         state.updatePartialTicks(partialTicks)

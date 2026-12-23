@@ -61,7 +61,7 @@ class PokemonItemRenderer : CobblemonBuiltinItemRenderer {
         matrices.scale(model.profileScale, model.profileScale, 0.15F)
 
         val rotation = Quaternionf().fromEulerXYZDegrees(Vector3f(transformations.rotation.x, transformations.rotation.y, transformations.rotation.z))
-        matrices.mulPose(rotation)
+        matrices.rotate(rotation)
         rotation.conjugate()
 
         val renderLayer = RenderTypes.entityCutoutCull(VaryingModelRepository.getTexture(species.resourceIdentifier, state))

@@ -44,7 +44,7 @@ class PokeBallRenderer(context: EntityRendererProvider.Context) : LegacyEntityRe
         this.model.setupEntityTypeContext(entity)
         this.model.context.put(RenderContext.RENDER_STATE, RenderContext.RenderState.WORLD)
         poseStack.pushPose()
-        poseStack.mulPose(Axis.YP.rotationDegrees(yaw))
+        poseStack.rotate(Axis.YP.rotationDegrees(yaw))
         poseStack.scale(0.7F, -0.7F, -0.7F)
         val vertexConsumer = buffer.getBuffer(RenderTypes.entityCutoutCull(getTextureLocation(entity)))
         state.updatePartialTicks(partialTicks)

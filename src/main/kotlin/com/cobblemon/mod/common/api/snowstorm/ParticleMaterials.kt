@@ -12,6 +12,7 @@ import com.mojang.renderpearl.api.pipeline.BlendFactor
 import com.cobblemon.mod.common.client.render.legacy.RecordingVertexConsumer
 import com.cobblemon.mod.common.util.cobblemonResource
 import com.mojang.renderpearl.api.pipeline.BlendFunction
+import com.mojang.renderpearl.api.pipeline.DepthStencilState
 import com.mojang.renderpearl.api.pipeline.ColorTargetState
 import com.mojang.blaze3d.pipeline.RenderPipeline
 import com.mojang.blaze3d.vertex.PoseStack
@@ -21,6 +22,7 @@ import net.minecraft.client.particle.ParticleEngine
 import net.minecraft.client.particle.ParticleGroup
 import net.minecraft.client.particle.ParticleRenderType
 import net.minecraft.client.renderer.pipeline.RenderPipelines
+import net.minecraft.client.renderer.pipeline.variant.ParticleRenderPipelineVariant
 import net.minecraft.client.renderer.SubmitNodeCollector
 import net.minecraft.client.renderer.culling.Frustum
 import net.minecraft.client.renderer.rendertype.RenderSetup
@@ -56,17 +58,15 @@ object ParticleMaterials {
     }
 
     class Material(name: String, blendFunction: BlendFunction, cull: Boolean) {
-        val renderType = ParticleRenderType(cobblemonResource("snowstorm_$name").toString())
+        val renderType = ParticleRenderType(cobblemonResource("snowstorm_$name").toString(), "snowstorm_$name")
 
-        val pipeline: RenderPipeline = RenderPipeline.builder(RenderPipelines.PARTICLE_SNIPPET)
-            .withLocation(cobblemonResource("pipeline/snowstorm_$name"))
-            .withColorTargetState(ColorTargetState(blendFunction))
-            .withCull(cull)
-            .build()
+        // shortcut: 1.21.1 built these from the vanilla particle snippet; 26.x builds the same state from a particle variant.
+        private val variant = ParticleRenderPipelineVariant("snowstorm_$name", ColorTargetState(blendFunction), DepthStencilState.DEFAULT, false, cull)
+        val pipeline: RenderPipeline = RenderPipelines.particle(RenderPipelines.ParticleParameters(variant, null))
 
         val geometryType: RenderType = RenderType.create(
             "cobblemon_snowstorm_$name",
-            RenderSetup.builder(pipeline)
+            RenderSetup.builder { pipeline }
                 .withTexture("Sampler0", TextureAtlas.LOCATION_PARTICLES)
                 .useLightmap()
                 .createRenderSetup()
