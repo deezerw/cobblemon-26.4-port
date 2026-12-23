@@ -121,7 +121,10 @@ class PartySelectGUI(
         super.init()
     }
 
-    override fun extractRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
+    override fun extractRenderState(graphics: GuiGraphicsExtractor) =
+        extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractScreenRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         val x = (width - WIDTH) / 2
         val y = (height - HEIGHT) / 2
 
@@ -155,7 +158,7 @@ class PartySelectGUI(
         )
 
         // Render all added Widgets
-        super.extractWidgetRenderState(context, mouseX, mouseY, partialTicks)
+        super.extractRenderState(context)
     }
 
     private fun onPress(pokemon: PartySelectPokemonDTO) {

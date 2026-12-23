@@ -132,7 +132,10 @@ class PokeNav : Screen(Component.translatable("cobblemon.ui.pokenav.title")), Co
     /**
      * Rendering the background texture
      */
-    override fun extractRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    override fun extractRenderState(graphics: GuiGraphicsExtractor) =
+        extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractScreenRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         // The background is drawn before extractRenderState since 1.21.6.
 
         // Rendering UI Background
@@ -143,7 +146,7 @@ class PokeNav : Screen(Component.translatable("cobblemon.ui.pokenav.title")), Co
             width = backgroundWidth, height = backgroundHeight
         )
 
-        super.extractWidgetRenderState(context, pMouseX, pMouseY, pPartialTicks)
+        super.extractRenderState(context)
 
         /**
          * Rendering Selection

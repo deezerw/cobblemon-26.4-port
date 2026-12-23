@@ -215,9 +215,12 @@ class RidingStatsDebugGUI(val vehicle: PokemonEntity) : Screen(lang("ui.debug.ri
 
     fun getScaledWidth() = Minecraft.getInstance().window.guiScaledWidth
 
-    override fun extractRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
+    override fun extractRenderState(graphics: GuiGraphicsExtractor) =
+        extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractScreenRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
         guiGraphics.fill(0, 0, width, height, Color(0, 0, 0, 100).rgb)
-        super.extractWidgetRenderState(guiGraphics, mouseX, mouseY, partialTick)
+        super.extractRenderState(guiGraphics)
         drawScaledText(
             context = guiGraphics,
             text = "Pokemon Stats Editor".text(),

@@ -118,17 +118,15 @@ class CookingPotScreen(
         )
     }
 
-    override fun extractRenderState(
-        context: GuiGraphicsExtractor,
-        mouseX: Int,
-        mouseY: Int,
-        partialTicks: Float
-    ) {
+    override fun extractRenderState(graphics: GuiGraphicsExtractor) =
+        extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractScreenRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         cookButton.color = CampfirePotColor.entries[menu.containerData.get(COOKING_POT_COLOR_INDEX).coerceIn(0, CampfirePotColor.entries.lastIndex)]
         cookButton.selected = menu.containerData.get(IS_LID_OPEN_INDEX) == 0
         cookButton.setPosition(this.leftPos + 97, topPos + 56)
 
-        super.extractWidgetRenderState(context, mouseX, mouseY, partialTicks)
+        super.extractRenderState(context)
     }
 
     // Slots are drawn relative to the menu's corner.

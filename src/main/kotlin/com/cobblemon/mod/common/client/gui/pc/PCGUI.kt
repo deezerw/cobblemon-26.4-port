@@ -322,7 +322,10 @@ class PCGUI(
         super.init()
     }
 
-    override fun extractRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractRenderState(graphics: GuiGraphicsExtractor) =
+        extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractScreenRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         val matrices = context.pose()
         // The background is drawn before extractRenderState since 1.21.6.
 
@@ -696,7 +699,7 @@ class PCGUI(
             for (button in optionButtons) button.showAlt = hasShiftDown()
         }
 
-        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
+        super.extractRenderState(context)
 
         // Item Tooltip
         if (pokemon != null) {

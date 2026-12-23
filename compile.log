@@ -900,10 +900,10 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:47 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:55 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:64 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:91:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:92:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:152:5 'extractBackground' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:126:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:126:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:126:72 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:155:5 'extractBackground' overrides nothing. Potential signatures for overriding:
 fun extractBackground(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:72:23 No value passed for parameter 'hud'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:72:23 No value passed for parameter 'guiRenderState'.
@@ -926,10 +926,12 @@ fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:530:36 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:534:23 Unresolved reference 'endBatch'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleBackButton.kt:18:1 Class 'BattleBackButton' is not abstract and does not implement abstract member:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleBackButton.kt:25:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:104:52 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:104:60 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:104:68 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:107:46 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:107:54 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:107:62 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:125:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -946,6 +948,9 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleMoveSelection.kt:195:48 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleMoveSelection.kt:195:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleMoveSelection.kt:195:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleMoveSelection.kt:229:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -953,6 +958,9 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:156:52 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:156:60 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:156:68 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:178:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -962,6 +970,9 @@ static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): Simple
   No value passed for parameter 'volume'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:181:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
 fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleTargetSelection.kt:362:48 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleTargetSelection.kt:362:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleTargetSelection.kt:362:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleTargetSelection.kt:378:47 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -973,16 +984,10 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleMessagePane.kt:215:9 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleOptionTile.kt:25:1 Class 'BattleOptionTile' is not abstract and does not implement abstract members:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleOptionTile.kt:25:1 Class 'BattleOptionTile' is not abstract and does not implement abstract member:
 fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleOptionTile.kt:40:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleOptionTile.kt:89:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleOptionTile.kt:92:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
 fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/behaviour/BehaviourEditorScreen.kt:88:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/behaviour/BehaviourEditorScreen.kt:126:15 Unresolved reference 'extractWidgetRenderState' on receiver of type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/behaviour/BehaviourOptionsList.kt:71:5 Class 'BehaviourOptionsList.BehaviourOptionSlot' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/behaviour/BehaviourOptionsList.kt:111:9 'extractContent' overrides nothing. Potential signatures for overriding:
@@ -1033,41 +1038,25 @@ fun extractBackground(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:92:42 Too many arguments for 'fun extractBackground(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:92:50 Too many arguments for 'fun extractBackground(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:92:58 Too many arguments for 'fun extractBackground(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:121:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:131:15 Unresolved reference 'extractWidgetRenderState' on receiver of type 'AbstractRecipeBookScreen<CookingPotMenu>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:135:5 'extractSlots' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:133:5 'extractSlots' overrides nothing. Potential signatures for overriding:
 fun extractSlots(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:136:37 Too many arguments for 'fun extractSlots(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:136:45 Too many arguments for 'fun extractSlots(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:149:54 Unresolved reference 'getTooltipFromContainerItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:154:5 'extractSlot' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:160:15 Unresolved reference 'extractSlot' on receiver of type 'AbstractRecipeBookScreen<CookingPotMenu>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:181:5 'extractTooltip' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:200:15 Unresolved reference 'extractTooltip' on receiver of type 'AbstractRecipeBookScreen<CookingPotMenu>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/debug/riding/RideSettingsEditor.kt:75:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/debug/riding/RideSettingsEditor.kt:79:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/debug/riding/RidingStatsDebugGUI.kt:218:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/debug/riding/RidingStatsDebugGUI.kt:220:15 Unresolved reference 'extractWidgetRenderState'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:134:37 Too many arguments for 'fun extractSlots(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:134:45 Too many arguments for 'fun extractSlots(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:147:54 Unresolved reference 'getTooltipFromContainerItem'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:152:5 'extractSlot' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:158:15 Unresolved reference 'extractSlot' on receiver of type 'AbstractRecipeBookScreen<CookingPotMenu>'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:179:5 'extractTooltip' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/cookingpot/CookingPotScreen.kt:198:15 Unresolved reference 'extractTooltip' on receiver of type 'AbstractRecipeBookScreen<CookingPotMenu>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:146:5 'extractBackground' overrides nothing. Potential signatures for overriding:
 fun extractBackground(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:235:9 Unresolved reference 'addRenderableOnly'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:239:9 Unresolved reference 'addRenderableOnly'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:240:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:254:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:267:15 Unresolved reference 'extractWidgetRenderState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueBox.kt:138:9 'extractWidgetRenderState' hides member of supertype 'ScrollingWidget' and needs an 'override' modifier.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueBox.kt:191:5 Class 'DialogueBox.DialogueLine' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueBox.kt:207:9 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueNameWidget.kt:20:1 Class 'DialogueNameWidget' is not abstract and does not implement abstract member:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueNameWidget.kt:34:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueOptionWidget.kt:77:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -1075,38 +1064,18 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialoguePortraitWidget.kt:25:1 Class 'DialoguePortraitWidget' is not abstract and does not implement abstract member:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialoguePortraitWidget.kt:41:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:25:18 Unresolved reference 'glfw'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:105:64 Unresolved reference 'GLFW'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:105:98 Unresolved reference 'GLFW'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTimerWidget.kt:20:1 Class 'DialogueTimerWidget' is not abstract and does not implement abstract member:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTimerWidget.kt:36:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatEditGUI.kt:350:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatEditGUI.kt:486:20 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatEditGUI.kt:499:50 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatPoolEditorGUI.kt:168:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatPoolEditorGUI.kt:252:20 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatPoolSelectionGUI.kt:72:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatPoolSelectionGUI.kt:76:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatPoolSelectionGUI.kt:127:17 Class 'HabitatPoolSelectionGUI.PoolList.PoolEntry' is not abstract and does not implement abstract base class member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatEditGUI.kt:489:20 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatEditGUI.kt:502:50 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatPoolEditorGUI.kt:255:20 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatPoolSelectionGUI.kt:130:17 Class 'HabitatPoolSelectionGUI.PoolList.PoolEntry' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatPoolSelectionGUI.kt:132:13 'extractContent' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatPoolSelectionGUI.kt:135:13 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatSpawnEditorGUI.kt:279:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatSpawnEditorGUI.kt:422:20 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleConfigureGUI.kt:319:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleConfigureGUI.kt:440:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleConfigureGUI.kt:454:50 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/habitat/HabitatSpawnEditorGUI.kt:425:20 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleConfigureGUI.kt:457:50 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleRequestNavigationButton.kt:23:1 Class 'BattleRequestNavigationButton' is not abstract and does not implement abstract base class member:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/battleRequest/BattleRequestNavigationButton.kt:41:5 'extractContents' overrides nothing. Potential signatures for overriding:
@@ -1140,10 +1109,7 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/moveselect/MoveSelectGUI.kt:103:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/moveselect/MoveSelectGUI.kt:117:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/moveselect/MoveSelectGUI.kt:144:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/moveselect/MoveSelectGUI.kt:147:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1154,10 +1120,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/moveselect/MoveSlotButton.kt:52:5 'extractContents' overrides nothing. Potential signatures for overriding:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/partyselect/PartySelectGUI.kt:124:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/partyselect/PartySelectGUI.kt:158:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/partyselect/PartySelectGUI.kt:185:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/partyselect/PartySelectGUI.kt:188:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1183,9 +1146,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/InteractWheelButton.kt:67:5 'extractContents' overrides nothing. Potential signatures for overriding:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/InteractWheelGUI.kt:121:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/InteractWheelGUI.kt:131:15 Unresolved reference 'extractWidgetRenderState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/interact/wheel/InteractWheelGuiFactory.kt:189:46 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorButton.kt:27:1 Class 'NPCEditorButton' is not abstract and does not implement abstract base class member:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
@@ -1200,17 +1160,10 @@ static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): Simple
   No value passed for parameter 'volume'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:51:9 Unresolved reference 'addRenderableOnly'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:84:51 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:108:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:129:15 Unresolved reference 'extractWidgetRenderState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/ConfigVariableList.kt:128:5 Class 'ConfigVariableList.ConfigVariable' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/ConfigVariableList.kt:192:9 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/NPCRenderWidget.kt:25:1 Class 'NPCRenderWidget' is not abstract and does not implement abstract member:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/NPCRenderWidget.kt:44:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:147:51 Unresolved reference 'RenderPipelines'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PasturePokemonScrollList.kt:183:5 Class 'PasturePokemonScrollList.PastureSlot' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
@@ -1264,12 +1217,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:258:33 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:262:20 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:281:24 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:325:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:699:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:715:50 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:772:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:822:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:718:50 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:775:54 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/PCGUI.kt:825:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1314,10 +1264,7 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/PokedexGUI.kt:189:35 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/PokedexGUI.kt:311:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/PokedexGUI.kt:453:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/PokedexGUI.kt:852:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/PokedexGUI.kt:855:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1403,22 +1350,16 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/StatsWidget.kt:133:24 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:93:54 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:123:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:135:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:146:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:349:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:355:50 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:352:54 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNav.kt:358:50 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavFillerButton.kt:22:1 Class 'PokeNavFillerButton' is not abstract and does not implement abstract base class member:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavImageButton.kt:26:6 Class 'PokeNavImageButton' is not abstract and does not implement abstract base class member:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavImageButton.kt:38:5 'extractContents' overrides nothing. Potential signatures for overriding:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/StarterSelectionScreen.kt:165:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/StarterSelectionScreen.kt:336:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/StarterSelectionScreen.kt:374:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/StarterSelectionScreen.kt:384:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/StarterSelectionScreen.kt:377:54 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/StarterSelectionScreen.kt:387:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1445,11 +1386,8 @@ fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/startselection/widgets/preview/ArrowButton.kt:40:5 'extractContents' overrides nothing. Potential signatures for overriding:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:271:62 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:502:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:672:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:717:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:734:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:720:54 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:737:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
@@ -1622,25 +1560,22 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:491:54 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1171:5 'extractBackground' overrides nothing. Potential signatures for overriding:
 fun extractBackground(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1174:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1239:15 Unresolved reference 'extractWidgetRenderState' on receiver of type 'SlotClickAwareContainerScreen<TMMachineMenu>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1278:5 'extractLabels' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1281:5 'extractLabels' overrides nothing. Potential signatures for overriding:
 fun extractLabels(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1281:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1284:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1284:5 'hasClickedOutside' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1287:5 'hasClickedOutside' overrides nothing. Potential signatures for overriding:
 fun hasClickedOutside(mx: Double, my: Double): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1293:56 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1293:65 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1351:9 Class 'TMMachineScreen.MoveDescriptionWidget.TextSlot' is not abstract and does not implement abstract base class member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1296:56 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1296:65 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1354:9 Class 'TMMachineScreen.MoveDescriptionWidget.TextSlot' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1352:13 'extractContent' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1355:13 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMPartySlotWidget.kt:35:1 Class 'TMPartySlotWidget' is not abstract and does not implement abstract base class member:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
@@ -1668,11 +1603,8 @@ fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeButton.kt:39:5 'extractContents' overrides nothing. Potential signatures for overriding:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:178:58 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:264:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:434:15 Unresolved reference 'extractWidgetRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:459:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:559:49 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:462:54 Null cannot be a value of a non-null type 'Screen'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:562:49 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.

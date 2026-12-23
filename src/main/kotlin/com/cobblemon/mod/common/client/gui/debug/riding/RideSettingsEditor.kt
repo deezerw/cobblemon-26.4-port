@@ -72,11 +72,14 @@ class RideSettingsEditorGUI(val parentScreen: Screen, val vehicle: PokemonEntity
 
     }
 
-    override fun extractRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
+    override fun extractRenderState(graphics: GuiGraphicsExtractor) =
+        extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractScreenRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
         // Make the background blank and transparent?
         guiGraphics.fill(0, 0, width, height, Color(0, 0, 0, 100).rgb)
 
-        super.extractWidgetRenderState(guiGraphics, mouseX, mouseY, partialTick)
+        super.extractRenderState(guiGraphics)
 
         for ((name, editBox) in settingWidgets) {
             // Position the text next to the EditBox

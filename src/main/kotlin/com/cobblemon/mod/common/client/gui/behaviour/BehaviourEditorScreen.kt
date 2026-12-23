@@ -85,7 +85,10 @@ class BehaviourEditorScreen(
 
     override fun isPauseScreen() = false
 
-    override fun extractRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractRenderState(graphics: GuiGraphicsExtractor) =
+        extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractScreenRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         blitk(
             matrixStack = context.pose(),
             texture = baseResource,
@@ -123,7 +126,7 @@ class BehaviourEditorScreen(
             shadow = true
         )
 
-        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
+        super.extractRenderState(context)
     }
 
     fun add(resourceLocation: Identifier, alignButtonRight: Boolean) {

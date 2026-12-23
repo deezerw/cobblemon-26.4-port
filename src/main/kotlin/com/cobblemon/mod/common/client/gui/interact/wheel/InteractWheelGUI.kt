@@ -118,7 +118,10 @@ class InteractWheelGUI(private val options: Multimap<Orientation, InteractWheelO
         )
     }
 
-    override fun extractRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    override fun extractRenderState(graphics: GuiGraphicsExtractor) =
+        extractScreenRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
+
+    fun extractScreenRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         val (x, y) = getBasePosition()
         blitk(
             matrixStack = context.pose(),
@@ -128,7 +131,7 @@ class InteractWheelGUI(private val options: Multimap<Orientation, InteractWheelO
             width = SIZE,
             height = SIZE
         )
-        super.extractWidgetRenderState(context, mouseX, mouseY, delta)
+        super.extractRenderState(context)
     }
 
     private fun getBasePosition(): Pair<Int, Int> {
