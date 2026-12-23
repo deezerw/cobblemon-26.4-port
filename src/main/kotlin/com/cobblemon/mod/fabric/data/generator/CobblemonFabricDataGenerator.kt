@@ -9,7 +9,6 @@
 package com.cobblemon.mod.fabric.data.generator
 
 import com.cobblemon.mod.common.Cobblemon
-import com.cobblemon.mod.fabric.data.generator.providers.TypeGemsLootTableProvider
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator
 
@@ -22,6 +21,5 @@ class CobblemonFabricDataGenerator : DataGeneratorEntrypoint {
 
         val pack = generator.createPack()
 
-        pack.addProvider(::TypeGemsLootTableProvider);
     }
 }

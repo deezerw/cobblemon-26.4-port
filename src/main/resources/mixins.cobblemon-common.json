@@ -16,6 +16,8 @@
     "accessor.GuiGraphicsExtractorAccessor",
     "accessor.KeyBindingAccessor",
     "client.AbstractClientPlayerMixin",
+    "client.BlockEntityRenderersMixin",
+    "client.EntityRenderersMixin",
     "client.ModelRootAnimationMixin",
     "client.CameraMixin",
     "client.EditBoxMixin",

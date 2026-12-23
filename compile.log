@@ -509,14 +509,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/w
 fun test(p0: T, p1: U): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/predicate/BiomePredicate.kt:33:5 'test' overrides nothing. Potential signatures for overriding:
 fun test(p0: LevelAccessor, p1: BlockPos): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:22:52 Unresolved reference 'world'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:23:41 Unresolved reference 'CompostableRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:63:41 Unresolved reference 'StrippableBlockRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:66:31 Unresolved reference 'synchronization'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:286:50 Unresolved reference 'StrippableBlockRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:302:58 Unresolved reference 'PoiHelper'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:344:65 Unresolved reference 'COMMAND_ARGUMENT_TYPE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:358:22 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:55:45 Conflicting import: imported name 'UseBlockCallback' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:62:45 Conflicting import: imported name 'UseBlockCallback' is ambiguous.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:368:22 None of the following candidates is applicable:
 
 static fun <T : Any> register(registry: Registry<in T>, name: String, value: T): T:
   Argument type mismatch: actual type is 'Identifier', but 'String' was expected.
@@ -539,106 +534,6 @@ static fun <V : Any, T : V> register(registry: Registry<V>, key: ResourceKey<V>,
 static fun <V : Any, T : V> register(registry: WritableRegistry<V>, key: ResourceKey<V>, value: T): T:
   Argument type mismatch: actual type is 'Registry<Codec<out EntitySubPredicate>>', but 'WritableRegistry<uninferred V (of fun <V : Any, T : V> register)>' was expected.
   Argument type mismatch: actual type is 'Identifier', but 'ResourceKey<uninferred V (of fun <V : Any, T : V> register)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:376:9 Unresolved reference 'CompostableRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:51:52 Unresolved reference 'BlockEntityRendererRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:52:52 Unresolved reference 'EntityRendererRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:151:79 Too many arguments for 'constructor(): CobblemonModelPipRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:151:94 Unresolved reference 'renderBuffers' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:169:9 Unresolved reference 'BlockEntityRendererRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:173:9 Unresolved reference 'EntityRendererRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/CobblemonFabricDataGenerator.kt:25:14 None of the following candidates is applicable:
-
-fun <T : DataProvider> addProvider(p0: FabricDataGenerator.Pack.Factory<T>): T
-fun <T : DataProvider> addProvider(p0: FabricDataGenerator.Pack.RegistryDependentFactory<T>): T
-fun <T : DataProvider> addProvider(factory: DataProvider.Factory<T>): T
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:23:47 Unresolved reference 'IntRange'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:32:58 Unresolved reference 'LootItemBlockStatePropertyCondition'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:33:64 Unresolved reference 'ConstantValue'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:34:64 Unresolved reference 'UniformGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:40:44 Argument type mismatch: actual type is 'CompletableFuture<HolderGetter.Provider>', but 'CompletableFuture<HolderLookup.Provider>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:67:41 Unresolved reference 'UniformGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:74:68 Unresolved reference 'upperBound'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:97:33 Unresolved reference 'LootItemBlockStatePropertyCondition'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:104:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:104:34 Candidate 'fun <T> T.apply(block: T.() -> Unit): T' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:106:41 Unresolved reference 'UniformGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:109:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:110:37 Argument type mismatch: actual type is 'LootItemConditionalFunction.Builder<CapturedType(*)>', but '(uninferred T (of fun <T> T.apply)).() -> Unit' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:112:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:113:37 Argument type mismatch: actual type is 'LootItemConditionalFunction.Builder<CapturedType(*)>', but '(uninferred T (of fun <T> T.apply)).() -> Unit' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:113:68 Unresolved reference 'upperBound'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:116:37 Argument type mismatch: actual type is 'LootItemConditionalFunction.Builder<CapturedType(*)>', but '(uninferred T (of fun <T> T.apply)).() -> Unit' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:121:41 Unresolved reference 'ConstantValue'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/permission/FabricPermissionValidator.kt:25:98 None of the following candidates is applicable:
-
-static fun check(p0: SharedSuggestionProvider, p1: String, p2: Boolean): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'net.minecraft.commands.SharedSuggestionProvider' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-
-static fun check(p0: SharedSuggestionProvider, p1: String, p2: Int): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'net.minecraft.commands.SharedSuggestionProvider' was expected.
-
-static fun check(p0: SharedSuggestionProvider, p1: String, p2: PermissionLevel): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'net.minecraft.commands.SharedSuggestionProvider' was expected.
-  Argument type mismatch: actual type is 'Int', but 'PermissionLevel' was expected.
-
-static fun check(p0: Entity, p1: String, p2: Boolean): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'Entity' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-
-static fun check(p0: Entity, p1: String, p2: Int): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'Entity' was expected.
-
-static fun check(p0: Entity, p1: String, p2: PermissionLevel!): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'Entity' was expected.
-  Argument type mismatch: actual type is 'Int', but 'PermissionLevel!' was expected.
-
-static fun check(p0: UUID, p1: String, p2: Boolean): CompletableFuture<Boolean!>!:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'UUID' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-
-static fun check(p0: GameProfile, p1: String, p2: Boolean): CompletableFuture<Boolean!>!:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'GameProfile' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-
-static fun check(p0: NameAndId, p1: String, p2: Boolean): CompletableFuture<Boolean!>!:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'NameAndId' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/permission/FabricPermissionValidator.kt:29:106 None of the following candidates is applicable:
-
-static fun check(p0: SharedSuggestionProvider, p1: String, p2: Boolean): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'net.minecraft.commands.SharedSuggestionProvider' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-
-static fun check(p0: SharedSuggestionProvider, p1: String, p2: Int): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'net.minecraft.commands.SharedSuggestionProvider' was expected.
-
-static fun check(p0: SharedSuggestionProvider, p1: String, p2: PermissionLevel): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'net.minecraft.commands.SharedSuggestionProvider' was expected.
-  Argument type mismatch: actual type is 'Int', but 'PermissionLevel' was expected.
-
-static fun check(p0: Entity, p1: String, p2: Boolean): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'Entity' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-
-static fun check(p0: Entity, p1: String, p2: Int): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'Entity' was expected.
-
-static fun check(p0: Entity, p1: String, p2: PermissionLevel!): Boolean:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'Entity' was expected.
-  Argument type mismatch: actual type is 'Int', but 'PermissionLevel!' was expected.
-
-static fun check(p0: UUID, p1: String, p2: Boolean): CompletableFuture<Boolean!>!:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'UUID' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-
-static fun check(p0: GameProfile, p1: String, p2: Boolean): CompletableFuture<Boolean!>!:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'GameProfile' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-
-static fun check(p0: NameAndId, p1: String, p2: Boolean): CompletableFuture<Boolean!>!:
-  Argument type mismatch: actual type is 'CommandSourceStack', but 'NameAndId' was expected.
-  Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
 
 > Task :compileKotlin FAILED
 
@@ -666,6 +561,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 50s
+BUILD FAILED in 51s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1

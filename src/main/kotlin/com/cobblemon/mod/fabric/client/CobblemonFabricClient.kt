@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.fabric.client
 
+import com.cobblemon.mod.common.client.render.CobblemonRendererRegistrations
 import com.cobblemon.mod.common.client.render.gui.CobblemonModelPipRenderer
 import com.cobblemon.mod.common.api.snowstorm.ParticleMaterials
 
@@ -48,8 +49,6 @@ import net.fabricmc.fabric.api.client.model.loading.v1.SimpleUnbakedExtraModel
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents
 import net.fabricmc.fabric.api.client.particle.v1.ParticleProviderRegistry
 import net.fabricmc.fabric.api.client.rendering.v1.BlockColorRegistry
-import net.fabricmc.fabric.api.client.rendering.v1.BlockEntityRendererRegistry
-import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry
 import net.fabricmc.fabric.api.client.rendering.v1.ModelLayerRegistry
 import net.fabricmc.fabric.api.client.rendering.v1.PictureInPictureRendererRegistry
 import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents
@@ -148,7 +147,7 @@ class CobblemonFabricClient: ClientModInitializer, CobblemonClientImplementation
 
         CobblemonModelPredicateRegistry.registerPredicates()
         // 3D models inside GUIs (party, PC, Pokedex, summary, starter selection) are drawn as picture-in-picture elements.
-        PictureInPictureRendererRegistry.register { CobblemonModelPipRenderer(it.minecraft().renderBuffers().bufferSource()) }
+        PictureInPictureRendererRegistry.register { CobblemonModelPipRenderer() }
     }
 
     override fun registerLayer(modelLayer: ModelLayerLocation, supplier: Supplier<LayerDefinition>) {
@@ -165,11 +164,10 @@ class CobblemonFabricClient: ClientModInitializer, CobblemonClientImplementation
     }
 
     override fun <T : BlockEntity, S : BlockEntityRenderState> registerBlockEntityRenderer(type: BlockEntityType<out T>, factory: BlockEntityRendererProvider<T, S>) {
-        @Suppress("UNCHECKED_CAST")
-        BlockEntityRendererRegistry.register(type as BlockEntityType<T>, factory)
+        CobblemonRendererRegistrations.addBlockEntityRenderer(type, factory)
     }
 
     override fun <T : Entity> registerEntityRenderer(type: EntityType<out T>, factory: EntityRendererProvider<T>) {
-        EntityRendererRegistry.register(type, factory)
+        CobblemonRendererRegistrations.addEntityRenderer(type, factory)
     }
 }

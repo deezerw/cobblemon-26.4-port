@@ -11,7 +11,8 @@ package com.cobblemon.mod.fabric.permission
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.permission.Permission
 import com.cobblemon.mod.common.api.permission.PermissionValidator
-import me.lucko.fabric.api.permissions.v0.Permissions
+import net.minecraft.server.permissions.Permission as VanillaPermission
+import net.minecraft.server.permissions.PermissionLevel
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.server.level.ServerPlayer
 
@@ -20,11 +21,14 @@ class FabricPermissionValidator : PermissionValidator {
         Cobblemon.LOGGER.info("Booting FabricPermissionValidator, permissions will be checked using fabric-permissions-api, see https://github.com/lucko/fabric-permissions-api")
     }
 
-    override fun hasPermission(player: ServerPlayer, permission: Permission) = Permissions.check(player, permission.literal, permission.level.numericalValue)
+    // shortcut: the node-based check (fabric-permissions-api) is gone in 26.x, so this uses the operator level alone.
+    override fun hasPermission(player: ServerPlayer, permission: Permission) = player.permissions().hasPermission(permission.level.numericalValue.toVanillaPermission())
 
-    override fun hasPermission(source: CommandSourceStack, permission: Permission) = Permissions.check(source, permission.literal, permission.level.numericalValue)
+    override fun hasPermission(source: CommandSourceStack, permission: Permission) = source.permissions().hasPermission(permission.level.numericalValue.toVanillaPermission())
 
-    override fun hasPermission(player: ServerPlayer, permission: String, level: Int) = Permissions.check(player, permission, level)
+    override fun hasPermission(player: ServerPlayer, permission: String, level: Int) = player.permissions().hasPermission(level.toVanillaPermission())
 
-    override fun hasPermission(source: CommandSourceStack, permission: String, level: Int) = Permissions.check(source, permission, level)
+    override fun hasPermission(source: CommandSourceStack, permission: String, level: Int) = source.permissions().hasPermission(level.toVanillaPermission())
+
+    private fun Int.toVanillaPermission(): VanillaPermission = VanillaPermission.HasCommandLevel(PermissionLevel.byId(this))
 }

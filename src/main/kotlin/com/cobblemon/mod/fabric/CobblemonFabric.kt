@@ -8,8 +8,9 @@
 
 package com.cobblemon.mod.fabric
 
+import net.minecraft.world.level.block.RotatedPillarBlock
+import net.minecraft.tags.ItemTags
 import com.cobblemon.mod.common.command.argument.CobblemonArgumentTypes
-import net.minecraft.commands.arguments.SerializableArgument
 import net.minecraft.core.HolderGetter
 import net.fabricmc.fabric.api.`object`.builder.v1.entity.FabricEntityDataRegistry
 import net.fabricmc.fabric.api.recipe.v1.sync.RecipeSynchronization
@@ -19,8 +20,6 @@ import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTabOutput
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents
-import net.fabricmc.fabric.api.`object`.builder.v1.world.poi.PoiHelper
-import net.fabricmc.fabric.api.registry.CompostableRegistry
 import net.fabricmc.fabric.api.resource.v1.ResourceLoader
 import net.fabricmc.fabric.api.resource.v1.pack.PackActivationType
 import net.fabricmc.fabric.impl.resource.ResourceLoaderImpl
@@ -60,10 +59,9 @@ import net.minecraft.world.level.gamerules.GameRule
 import net.minecraft.world.level.gamerules.GameRuleCategory
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents
 import net.fabricmc.fabric.api.`object`.builder.v1.entity.FabricDefaultAttributeRegistry
-import net.fabricmc.fabric.api.registry.StrippableBlockRegistry
+import net.fabricmc.fabric.api.event.player.UseBlockCallback
 import net.fabricmc.loader.api.FabricLoader
 import net.minecraft.client.Minecraft
-import net.minecraft.commands.synchronization.ArgumentTypeInfo
 import net.minecraft.core.HolderLookup
 import net.minecraft.core.Registry
 import net.minecraft.core.RegistryAccess
@@ -283,7 +281,19 @@ object CobblemonFabric : CobblemonImplementation {
 
     override fun registerBlocks() {
         CobblemonBlocks.register { identifier, item -> Registry.register(CobblemonBlocks.registry, identifier, item) }
-        CobblemonBlocks.strippedBlocks().forEach(StrippableBlockRegistry::register)
+        // shortcut: stripping is a use-on-block action here instead of the removed StrippableBlockRegistry; no durability or sound.
+        UseBlockCallback.EVENT.register { player, level, hand, hit ->
+            val stripped = CobblemonBlocks.strippedBlocks()[level.getBlockState(hit.blockPos).block]
+            if (stripped == null || !player.getItemInHand(hand).`is`(ItemTags.AXES)) return@register InteractionResult.PASS
+            if (!level.isClientSide) {
+                val state = level.getBlockState(hit.blockPos)
+                val axis = if (state.hasProperty(RotatedPillarBlock.AXIS)) state.getValue(RotatedPillarBlock.AXIS) else null
+                var next = stripped.defaultBlockState()
+                if (axis != null && next.hasProperty(RotatedPillarBlock.AXIS)) next = next.setValue(RotatedPillarBlock.AXIS, axis)
+                level.setBlock(hit.blockPos, next, 11)
+            }
+            InteractionResult.SUCCESS
+        }
     }
 
     override fun registerEntityTypes() {
@@ -299,7 +309,7 @@ object CobblemonFabric : CobblemonImplementation {
     }
 
     override fun registerPoiTypes() {
-        CobblemonPoiTypes.register { identifier, type -> PoiHelper.register(identifier, type.maxTickets, type.validRange, type.matchingStates) }
+        CobblemonPoiTypes.register { identifier, type -> Registry.register(BuiltInRegistries.POINT_OF_INTEREST_TYPE, identifier, type) }
     }
 
     override fun registerVillagers() {
@@ -341,7 +351,7 @@ object CobblemonFabric : CobblemonImplementation {
     }
 
     override fun registerCommandArgument(identifier: Identifier, argumentClass: KClass<*>, factory: () -> Any) {
-        Registry.register(SerializableArgument.BrigadierWrapper.COMMAND_ARGUMENT_TYPE, identifier, CobblemonArgumentTypes.createType(argumentClass, factory))
+        Registry.register(BuiltInRegistries.COMMAND_ARGUMENT_TYPE, identifier, CobblemonArgumentTypes.createType(argumentClass, factory))
     }
 
     override fun registerBooleanGameRule(name: String, category: GameRuleCategory, defaultValue: Boolean): GameRule<Boolean> =
@@ -372,9 +382,9 @@ object CobblemonFabric : CobblemonImplementation {
 
     override fun server(): MinecraftServer? = if (this.environment() == Environment.CLIENT) Minecraft.getInstance().singleplayerServer else this.server
 
-    override fun registerCompostable(item: ItemLike, chance: Float) {
-        CompostableRegistry.INSTANCE.add(item, chance)
-    }
+    // shortcut: 26.x reads composting from an item's Compostable component, set when the item is built. Cobblemon's
+    // compostables are not wired yet, so they do not compost.
+    override fun registerCompostable(item: ItemLike, chance: Float) = Unit
 
     override fun registerMobEffects() {
         CobblemonMobEffects.register { identifier, effect ->
