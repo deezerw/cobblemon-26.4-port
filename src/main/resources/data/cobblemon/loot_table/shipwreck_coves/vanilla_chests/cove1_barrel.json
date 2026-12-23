@@ -13,14 +13,14 @@
           "type": "minecraft:item",
           "name": "minecraft:cooked_cod",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 3,
                 "max": 6
-              }
+              },
+              "type": "set_count"
             }
           ]
         },
@@ -28,14 +28,14 @@
           "type": "minecraft:item",
           "name": "minecraft:kelp",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 3,
                 "max": 6
-              }
+              },
+              "type": "set_count"
             }
           ]
         }
@@ -53,18 +53,18 @@
           "type": "minecraft:item",
           "name": "minecraft:potion",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
-              }
+              },
+              "type": "set_count"
             },
             {
-              "function": "set_potion",
-              "id": "minecraft:water_breathing"
+              "id": "minecraft:water_breathing",
+              "type": "set_potion"
             }
           ]
         },
@@ -72,18 +72,18 @@
           "type": "minecraft:item",
           "name": "minecraft:potion",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
-              }
+              },
+              "type": "set_count"
             },
             {
-              "function": "set_potion",
-              "id": "minecraft:long_water_breathing"
+              "id": "minecraft:long_water_breathing",
+              "type": "set_potion"
             }
           ]
         }

@@ -24,10 +24,10 @@
           "type": "minecraft:item",
           "name": "minecraft:nautilus_shell",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
-              "count": 1
+              "count": 1,
+              "type": "set_count"
             }
           ]
         }
@@ -45,14 +45,14 @@
           "type": "minecraft:item",
           "name": "cobblemon:relic_coin",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 7,
                 "max": 12
-              }
+              },
+              "type": "set_count"
             }
           ]
         }
@@ -70,14 +70,14 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
-              }
+              },
+              "type": "set_count"
             }
           ]
         }
@@ -95,14 +95,14 @@
           "type": "minecraft:item",
           "name": "minecraft:emerald",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 3,
                 "max": 12
-              }
+              },
+              "type": "set_count"
             }
           ]
         },
@@ -110,14 +110,14 @@
           "type": "minecraft:item",
           "name": "minecraft:gold_ingot",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 3,
                 "max": 12
-              }
+              },
+              "type": "set_count"
             }
           ]
         }
@@ -135,10 +135,10 @@
           "type": "minecraft:item",
           "name": "cobblemon:mystic_water",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
-              "count": 1
+              "count": 1,
+              "type": "set_count"
             }
           ]
         }
@@ -156,10 +156,10 @@
           "type": "minecraft:item",
           "name": "cobblemon:deep_sea_tooth",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
-              "count": 1
+              "count": 1,
+              "type": "set_count"
             }
           ]
         },
@@ -167,10 +167,10 @@
           "type": "minecraft:item",
           "name": "cobblemon:deep_sea_scale",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
-              "count": 1
+              "count": 1,
+              "type": "set_count"
             }
           ]
         },
@@ -178,10 +178,10 @@
           "type": "minecraft:item",
           "name": "cobblemon:dragon_scale",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
-              "count": 1
+              "count": 1,
+              "type": "set_count"
             }
           ]
         },
@@ -189,10 +189,10 @@
           "type": "minecraft:item",
           "name": "cobblemon:prism_scale",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
-              "count": 1
+              "count": 1,
+              "type": "set_count"
             }
           ]
         },
@@ -200,10 +200,10 @@
           "type": "minecraft:item",
           "name": "cobblemon:shell_bell",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
-              "count": 1
+              "count": 1,
+              "type": "set_count"
             }
           ]
         }
@@ -221,10 +221,10 @@
           "type": "minecraft:item",
           "name": "cobblemon:pokerod_smithing_template",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
-              "count": 1
+              "count": 1,
+              "type": "set_count"
             }
           ]
         }
@@ -241,14 +241,14 @@
         {
           "type": "minecraft:item",
           "name": "cobblemon:technical_machine",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
               "components": {
                 "cobblemon:tm_move": {
                   "move": "blastburn"
                 }
-              }
+              },
+              "type": "minecraft:set_components"
             }
           ]
         }

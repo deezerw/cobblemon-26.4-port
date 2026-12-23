@@ -13,14 +13,14 @@
           "type": "minecraft:item",
           "name": "minecraft:raw_gold",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 5,
                 "max": 10
-              }
+              },
+              "type": "set_count"
             }
           ]
         },
@@ -28,14 +28,14 @@
           "type": "minecraft:item",
           "name": "minecraft:raw_gold",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 3,
                 "max": 6
-              }
+              },
+              "type": "set_count"
             }
           ]
         }

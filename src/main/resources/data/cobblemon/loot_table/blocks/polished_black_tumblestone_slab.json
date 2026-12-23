@@ -7,23 +7,21 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
-              "conditions": [
-                {
-                  "condition": "minecraft:block_state_property",
-                  "block": "cobblemon:polished_black_tumblestone_slab",
-                  "properties": {
-                    "type": "double"
-                  }
-                }
-              ],
+              "condition": {
+                "block": "cobblemon:polished_black_tumblestone_slab",
+                "properties": {
+                  "type": "double"
+                },
+                "type": "minecraft:block_state_property"
+              },
               "count": 2.0,
-              "add": false
+              "add": false,
+              "type": "minecraft:set_count"
             },
             {
-              "function": "minecraft:explosion_decay"
+              "type": "minecraft:explosion_decay"
             }
           ],
           "name": "cobblemon:polished_black_tumblestone_slab"

@@ -9,37 +9,33 @@
           "children": [
             {
               "type": "minecraft:item",
-              "conditions": [
-                {
-                  "condition": "minecraft:match_tool",
-                  "predicate": {
-                    "predicates": {
-                      "minecraft:enchantments": [
-                        {
-                          "enchantments": "minecraft:silk_touch",
-                          "levels": {
-                            "min": 1
-                          }
+              "condition": {
+                "predicate": {
+                  "predicates": {
+                    "minecraft:enchantments": [
+                      {
+                        "enchantments": "minecraft:silk_touch",
+                        "levels": {
+                          "min": 1
                         }
-                      ]
-                    }
+                      }
+                    ]
                   }
-                }
-              ],
+                },
+                "type": "minecraft:match_tool"
+              },
               "name": "cobblemon:fairy_gem_cluster"
             },
             {
               "type": "minecraft:item",
-              "conditions": [
-                {
-                  "block": "cobblemon:fairy_gem_cluster",
-                  "condition": "minecraft:block_state_property",
-                  "properties": {
-                    "stage": "3"
-                  }
-                }
-              ],
-              "functions": [
+              "condition": {
+                "block": "cobblemon:fairy_gem_cluster",
+                "properties": {
+                  "stage": "3"
+                },
+                "type": "minecraft:block_state_property"
+              },
+              "modifier": [
                 {
                   "add": false,
                   "count": {
@@ -47,46 +43,42 @@
                     "max": 4,
                     "min": 2
                   },
-                  "function": "minecraft:set_count"
+                  "type": "minecraft:set_count"
                 },
                 {
-                  "function": "minecraft:set_count",
                   "count": {
                     "type": "minecraft:constant",
                     "value": 1
                   },
                   "add": true,
-                  "conditions": [
-                    {
-                      "condition": "minecraft:table_bonus",
-                      "enchantment": "minecraft:fortune",
-                      "chances": [
-                        0,
-                        0.33333333,
-                        0.66666666,
-                        1
-                      ]
-                    }
-                  ]
+                  "condition": {
+                    "enchantment": "minecraft:fortune",
+                    "chances": [
+                      0,
+                      0.33333333,
+                      0.66666666,
+                      1
+                    ],
+                    "type": "minecraft:table_bonus"
+                  },
+                  "type": "minecraft:set_count"
                 },
                 {
-                  "function": "minecraft:explosion_decay"
+                  "type": "minecraft:explosion_decay"
                 }
               ],
               "name": "cobblemon:fairy_gem"
             },
             {
               "type": "minecraft:item",
-              "conditions": [
-                {
-                  "block": "cobblemon:fairy_gem_cluster",
-                  "condition": "minecraft:block_state_property",
-                  "properties": {
-                    "stage": "2"
-                  }
-                }
-              ],
-              "functions": [
+              "condition": {
+                "block": "cobblemon:fairy_gem_cluster",
+                "properties": {
+                  "stage": "2"
+                },
+                "type": "minecraft:block_state_property"
+              },
+              "modifier": [
                 {
                   "add": false,
                   "count": {
@@ -94,53 +86,49 @@
                     "max": 2,
                     "min": 1
                   },
-                  "function": "minecraft:set_count"
+                  "type": "minecraft:set_count"
                 },
                 {
-                  "function": "minecraft:set_count",
                   "count": {
                     "type": "minecraft:constant",
                     "value": 1
                   },
                   "add": true,
-                  "conditions": [
-                    {
-                      "condition": "minecraft:table_bonus",
-                      "enchantment": "minecraft:fortune",
-                      "chances": [
-                        0,
-                        0.33333333,
-                        0.66666666,
-                        1
-                      ]
-                    }
-                  ]
+                  "condition": {
+                    "enchantment": "minecraft:fortune",
+                    "chances": [
+                      0,
+                      0.33333333,
+                      0.66666666,
+                      1
+                    ],
+                    "type": "minecraft:table_bonus"
+                  },
+                  "type": "minecraft:set_count"
                 },
                 {
-                  "function": "minecraft:explosion_decay"
+                  "type": "minecraft:explosion_decay"
                 }
               ],
               "name": "cobblemon:fairy_gem"
             },
             {
               "type": "minecraft:item",
-              "conditions": [
-                {
-                  "block": "cobblemon:fairy_gem_cluster",
-                  "condition": "minecraft:block_state_property",
-                  "properties": {
-                    "stage": "1"
-                  }
-                }
-              ],
-              "functions": [
+              "condition": {
+                "block": "cobblemon:fairy_gem_cluster",
+                "properties": {
+                  "stage": "1"
+                },
+                "type": "minecraft:block_state_property"
+              },
+              "modifier": [
                 {
                   "add": false,
                   "count": 1,
-                  "function": "minecraft:set_count"
+                  "type": "minecraft:set_count"
                 },
                 {
-                  "function": "minecraft:explosion_decay"
+                  "type": "minecraft:explosion_decay"
                 }
               ],
               "name": "cobblemon:fairy_gem"

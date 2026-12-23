@@ -7,15 +7,13 @@
         {
           "type": "minecraft:item",
           "name": "cobblemon:vivichoke",
-          "conditions": [
-            {
-              "condition": "minecraft:block_state_property",
-              "block": "cobblemon:vivichoke_seeds",
-              "properties": {
-                "age": "7"
-              }
-            }
-          ]
+          "condition": {
+            "block": "cobblemon:vivichoke_seeds",
+            "properties": {
+              "age": "7"
+            },
+            "type": "minecraft:block_state_property"
+          }
         }
       ]
     },
@@ -25,12 +23,10 @@
         {
           "type": "minecraft:item",
           "name": "cobblemon:vivichoke_seeds",
-          "conditions": [
-            {
-              "condition": "minecraft:block_state_property",
-              "block": "cobblemon:vivichoke_seeds"
-            }
-          ]
+          "condition": {
+            "block": "cobblemon:vivichoke_seeds",
+            "type": "minecraft:block_state_property"
+          }
         }
       ]
     }

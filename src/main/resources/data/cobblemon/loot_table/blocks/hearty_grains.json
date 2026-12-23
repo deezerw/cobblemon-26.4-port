@@ -3,15 +3,13 @@
   "pools": [
     {
       "bonus_rolls": 0,
-      "conditions": [
-        {
-          "condition": "minecraft:block_state_property",
-          "block": "cobblemon:hearty_grains",
-          "properties": {
-            "half": "lower"
-          }
-        }
-      ],
+      "condition": {
+        "block": "cobblemon:hearty_grains",
+        "properties": {
+          "half": "lower"
+        },
+        "type": "minecraft:block_state_property"
+      },
       "entries": [
         {
           "type": "minecraft:item",
@@ -22,31 +20,29 @@
     },
     {
       "bonus_rolls": 0,
-      "conditions": [
-        {
-          "condition": "minecraft:block_state_property",
-          "block": "cobblemon:hearty_grains",
-          "properties": {
-            "half": "upper",
-            "age": "6"
-          }
-        }
-      ],
+      "condition": {
+        "block": "cobblemon:hearty_grains",
+        "properties": {
+          "half": "upper",
+          "age": "6"
+        },
+        "type": "minecraft:block_state_property"
+      },
       "entries": [
         {
           "type": "minecraft:item",
           "name": "cobblemon:hearty_grains",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
-              }
+              },
+              "type": "minecraft:set_count"
             },
             {
-              "function": "minecraft:explosion_decay"
+              "type": "minecraft:explosion_decay"
             }
           ]
         }

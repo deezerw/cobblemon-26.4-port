@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -14,7 +14,7 @@
                 "max": 7.0,
                 "min": 2.0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:diamond",
@@ -22,7 +22,7 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -30,7 +30,7 @@
                 "max": 8.0,
                 "min": 4.0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:iron_ingot",
@@ -38,7 +38,7 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -46,7 +46,7 @@
                 "max": 7.0,
                 "min": 2.0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:gold_ingot",
@@ -54,7 +54,7 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -62,7 +62,7 @@
                 "max": 6.0,
                 "min": 2.0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:emerald",
@@ -70,7 +70,7 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -78,7 +78,7 @@
                 "max": 10.0,
                 "min": 1.0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:beetroot_seeds",
@@ -103,15 +103,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:diamond_sword",
@@ -119,15 +119,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:diamond_boots",
@@ -135,15 +135,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:diamond_chestplate",
@@ -151,15 +151,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:diamond_leggings",
@@ -167,15 +167,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:diamond_helmet",
@@ -183,15 +183,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:diamond_pickaxe",
@@ -199,15 +199,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:diamond_shovel",
@@ -215,15 +215,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:iron_sword",
@@ -231,15 +231,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:iron_boots",
@@ -247,15 +247,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:iron_chestplate",
@@ -263,15 +263,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:iron_leggings",
@@ -279,15 +279,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:iron_helmet",
@@ -295,15 +295,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:iron_pickaxe",
@@ -311,15 +311,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
               "levels": {
                 "type": "minecraft:uniform",
                 "max": 39.0,
                 "min": 20.0
               },
-              "treasure": true
+              "treasure": true,
+              "type": "minecraft:enchant_with_levels"
             }
           ],
           "name": "minecraft:iron_shovel",
@@ -356,14 +356,14 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "count": {
                 "type": "minecraft:uniform",
                 "max": 6.0,
                 "min": 3.0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "cobblemon:exp_candy_l",
@@ -371,14 +371,14 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "count": {
                 "type": "minecraft:uniform",
                 "max": 3.0,
                 "min": 1.0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "cobblemon:exp_candy_xl",
@@ -386,14 +386,14 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "count": {
                 "type": "minecraft:uniform",
                 "max": 3.0,
                 "min": 1.0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "cobblemon:beast_ball",
