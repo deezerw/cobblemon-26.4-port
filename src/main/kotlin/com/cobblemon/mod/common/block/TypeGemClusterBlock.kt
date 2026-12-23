@@ -52,7 +52,7 @@ class TypeGemClusterBlock(
         val CODEC: MapCodec<TypeGemClusterBlock> = RecordCodecBuilder.mapCodec { instance ->
             instance.group(
                 instance.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
-                Block.CODEC.fieldOf("nextStage").forGetter { it.nextStage },
+                net.minecraft.core.registries.BuiltInRegistries.BLOCK.byNameCodec().fieldOf("nextStage").forGetter { it.nextStage },
                 Identifier.CODEC.fieldOf("dropItem").forGetter { it.dropItemId }
             ).apply(instance) { settings, nextStage, dropItemId ->
                 TypeGemClusterBlock(settings, nextStage, dropItemId).also {

@@ -106,7 +106,7 @@ class TMMachineBlock(properties: Properties) : BaseEntityBlock(properties), Lega
 
         val CODEC: MapCodec<TMMachineBlock> = RecordCodecBuilder.mapCodec { instance ->
             instance.group(
-                Properties.CODEC.fieldOf("properties").forGetter { it.properties }
+                instance.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of())
             ).apply(instance, ::TMMachineBlock)
         }
     }

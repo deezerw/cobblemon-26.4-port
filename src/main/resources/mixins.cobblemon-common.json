@@ -18,6 +18,7 @@
     "client.AbstractClientPlayerMixin",
     "client.BlockEntityRenderersMixin",
     "client.EntityRenderersMixin",
+    "client.MenuScreensMixin",
     "client.ModelRootAnimationMixin",
     "client.CameraMixin",
     "client.EditBoxMixin",

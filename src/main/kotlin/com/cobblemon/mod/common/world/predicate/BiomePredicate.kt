@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.world.predicate
 
+import net.minecraft.world.level.LevelAccessor
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.RecordCodecBuilder
 import net.minecraft.core.BlockPos
@@ -30,7 +31,7 @@ class BiomePredicate(
     val excludedBiomes: Optional<MutableList<TagKey<Biome>>>
 ) : BlockPredicate {
 
-    override fun test(world: WorldGenLevel, block: BlockPos): Boolean {
+    override fun test(world: LevelAccessor, block: BlockPos): Boolean {
         val biome = world.getBiome(block)
         // If biomes are not specified, default to true -- exclusions override inclusions
         return (

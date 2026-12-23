@@ -15,7 +15,7 @@ import net.minecraft.util.datafix.fixes.References
 import net.minecraft.util.datafix.schemas.NamespacedSchema
 import java.util.function.Supplier
 
-class CobblemonSchemaV2(versionKey: Int, parent: Schema?) : Schema(versionKey, parent) {
+class CobblemonSchemaV2(versionKey: Int, parent: Schema) : Schema(versionKey, parent) {
 
     override fun registerTypes(
         schema: Schema,

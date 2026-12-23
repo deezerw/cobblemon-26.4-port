@@ -271,10 +271,7 @@ object CobblemonClient {
         addLayer(PlayerRecallBallRenderer(renderer))
     }
 
-    private fun registerMenuScreens() {
-        MenuScreens.register(CobblemonMenuType.COOKING_POT, ::CookingPotScreen)
-        MenuScreens.register(CobblemonMenuType.TM_MACHINE, ::TMMachineScreen)
-    }
+    // Menu screens are registered by CobblemonMenuScreens through the MenuScreens.bootstrap mixin.
 
     private fun registerBlockEntityRenderers() {
         this.implementation.registerBlockEntityRenderer(

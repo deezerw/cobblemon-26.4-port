@@ -29,7 +29,7 @@ import net.minecraft.world.level.levelgen.placement.PlacementFilter
 class ConditionalRarityFilterPlacementModifier(
     val predicate: BlockPredicate,
     val chance: Int
-) : PlacementFilter() {
+) : PlacementFilter {
     companion object {
         val MODIFIER_CODEC: MapCodec<ConditionalRarityFilterPlacementModifier> = RecordCodecBuilder.mapCodec { instance ->
             instance

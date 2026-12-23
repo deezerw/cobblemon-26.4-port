@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.world.predicate
 
+import net.minecraft.world.level.LevelAccessor
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.PrimitiveCodec
 import com.mojang.serialization.codecs.RecordCodecBuilder
@@ -19,7 +20,7 @@ import java.util.*
 class AltitudePredicate(val min: Optional<Int>, val max: Optional<Int>) : BlockPredicate {
     val range = min.orElse(Int.MIN_VALUE)..max.orElse(Int.MAX_VALUE)
 
-    override fun test(world: WorldGenLevel, block: BlockPos) = block.y in range
+    override fun test(world: LevelAccessor, block: BlockPos) = block.y in range
 
     override fun type() = CobblemonBlockPredicates.ALTITUDE
 

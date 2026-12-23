@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.dispenser
 
+import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.block.SaccharineLeafBlock
 import com.cobblemon.mod.common.block.SaccharineLogBlock
 import com.cobblemon.mod.common.block.SaccharineLogSlatheredBlock
@@ -41,12 +42,13 @@ object DispenserBehaviorRegistry {
                 continue
             }
 
-            val base = currentRegistered ?: DispenseBehavior.NOOP
+            val base = currentRegistered ?: dispenseBehavior { _, stack -> stack }
             val chained = ChainedDispenseItemBehavior(base)
             providedBehaviors.forEach { chained.add(it) }
 
             behaviors[item] = chained
-            DispenserBlock.registerBehavior(item, chained)
+            // shortcut: 26.x has no registerBehavior; write the vanilla dispenser map directly
+            (DispenserBlockAccessor.getItemBehaviors() as MutableMap<Item, DispenseBehavior>)[item] = chained
         }
     }
 
@@ -55,7 +57,7 @@ object DispenserBehaviorRegistry {
             val map = DispenserBlockAccessor.getItemBehaviors()
             map[item]
         } catch (t: Throwable) {
-            DispenseBehavior.LOGGER.error("Failed to read existing dispenser behaviors via mixin accessor", t)
+            Cobblemon.LOGGER.error("Failed to read existing dispenser behaviors via mixin accessor", t)
             null
         }
     }
