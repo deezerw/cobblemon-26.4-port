@@ -86,3 +86,12 @@ and the feature list below is checked off.
   - Verified on the test copy: boot to Done with 0 registry errors; the bundled cobbletowns spawn functions parse; console `function` and `spawnpokemon` run without errors (spawn result itself not checked in-world).
   - Still open: the probe for `components=` on item selectors (not used by cobbletowns); in-game behaviour (commands with a real player, loot injection, datafixer, client-side rendering) is not tested; the Fabric validator is the one the server boots with, and the command requirements rely on it.
   - Live server (/home/deezer/minecraft-terra) untouched. Deploy needs: fabric-language-kotlin 1.14.2+kotlin.2.4.21, fabric-api 0.170.1+26.4.1 (replacing 0.169.4), the Cobblemon jar, and explicit user approval.
+- Session 2026-12-23 (diagnostics pass, test server only):
+  - Loot tables (644 files): old `conditions`/`functions`/`function` keys are ignored by 26.x. They became `condition`/`modifier`/`type`. Before the fix, silk touch and fortune never applied (91 "Unreachable entry" warnings). Fabric `fabric:load_conditions` keep their own key. Verified in-game console: stone pickaxe drops 4 black tumblestone; silk touch drops the block.
+  - Entity sub-predicate types now register under their full id (`cobblemon:poke_bobber`); the path-only registration put it in the minecraft namespace. Pokerod bobber check uses that key.
+  - Treasure map destination is a structure tag (`cobblemon:shipwreck_coves/*`), since 26.x reads destinations as tags.
+  - Spawn data: all 873 species ids in spawn pools exist in the species data (form properties ignored).
+  - Smoke test on the test server: 27 species spawned via `spawnpokemon` with no exceptions.
+  - Startup: test server reaches `Done` with 0 errors and 0 unreachable-entry warnings. Remaining warnings come from other mods (clumps refmap, Screen and Create class loading).
+  - Shortcut ledger: 37 comments. The battle-music placeholder is stale (every battle sets the track before use); the comment should be rewritten. Visible gaps still open: sherd pots do not decorate, sign glow ink does nothing, stripping has no durability or sound, teleport particles are not replayed, and state-dependent block sounds are lost.
+  - Not checked: real player sessions, fishing with a real bobber, and client rendering.
