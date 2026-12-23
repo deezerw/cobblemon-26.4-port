@@ -43,14 +43,14 @@ class ParticleEvent(
     companion object {
         val CODEC: Codec<ParticleEvent> = RecordCodecBuilder.create { instance ->
             instance.group(
-                EventParticleOptions.CODEC.optionalFieldOf("particle_effect", null).forGetter { it.particleEffect },
-                EventSoundEffect.CODEC.optionalFieldOf("sound_effect", null).forGetter { it.soundEffect },
-                PrimitiveCodec.STRING.optionalFieldOf("expression", null).forGetter { it.expression?.toString() }
+                EventParticleOptions.CODEC.optionalFieldOf("particle_effect").forGetter { java.util.Optional.ofNullable(it.particleEffect) },
+                EventSoundEffect.CODEC.optionalFieldOf("sound_effect").forGetter { java.util.Optional.ofNullable(it.soundEffect) },
+                PrimitiveCodec.STRING.optionalFieldOf("expression").forGetter { java.util.Optional.ofNullable(it.expression?.toString()) }
             ).apply(instance) { particleEffect, soundEffect, expression ->
                 ParticleEvent(
-                    particleEffect,
-                    soundEffect,
-                    expression?.asExpressionLike()
+                    particleEffect.orElse(null),
+                    soundEffect.orElse(null),
+                    expression.orElse(null)?.asExpressionLike()
                 )
             }
         }
@@ -175,12 +175,12 @@ class EventParticleOptions(
             instance.group(
                 Identifier.CODEC.fieldOf("effect").forGetter { it.effect },
                 PrimitiveCodec.STRING.fieldOf("type").forGetter { it.type.name },
-                PrimitiveCodec.STRING.optionalFieldOf("expression", null).forGetter { it.expression?.toString() }
+                PrimitiveCodec.STRING.optionalFieldOf("expression").forGetter { java.util.Optional.ofNullable(it.expression?.toString()) }
             ).apply(instance) { effect, type, expression ->
                 EventParticleOptions(
                     effect,
                     EventParticleType.valueOf(type),
-                    expression?.asExpressionLike()
+                    expression.orElse(null)?.asExpressionLike()
                 )
             }
         }

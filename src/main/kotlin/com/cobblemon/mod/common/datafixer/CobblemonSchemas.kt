@@ -119,7 +119,7 @@ object CobblemonSchemas {
         builder.addFixer(TypeGemGrowthTypeFix(schema3))
     }
 
-    private class CobblemonDataFixerCodec<R>(private val baseCodec: Codec<R>, private val typeReference: TypeReference) : Codec<R> {
+    private class CobblemonDataFixerCodec<R : Any>(private val baseCodec: Codec<R>, private val typeReference: TypeReference) : Codec<R> {
 
         override fun <T : Any> encode(input: R, ops: DynamicOps<T>, prefix: T): DataResult<T> {
             return this.baseCodec.encode(input, ops, prefix)
