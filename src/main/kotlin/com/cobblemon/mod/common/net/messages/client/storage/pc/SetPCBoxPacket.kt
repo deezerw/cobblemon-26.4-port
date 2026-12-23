@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.net.messages.client.storage.pc
 
+import net.minecraft.core.HolderLookup
 import com.cobblemon.mod.common.api.net.NetworkPacket
 import com.cobblemon.mod.common.api.net.UnsplittablePacket
 import com.cobblemon.mod.common.api.storage.pc.PCBox
@@ -43,8 +44,8 @@ class SetPCBoxPacket internal constructor(val storeID: UUID, val boxNumber: Int,
         buffer.writeString(wallpaper.toString())
         buffer.writeMapK(map = pokemon) { (slot, pokemon) ->
             buffer.writeSizedInt(IntSize.U_BYTE, slot)
-            val subBuffer = RegistryFriendlyByteBuf(Unpooled.buffer(), buffer.registryAccess())
-            Pokemon.S2C_CODEC.encode(subBuffer, pokemon(buffer.registryAccess()))
+            val subBuffer = RegistryFriendlyByteBuf(Unpooled.buffer(), (buffer.registries() as HolderLookup.Provider))
+            Pokemon.S2C_CODEC.encode(subBuffer, pokemon((buffer.registries() as HolderLookup.Provider)))
             buffer.writeInt(subBuffer.readableBytes())
             buffer.writeBytes(subBuffer)
             subBuffer.release()
@@ -63,7 +64,7 @@ class SetPCBoxPacket internal constructor(val storeID: UUID, val boxNumber: Int,
                 val key = buffer.readSizedInt(IntSize.U_BYTE)
                 val subBuffer = buffer.readBytes(buffer.readInt())
                 key to {
-                    val pokemon = Pokemon.S2C_CODEC.decode(RegistryFriendlyByteBuf(subBuffer, buffer.registryAccess()))
+                    val pokemon = Pokemon.S2C_CODEC.decode(RegistryFriendlyByteBuf(subBuffer, (buffer.registries() as HolderLookup.Provider)))
                     subBuffer.release()
                     pokemon
                 }

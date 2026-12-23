@@ -145,8 +145,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:37 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:21:51 Unresolved reference 'ConfiguredFeature'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:89:42 Unresolved reference 'ConfiguredFeature'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/callback/PartySelectCallback.kt:151:101 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/callback/PartySelectCallback.kt:161:60 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/codec/MappedCodec.kt:19:1 Class 'MappedCodec' is not abstract and does not implement abstract members:
 fun <T : Any> encode(p0: A, p1: DynamicOps<T>, p2: T): DataResult<T>
 fun <T : Any> decode(p0: DynamicOps<T>, p1: T): DataResult<Pair<A, T>>
@@ -230,7 +228,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:324:30 Unresolved reference 'endBatch'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:334:54 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:338:31 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/MultiLineLabelK.kt:65:43 Unresolved reference 'string' on receiver of type 'FormattedText'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:48:39 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:48:39 Candidate 'fun <T> RegistryFriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): List<T>' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:48:77 Inapplicable candidate(s): fun decode(buffer: FriendlyByteBuf): Requirement
@@ -1336,25 +1333,12 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/NPCRenderWidget.kt:44:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
 fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:80:42 Method 'iterator()' is ambiguous for this expression. Applicable candidates:
-fun <T> Enumeration<T>.iterator(): Iterator<T>
-fun <T> Iterator<T>.iterator(): Iterator<T>
-fun <K, V> Map<out K, V>.iterator(): Iterator<Map.Entry<K, V>>
-fun <K, V> MutableMap<K, V>.iterator(): MutableIterator<MutableMap.MutableEntry<K, V>>
-fun CharSequence.iterator(): CharIterator
-fun BufferedInputStream.iterator(): ByteIterator
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:80:42 Unresolved reference 'string' on receiver of type 'FormattedText'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:90:47 Unresolved reference 'string' on receiver of type 'FormattedText'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:101:5 'extractWidgetRenderState' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:102:5 'extractWidgetRenderState' overrides nothing. Potential signatures for overriding:
 fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:124:42 Unresolved reference 'string' on receiver of type 'FormattedText'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:127:39 Unresolved reference 'string' on receiver of type 'FormattedText'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:128:104 Unresolved reference 'string' on receiver of type 'FormattedText'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:132:33 Unresolved reference 'string' on receiver of type 'FormattedText'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:143:51 Unresolved reference 'RenderPipelines'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:152:53 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:152:61 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:152:69 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:144:51 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:153:53 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:153:61 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:153:69 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PasturePokemonScrollList.kt:95:5 'extractWidgetRenderState' overrides nothing. Potential signatures for overriding:
 fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PasturePokemonScrollList.kt:109:49 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
@@ -1523,22 +1507,6 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/PokedexTooltip.kt:107:23 Argument type mismatch: actual type is '(String, ??? (Unknown type for value parameter string)) -> Optional<Style>', but '(String) -> Optional<Style>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/PokedexTooltip.kt:107:32 Cannot infer type for value parameter 'string'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/PokedexTooltip.kt:108:56 None of the following candidates is applicable:
-
-fun withStyle(updater: UnaryOperator<Style>): MutableComponent:
-  Argument type mismatch: actual type is 'String', but 'UnaryOperator<Style>' was expected.
-
-fun withStyle(patch: Style): MutableComponent:
-  Argument type mismatch: actual type is 'String', but 'Style' was expected.
-
-fun withStyle(vararg formats: ChatFormatting): MutableComponent:
-  Argument type mismatch: actual type is 'String', but 'ChatFormatting' was expected.
-
-fun withStyle(format: ChatFormatting): MutableComponent:
-  Argument type mismatch: actual type is 'String', but 'ChatFormatting' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/PokedexTooltip.kt:109:13 Return type mismatch: expected 'Optional<Style>', actual 'Optional<Unit>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/ScaledButton.kt:24:1 Class 'ScaledButton' is not abstract and does not implement abstract base class member:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/ScaledButton.kt:56:5 'extractContents' overrides nothing. Potential signatures for overriding:
@@ -1576,59 +1544,51 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/FormsWidget.kt:56:9 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:74:18 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:74:22 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:74:27 Unresolved reference 'string' on receiver of type 'FormattedText'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:75:26 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:116:5 Class 'InfoTextScrollWidget.TextSlot' is not abstract and does not implement abstract base class member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:117:5 Class 'InfoTextScrollWidget.TextSlot' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:117:9 'extractContent' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:118:9 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:68:1 Class 'MovesLearnsetWidget' is not abstract and does not implement abstract base class member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:69:1 Class 'MovesLearnsetWidget' is not abstract and does not implement abstract base class member:
 fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:211:5 'extractWidgetRenderState' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:212:5 'extractWidgetRenderState' overrides nothing. Potential signatures for overriding:
 fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:245:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:245:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:245:72 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:246:57 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:246:65 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:246:73 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:277:54 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:277:62 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:277:70 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:278:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:278:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:278:72 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:281:48 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:281:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:281:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:288:82 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:288:90 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:288:98 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:292:55 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:292:63 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:292:71 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:574:31 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:577:31 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:807:15 Class 'MovesLearnsetWidget.LearnsetMovesScrollingWidget.MoveEntrySlot' is not abstract and does not implement abstract base class member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:246:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:246:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:246:72 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:247:57 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:247:65 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:247:73 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:278:54 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:278:62 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:278:70 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:279:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:279:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:279:72 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:282:48 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:282:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:282:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:289:82 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:289:90 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:289:98 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:293:55 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:293:63 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:293:71 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:575:31 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:578:31 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:808:15 Class 'MovesLearnsetWidget.LearnsetMovesScrollingWidget.MoveEntrySlot' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:811:13 'extractContent' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:812:13 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:907:83 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:908:83 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:933:22 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:933:26 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:933:31 Unresolved reference 'string' on receiver of type 'FormattedText'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:934:30 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:975:9 Class 'MovesLearnsetWidget.MoveDescriptionWidget.TextSlot' is not abstract and does not implement abstract base class member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:976:9 Class 'MovesLearnsetWidget.MoveDescriptionWidget.TextSlot' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:976:13 'extractContent' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/MovesLearnsetWidget.kt:977:13 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/PokemonInfoWidget.kt:69:1 Class 'PokemonInfoWidget' is not abstract and does not implement abstract base class member:
 fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit
@@ -2043,39 +2003,35 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:459:17 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:473:17 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:480:30 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:483:24 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:489:68 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:490:54 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1170:5 'extractBackground' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:460:17 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:474:17 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:481:30 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:484:24 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:490:68 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:491:54 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1171:5 'extractBackground' overrides nothing. Potential signatures for overriding:
 fun extractBackground(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1173:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1174:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
 fun extractRenderState(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1238:44 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1238:52 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1238:60 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1277:5 'extractLabels' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1239:44 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1239:52 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1239:60 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1278:5 'extractLabels' overrides nothing. Potential signatures for overriding:
 fun extractLabels(graphics: GuiGraphicsExtractor): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1280:71 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1281:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
   Too many arguments for 'static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance'.
 
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1283:5 'hasClickedOutside' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1284:5 'hasClickedOutside' overrides nothing. Potential signatures for overriding:
 fun hasClickedOutside(mx: Double, my: Double): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1292:56 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1292:65 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1310:22 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1310:26 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1310:31 Unresolved reference 'string' on receiver of type 'FormattedText'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1311:30 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1350:9 Class 'TMMachineScreen.MoveDescriptionWidget.TextSlot' is not abstract and does not implement abstract base class member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1293:56 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1293:65 Too many arguments for 'fun hasClickedOutside(mx: Double, my: Double): Boolean'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1351:9 Class 'TMMachineScreen.MoveDescriptionWidget.TextSlot' is not abstract and does not implement abstract base class member:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1351:13 'extractContent' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1352:13 'extractContent' overrides nothing. Potential signatures for overriding:
 fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMPartySlotWidget.kt:35:1 Class 'TMPartySlotWidget' is not abstract and does not implement abstract base class member:
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
@@ -3120,8 +3076,8 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/i
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:19:64 Unresolved reference 'UniformGenerator'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:108:41 Argument type mismatch: actual type is 'ResourceKey<LootTable>', but 'Holder<LootTable>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:111:28 Unresolved reference 'UniformGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DataRegistrySyncPacket.kt:22:75 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DataRegistrySyncPacket.kt:31:80 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DataRegistrySyncPacket.kt:23:69 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DataRegistrySyncPacket.kt:32:74 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:72:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:72:55 Inapplicable candidate(s): static fun <E> newHashSetWithExpectedSize(expectedSize: Int): HashSet<E>
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:72:83 Too many arguments for 'fun <T> FriendlyByteBuf.readCollection(reader: (FriendlyByteBuf) -> T): List<T>'.
@@ -3136,11 +3092,11 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/n
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:96:91 Argument type mismatch: actual type is 'List<uninferred ??? (Unknown type for type parameter T)>', but 'Set<String>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/SpawnBaitRegistrySyncPacket.kt:26:32 Unresolved reference 'encode'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/SpawnBaitRegistrySyncPacket.kt:31:43 Unresolved reference 'decode'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/party/SetPartyPokemonPacket.kt:38:62 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCBoxPacket.kt:46:79 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCBoxPacket.kt:47:64 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCBoxPacket.kt:66:102 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCPokemonPacket.kt:37:62 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/party/SetPartyPokemonPacket.kt:39:56 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCBoxPacket.kt:47:73 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCBoxPacket.kt:48:58 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCBoxPacket.kt:67:96 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCPokemonPacket.kt:38:56 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokedex/scanner/PokedexUsageContext.kt:242:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -3682,6 +3638,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 51s
+BUILD FAILED in 50s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1

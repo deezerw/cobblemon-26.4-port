@@ -104,7 +104,7 @@ private fun wrapTooltipLine(line: MutableComponent, maxWidth: Int): List<Mutable
 
     return Minecraft.getInstance().font.splitter.splitLines(styled, maxWidth, Style.EMPTY).map { wrapped ->
         val component = Component.empty()
-        wrapped.visit({ style, string ->
+        wrapped.visitUnbounded({ style, string ->
             component.append(Component.literal(string).withStyle(style))
             Optional.empty<Unit>()
         }, Style.EMPTY)

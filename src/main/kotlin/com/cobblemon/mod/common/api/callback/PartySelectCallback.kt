@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.callback
 
+import net.minecraft.core.HolderLookup
 import com.cobblemon.mod.common.util.readList
 import com.cobblemon.mod.common.util.writeCollection
 import com.cobblemon.mod.common.Cobblemon
@@ -148,7 +149,7 @@ open class PartySelectPokemonDTO(
     )
 
     constructor(buffer: RegistryFriendlyByteBuf): this(
-        pokemonProperties = PokemonProperties().loadFromNBT(buffer.readNbt() as CompoundTag, buffer.registryAccess()),
+        pokemonProperties = PokemonProperties().loadFromNBT(buffer.readNbt() as CompoundTag, (buffer.registries() as HolderLookup.Provider)),
         aspects = buffer.readList { it.readString() }.toSet(),
         heldItem = buffer.readItemStack(),
         currentHealth = buffer.readInt(),
@@ -158,7 +159,7 @@ open class PartySelectPokemonDTO(
     )
 
     fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {
-        buffer.writeNbt(pokemonProperties.saveToNBT(buffer.registryAccess()))
+        buffer.writeNbt(pokemonProperties.saveToNBT((buffer.registries() as HolderLookup.Provider)))
         buffer.writeCollection(aspects) { _, aspect -> buffer.writeString(aspect) }
         buffer.writeItemStack(heldItem)
         buffer.writeInt(currentHealth)

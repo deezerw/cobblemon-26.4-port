@@ -45,3 +45,7 @@ val net.minecraft.core.BlockPos.bottomCenter: net.minecraft.world.phys.Vec3
 /** BlockPos.getCenter was removed in 26.x; same value as Vec3.atCenterOf. */
 val net.minecraft.core.BlockPos.center: net.minecraft.world.phys.Vec3
     get() = net.minecraft.world.phys.Vec3.atCenterOf(this)
+
+/** FormattedText.getString() no-arg was removed in 26.x; concatenates all content. shortcut: no length cap, add one if huge text shows up. */
+val net.minecraft.network.chat.FormattedText.string: String
+    get() = getString(Int.MAX_VALUE)

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.npc.widgets
 
+import com.cobblemon.mod.common.util.string
 import com.cobblemon.mod.common.client.render.gui.hasShiftDown
 import com.cobblemon.mod.common.api.gui.blitk
 import com.cobblemon.mod.common.api.text.text

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.pokedex.widgets
 
+import com.cobblemon.mod.common.util.string
 import net.minecraft.core.Holder
 import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonSounds

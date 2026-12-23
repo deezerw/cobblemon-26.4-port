@@ -59,3 +59,4 @@ and the feature list below is checked off.
   - Worldgen: FeaturePlaceContext, BlockStateConfiguration, ConfiguredFeature, PlacementModifierType, NoneFeatureConfiguration are not in the 26.4 jar at those names.
   - Rendering: 255 'extractRenderState' arg-count errors, 47 'extractWidgetRenderState', MultiBufferSource 99, getBuffer 31; needs the submit/RenderState pipeline.
 - Tick (04:1x): BlockPos.center shim (Vec3.atCenterOf) + imports in affected files. 2156 errors.
+- Tick (04:3x): FormattedText.string shim (getString(Int.MAX_VALUE), shortcut: no length cap); buffer.registryAccess() -> registries() as HolderLookup.Provider (shortcut: cast assumes the server registry is a HolderLookup.Provider, true in practice); PokedexTooltip visit -> visitUnbounded. 2130 errors.
