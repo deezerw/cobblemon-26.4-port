@@ -4,9 +4,7 @@
   "size": 3,
   "targets": [
     {
-      "state": {
-        "Name": "cobblemon:dripstone_moon_stone_ore"
-      },
+      "state": "cobblemon:dripstone_moon_stone_ore",
       "target": {
         "predicate_type": "minecraft:tag_match",
         "tag": "cobblemon:dripstone_replaceables"

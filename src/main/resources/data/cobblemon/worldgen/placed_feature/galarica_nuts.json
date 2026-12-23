@@ -17,8 +17,8 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "cobblemon:galarica_nut_bush",
-          "Properties": {
+          "id": "cobblemon:galarica_nut_bush",
+          "properties": {
             "age": "3"
           }
         }
@@ -50,10 +50,7 @@
       "type": "minecraft:block_predicate_filter",
       "predicate": {
         "type": "minecraft:would_survive",
-        "state": {
-          "Name": "cobblemon:galarica_nut_bush",
-          "Properties": {}
-        }
+        "state": "cobblemon:galarica_nut_bush"
       }
     },
     {

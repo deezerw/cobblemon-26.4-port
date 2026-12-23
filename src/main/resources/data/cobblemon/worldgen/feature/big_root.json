@@ -1,10 +1,7 @@
 {
   "type": "minecraft:simple_block",
   "to_place": {
-    "type": "minecraft:simple_state_provider",
-    "state": {
-      "Name": "cobblemon:big_root",
-      "Properties": {}
-    }
+    "type": "minecraft:simple",
+    "state": "cobblemon:big_root"
   }
 }

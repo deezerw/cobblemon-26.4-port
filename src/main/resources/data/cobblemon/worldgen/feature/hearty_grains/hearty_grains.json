@@ -1,13 +1,13 @@
 {
   "type": "minecraft:simple_block",
   "to_place": {
-    "type": "minecraft:weighted_state_provider",
+    "type": "minecraft:weighted",
     "entries": [
       {
         "weight": 6,
         "data": {
-          "Name": "cobblemon:hearty_grains",
-          "Properties": {
+          "id": "cobblemon:hearty_grains",
+          "properties": {
             "waterlogged": "true",
             "age": "6",
             "half": "lower"
@@ -17,8 +17,8 @@
       {
         "weight": 3,
         "data": {
-          "Name": "cobblemon:hearty_grains",
-          "Properties": {
+          "id": "cobblemon:hearty_grains",
+          "properties": {
             "waterlogged": "true",
             "age": "5",
             "half": "lower"
@@ -28,8 +28,8 @@
       {
         "weight": 3,
         "data": {
-          "Name": "cobblemon:hearty_grains",
-          "Properties": {
+          "id": "cobblemon:hearty_grains",
+          "properties": {
             "waterlogged": "true",
             "age": "4",
             "half": "lower"

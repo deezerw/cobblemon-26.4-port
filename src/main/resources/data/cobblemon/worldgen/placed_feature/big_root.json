@@ -80,10 +80,7 @@
       "type": "minecraft:block_predicate_filter",
       "predicate": {
         "type": "minecraft:would_survive",
-        "state": {
-          "Name": "cobblemon:big_root",
-          "Properties": {}
-        }
+        "state": "cobblemon:big_root"
       }
     }
   ]

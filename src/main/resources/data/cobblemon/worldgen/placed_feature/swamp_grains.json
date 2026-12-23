@@ -25,8 +25,8 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "cobblemon:hearty_grains",
-          "Properties": {
+          "id": "cobblemon:hearty_grains",
+          "properties": {
             "waterlogged": "true",
             "age": "6",
             "half": "lower"
@@ -56,8 +56,8 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "cobblemon:hearty_grains",
-          "Properties": {
+          "id": "cobblemon:hearty_grains",
+          "properties": {
             "waterlogged": "true",
             "age": "6",
             "half": "lower"

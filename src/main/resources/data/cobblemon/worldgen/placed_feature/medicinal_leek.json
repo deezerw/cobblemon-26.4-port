@@ -59,8 +59,8 @@
           {
             "type": "minecraft:would_survive",
             "state": {
-              "Name": "cobblemon:medicinal_leek",
-              "Properties": {
+              "id": "cobblemon:medicinal_leek",
+              "properties": {
                 "age": "0"
               }
             }

@@ -33,8 +33,8 @@
           {
             "type": "minecraft:would_survive",
             "state": {
-              "Name": "cobblemon:revival_herb",
-              "Properties": {
+              "id": "cobblemon:revival_herb",
+              "properties": {
                 "is_wild": "true"
               }
             }
@@ -69,8 +69,8 @@
           {
             "type": "minecraft:would_survive",
             "state": {
-              "Name": "cobblemon:revival_herb",
-              "Properties": {
+              "id": "cobblemon:revival_herb",
+              "properties": {
                 "is_wild": "true"
               }
             }
@@ -85,8 +85,8 @@
               {
                 "type": "minecraft:would_survive",
                 "state": {
-                  "Name": "cobblemon:revival_herb",
-                  "Properties": {
+                  "id": "cobblemon:revival_herb",
+                  "properties": {
                     "is_wild": "true"
                   }
                 }

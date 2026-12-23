@@ -1,10 +1,10 @@
 {
   "type": "minecraft:simple_block",
   "to_place": {
-    "type": "minecraft:simple_state_provider",
+    "type": "minecraft:simple",
     "state": {
-      "Name": "cobblemon:revival_herb",
-      "Properties": {
+      "id": "cobblemon:revival_herb",
+      "properties": {
         "age": "8",
         "is_wild": "true"
       }

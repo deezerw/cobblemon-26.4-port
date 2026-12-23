@@ -1,8 +1,8 @@
 {
   "type": "cobblemon:mint",
   "state": {
-    "Name": "cobblemon:white_mint",
-    "Properties": {
+    "id": "cobblemon:white_mint",
+    "properties": {
       "is_wild": "true"
     }
   }

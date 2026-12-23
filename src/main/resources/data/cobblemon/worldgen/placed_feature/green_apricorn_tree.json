@@ -5,9 +5,7 @@
       "type": "minecraft:block_predicate_filter",
       "predicate": {
         "type": "minecraft:would_survive",
-        "state": {
-          "Name": "cobblemon:green_apricorn_sapling"
-        }
+        "state": "cobblemon:green_apricorn_sapling"
       }
     }
   ]

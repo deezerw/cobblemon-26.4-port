@@ -1,6 +1,4 @@
 {
   "type": "cobblemon:type_gem",
-  "state": {
-    "Name": "cobblemon:deepslate_crystal_core"
-  }
+  "state": "cobblemon:deepslate_crystal_core"
 }
