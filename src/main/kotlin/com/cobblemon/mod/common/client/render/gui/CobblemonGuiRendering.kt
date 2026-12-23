@@ -272,7 +272,7 @@ object GuiModelLighting {
     @JvmStatic
     fun setup(light0: Vector3f, light1: Vector3f) {
         val device = RenderSystem.getDevice()
-        val buf = buffer ?: device.createBuffer({ "Cobblemon GUI lighting UBO" }, GpuBuffer.USAGE_UNIFORM or GpuBuffer.USAGE_COPY_DST, size).also { buffer = it }
+        val buf = buffer ?: device.createBuffer(java.util.function.Supplier { "Cobblemon GUI lighting UBO" }, GpuBuffer.USAGE_UNIFORM or GpuBuffer.USAGE_COPY_DST, size.toLong()).also { buffer = it }
         MemoryStack.stackPush().use { stack ->
             val bytes = Std140Builder.onStack(stack, Lighting.UBO_SIZE)
                 .putVec3(Vector3f(light0).normalize())

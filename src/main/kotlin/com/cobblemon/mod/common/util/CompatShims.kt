@@ -49,3 +49,10 @@ val net.minecraft.core.BlockPos.center: net.minecraft.world.phys.Vec3
 /** FormattedText.getString() no-arg was removed in 26.x; concatenates all content. shortcut: no length cap, add one if huge text shows up. */
 val net.minecraft.network.chat.FormattedText.string: String
     get() = getString(Int.MAX_VALUE)
+
+/**
+ * A network codec for a value that has a [Codec], as ByteBufCodecs.fromCodec(codec) was in 1.21.1: the value travels as
+ * an NBT tag. 26.x makes this a codec operation applied to the tag stream codec.
+ */
+fun <V : Any> codecStreamCodec(codec: com.mojang.serialization.Codec<V>): net.minecraft.network.codec.StreamCodec<io.netty.buffer.ByteBuf, V> =
+    net.minecraft.network.codec.ByteBufCodecs.TAG.apply(net.minecraft.network.codec.ByteBufCodecs.fromCodec(net.minecraft.nbt.NbtOps.INSTANCE, codec))

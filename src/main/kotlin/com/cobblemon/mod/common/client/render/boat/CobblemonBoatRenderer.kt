@@ -77,9 +77,9 @@ class CobblemonBoatRenderer(ctx: EntityRendererProvider.Context, private val has
         val (identifier, entityModel) = this.boatModels[state.boatType]!!
         matrices.scale(-1F, -1F, 1F)
         matrices.rotate(Axis.YP.rotationDegrees(90F))
-        submitNodeCollector.submitModel(entityModel, state, matrices, identifier, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor, null)
+        submitNodeCollector.submitModel(entityModel, state, matrices, identifier, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor)
         if (!state.isUnderWater) {
-            submitNodeCollector.submitModel(waterPatchModel, net.minecraft.util.Unit.INSTANCE, matrices, identifier, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor, null)
+            submitNodeCollector.submitModel(waterPatchModel, net.minecraft.util.Unit.INSTANCE, matrices, identifier, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor)
         }
         matrices.popPose()
         super.submit(state, matrices, submitNodeCollector, camera)

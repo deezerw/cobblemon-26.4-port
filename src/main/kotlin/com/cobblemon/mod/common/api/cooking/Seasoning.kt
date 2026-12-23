@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.cooking
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.cobblemon.mod.common.api.conditional.ITEM_REGISTRY_LIKE_CODEC
 import com.cobblemon.mod.common.api.conditional.RegistryLikeCondition
 import com.cobblemon.mod.common.api.conditional.RegistryLikeIdentifierCondition
@@ -58,6 +59,6 @@ data class Seasoning(
             }
         }
 
-        val STREAM_CODEC: StreamCodec<ByteBuf, Seasoning> = ByteBufCodecs.fromCodec(CODEC)
+        val STREAM_CODEC: StreamCodec<ByteBuf, Seasoning> = codecStreamCodec(CODEC)
     }
 }

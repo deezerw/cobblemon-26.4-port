@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.item.components
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.mojang.serialization.Codec
 import net.minecraft.util.ARGB
 import io.netty.buffer.ByteBuf
@@ -26,7 +27,7 @@ class FoodColourComponent(
 ) {
     companion object {
         val CODEC: Codec<FoodColourComponent> = DyeColor.CODEC.listOf().xmap(::FoodColourComponent, FoodColourComponent::colours)
-        val PACKET_CODEC: StreamCodec<ByteBuf, FoodColourComponent> = ByteBufCodecs.fromCodec(CODEC)
+        val PACKET_CODEC: StreamCodec<ByteBuf, FoodColourComponent> = codecStreamCodec(CODEC)
 
         private val COLORS = mapOf<DyeColor, Int>(
             DyeColor.WHITE to ARGB.color(255, 255, 255, 255),

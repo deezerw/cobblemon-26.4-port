@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.item.components
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.cobblemon.mod.common.api.cooking.Flavour
 import com.cobblemon.mod.common.client.pot.CookingQuality
 import com.mojang.serialization.Codec
@@ -26,7 +27,7 @@ data class FlavourComponent(
             ).apply(builder) { map -> FlavourComponent(map.mapKeys { Flavour.valueOf(it.key) }) }
         }
 
-        val PACKET_CODEC: StreamCodec<ByteBuf, FlavourComponent> = ByteBufCodecs.fromCodec(CODEC)
+        val PACKET_CODEC: StreamCodec<ByteBuf, FlavourComponent> = codecStreamCodec(CODEC)
     }
 
     fun getQuality(): CookingQuality {

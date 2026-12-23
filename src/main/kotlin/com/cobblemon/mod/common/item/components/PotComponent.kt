@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.item.components
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.cobblemon.mod.common.CobblemonItemComponents
 import com.mojang.serialization.Codec
 import io.netty.buffer.ByteBuf
@@ -22,7 +23,7 @@ class PotComponent(val potItem: ItemStack) { // No nullable ItemStack
         val CODEC: Codec<PotComponent> = ItemStack.CODEC.xmap(::PotComponent, PotComponent::potItem)
 
         // StreamCodec for network synchronization
-        val PACKET_CODEC: StreamCodec<ByteBuf, PotComponent> = ByteBufCodecs.fromCodec(CODEC)
+        val PACKET_CODEC: StreamCodec<ByteBuf, PotComponent> = codecStreamCodec(CODEC)
 
         // Fetch component from stack
         fun getFrom(stack: ItemStack): PotComponent? {

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.item.components
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.cobblemon.mod.common.api.cooking.SerializableMobEffectInstance
 import com.mojang.serialization.Codec
 import com.mojang.serialization.codecs.RecordCodecBuilder
@@ -26,7 +27,7 @@ data class MobEffectsComponent(
             ).apply(builder, ::MobEffectsComponent)
         }
 
-        val PACKET_CODEC: StreamCodec<ByteBuf, MobEffectsComponent> = ByteBufCodecs.fromCodec(CODEC)
+        val PACKET_CODEC: StreamCodec<ByteBuf, MobEffectsComponent> = codecStreamCodec(CODEC)
     }
 
     override fun equals(other: Any?): Boolean =

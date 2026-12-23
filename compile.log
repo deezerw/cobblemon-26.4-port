@@ -142,14 +142,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:37 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:21:51 Unresolved reference 'ConfiguredFeature'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:89:42 Unresolved reference 'ConfiguredFeature'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/cooking/Seasoning.kt:61:75 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<Seasoning>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/cooking/effects/CleanseAllEffect.kt:19:5 'isInstantenous' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/cooking/effects/CleanseAllEffect.kt:20:5 'applyInstantenousEffect' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/cooking/effects/CleanseNegativeEffect.kt:19:5 'isInstantenous' overrides nothing.
@@ -157,14 +149,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/data/ArbitrarilyMappedSerializableCompanion.kt:51:70 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of class RegisteredSubtype<T>)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/drop/CommandDropEntry.kt:43:13 Argument type mismatch: actual type is 'CommandSourceStack?', but 'CommandSourceStack' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/drop/ItemDropEntry.kt:60:76 Smart cast to 'TypeVariable(T)' is impossible, because 'components' is a property that has an open or custom getter.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fishing/SpawnBait.kt:57:42 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<SpawnBait>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:180:16 Unresolved reference 'toFlatList' on receiver of type 'MutableComponent'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:209:103 Unresolved reference 'MultiBufferSource.BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:256:36 Unresolved reference 'getBuffer'.
@@ -597,42 +581,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DisplayCaseRenderer.kt:161:27 Unresolved reference 'BedItem'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:105:68 No value passed for parameter 'outlineColor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:143:41 Unresolved reference 'getLightCoords'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/boat/CobblemonBoatRenderer.kt:80:29 None of the following candidates is applicable:
-
-fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, renderType: RenderType, lightCoords: Int, overlayCoords: Int, tintedColor: Int, uvMapping: UvMapping?, outlineColor: Int): Unit:
-  No value passed for parameter 'outlineColor'.
-  Argument type mismatch: actual type is 'Identifier', but 'RenderType' was expected.
-
-fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, renderType: RenderType, lightCoords: Int, overlayCoords: Int, outlineColor: Int): Unit:
-  Too many arguments for 'fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, renderType: RenderType, lightCoords: Int, overlayCoords: Int, outlineColor: Int): Unit'.
-  Argument type mismatch: actual type is 'Identifier', but 'RenderType' was expected.
-
-fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, texture: Identifier, lightCoords: Int, overlayCoords: Int, outlineColor: Int): Unit:
-  Too many arguments for 'fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, texture: Identifier, lightCoords: Int, overlayCoords: Int, outlineColor: Int): Unit'.
-
-fun <S : Any> submitModel(model: Model<S>, state: S, poseStack: PoseStack, lightCoords: Int, overlayCoords: Int, tintedColor: Int, sprite: SpriteId, sprites: SpriteGetter, outlineColor: Int): Unit:
-  No value passed for parameter 'outlineColor'.
-  Argument type mismatch: actual type is 'Identifier', but 'Int' was expected.
-  Argument type mismatch: actual type is 'Int', but 'SpriteId' was expected.
-  Null cannot be a value of a non-null type 'SpriteGetter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/boat/CobblemonBoatRenderer.kt:82:33 None of the following candidates is applicable:
-
-fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, renderType: RenderType, lightCoords: Int, overlayCoords: Int, tintedColor: Int, uvMapping: UvMapping?, outlineColor: Int): Unit:
-  No value passed for parameter 'outlineColor'.
-  Argument type mismatch: actual type is 'Identifier', but 'RenderType' was expected.
-
-fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, renderType: RenderType, lightCoords: Int, overlayCoords: Int, outlineColor: Int): Unit:
-  Too many arguments for 'fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, renderType: RenderType, lightCoords: Int, overlayCoords: Int, outlineColor: Int): Unit'.
-  Argument type mismatch: actual type is 'Identifier', but 'RenderType' was expected.
-
-fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, texture: Identifier, lightCoords: Int, overlayCoords: Int, outlineColor: Int): Unit:
-  Too many arguments for 'fun <S : Any> submitModel(model: Model<in S>, state: S, poseStack: PoseStack, texture: Identifier, lightCoords: Int, overlayCoords: Int, outlineColor: Int): Unit'.
-
-fun <S : Any> submitModel(model: Model<S>, state: S, poseStack: PoseStack, lightCoords: Int, overlayCoords: Int, tintedColor: Int, sprite: SpriteId, sprites: SpriteGetter, outlineColor: Int): Unit:
-  No value passed for parameter 'outlineColor'.
-  Argument type mismatch: actual type is 'Identifier', but 'Int' was expected.
-  Argument type mismatch: actual type is 'Int', but 'SpriteId' was expected.
-  Null cannot be a value of a non-null type 'SpriteGetter'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/ItemColor.kt:60:29 Unresolved reference 'ID_MAPPER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/PokeBaitItemColorProvider.kt:23:32 Unresolved reference 'textureDiffuseColor' on receiver of type 'DyeColor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/PokeBaitItemColorProvider.kt:24:34 Unresolved reference 'textureDiffuseColor' on receiver of type 'DyeColor'.
@@ -659,12 +607,12 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun createBuffer(label: Supplier<String>?, usage: Int, size: Long): GpuBuffer
 fun createBuffer(label: Supplier<String>?, usage: Int, data: ByteBuffer): GpuBuffer:
   Argument type mismatch: actual type is 'Long', but 'ByteBuffer' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:83 Unresolved reference 'GpuBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:83 Argument type mismatch: actual type is 'BigInteger', but 'Int' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:110 Unresolved reference 'GpuBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:142 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:142 Candidate 'fun <T> T.also(block: (T) -> Unit): T' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:147 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:111 Unresolved reference 'GpuBuffer'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:111 Argument type mismatch: actual type is 'BigInteger', but 'Int' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:138 Unresolved reference 'GpuBuffer'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:179 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:179 Candidate 'fun <T> T.also(block: (T) -> Unit): T' is inapplicable because of a receiver type mismatch.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:184 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:33:96 No value passed for parameter 'repeat'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:34:98 No value passed for parameter 'repeat'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonModelPredicateRegistry.kt:47:40 Unresolved reference 'ID_MAPPER'.
@@ -796,102 +744,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/i
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/MedicinalLeekItem.kt:33:30 Unresolved reference 'PlaceOnWaterBlockItem'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/VivichokeItem.kt:17:33 Unresolved reference 'PlaceOnWaterBlockItem'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/VivichokeItem.kt:24:30 Unresolved reference 'PlaceOnWaterBlockItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/BaitEffectsComponent.kt:30:86 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<BaitEffectsComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/FlavourComponent.kt:29:82 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<FlavourComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/FoodColourComponent.kt:29:85 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<FoodColourComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/FoodComponent.kt:29:79 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<FoodComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/HeldItemEffectComponent.kt:27:89 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<HeldItemEffectComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/IngredientComponent.kt:28:27 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<IngredientComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/MobEffectsComponent.kt:29:85 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<MobEffectsComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/PokemonItemComponent.kt:33:86 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<PokemonItemComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/PotComponent.kt:25:78 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<PotComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/RideBoostsComponent.kt:36:85 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<RideBoostsComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/RodBaitComponent.kt:30:82 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<RodBaitComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/TMMoveComponent.kt:35:81 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<TMMoveComponent>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/interactive/BerryJuiceItem.kt:69:24 None of the following candidates is applicable:
 
 fun drop(itemStack: ItemStack, thrownFromHand: Boolean, prediction: Prediction): ItemEntity?:
@@ -914,24 +766,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/i
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:19:64 Unresolved reference 'UniformGenerator'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:108:41 Argument type mismatch: actual type is 'ResourceKey<LootTable>', but 'Holder<LootTable>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:111:28 Unresolved reference 'UniformGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/SpawnBaitRegistrySyncPacket.kt:26:32 Unresolved reference 'encode'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/SpawnBaitRegistrySyncPacket.kt:31:43 Unresolved reference 'decode'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/EVs.kt:119:69 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<EVs>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/IVs.kt:84:69 None of the following candidates is applicable:
-
-static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
-  No value passed for parameter 'codec'.
-  Argument type mismatch: actual type is 'Codec<IVs>', but 'DynamicOps<uninferred T (of fun <T : Any, B : ByteBuf, V : Any> fromCodec)>' was expected.
-
-static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
-  No value passed for parameter 'accounter'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:842:27 No value passed for parameter 'sendToSwingingEntity'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:842:60 Argument type mismatch: actual type is 'Boolean', but 'SwingAnimation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/activestate/PokemonState.kt:208:75 Unresolved reference 'CANDLE_FALL'.

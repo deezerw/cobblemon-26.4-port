@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.item.components
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonItemComponents
 import com.cobblemon.mod.common.CobblemonItems
@@ -32,7 +33,7 @@ data class TMMoveComponent(val moveName: String) {
             ).apply(instance) { moveName -> TMMoveComponent(moveName) }
         }
 
-        val PACKET_CODEC: StreamCodec<ByteBuf, TMMoveComponent> = ByteBufCodecs.fromCodec(CODEC)
+        val PACKET_CODEC: StreamCodec<ByteBuf, TMMoveComponent> = codecStreamCodec(CODEC)
 
         fun getTMMove(stack: ItemStack): MoveTemplate? {
             return stack.get(CobblemonItemComponents.TM_MOVE)?.moveName?.let(Moves::getByNameOrDummy)

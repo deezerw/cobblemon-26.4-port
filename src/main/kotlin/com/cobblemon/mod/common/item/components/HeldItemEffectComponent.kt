@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.item.components
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.mojang.serialization.Codec
 import com.mojang.serialization.codecs.RecordCodecBuilder
 import io.netty.buffer.ByteBuf
@@ -24,7 +25,7 @@ data class HeldItemEffectComponent(val showdownId: String, val consumed: Boolean
             ).apply(builder, ::HeldItemEffectComponent)
         }
 
-        val PACKET_CODEC: StreamCodec<ByteBuf, HeldItemEffectComponent> = ByteBufCodecs.fromCodec(CODEC)
+        val PACKET_CODEC: StreamCodec<ByteBuf, HeldItemEffectComponent> = codecStreamCodec(CODEC)
     }
 
     override fun toString(): String { return showdownId }

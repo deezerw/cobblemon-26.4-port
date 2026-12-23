@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.pokemon
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.pokemon.stats.Stat
 import com.cobblemon.mod.common.api.pokemon.stats.Stats
@@ -81,6 +82,6 @@ class IVs : PokemonStats() {
         }
 
         @JvmStatic
-        val STREAM_CODEC: StreamCodec<ByteBuf, IVs> = ByteBufCodecs.fromCodec(CODEC)
+        val STREAM_CODEC: StreamCodec<ByteBuf, IVs> = codecStreamCodec(CODEC)
     }
 }

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.item.components
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.mojang.serialization.Codec
 import com.mojang.serialization.codecs.RecordCodecBuilder
 import io.netty.buffer.ByteBuf
@@ -27,7 +28,7 @@ class RodBaitComponent(val stack: ItemStack = ItemStack.EMPTY) {
             ItemStack.CODEC.optionalFieldOf("stack", ItemStack.EMPTY).forGetter { it.stack }
         ).apply(builder) { stack -> RodBaitComponent(stack) } }
 
-        val PACKET_CODEC: StreamCodec<ByteBuf, RodBaitComponent> = ByteBufCodecs.fromCodec(CODEC)
+        val PACKET_CODEC: StreamCodec<ByteBuf, RodBaitComponent> = codecStreamCodec(CODEC)
     }
 
     override fun hashCode() = ItemStack.hashItemAndComponents(stack)

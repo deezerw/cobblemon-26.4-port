@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.item.components
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.mojang.serialization.Codec
 import io.netty.buffer.ByteBuf
 import net.minecraft.network.codec.ByteBufCodecs
@@ -25,7 +26,7 @@ class IngredientComponent(
             .xmap(::IngredientComponent, IngredientComponent::ingredientIds)
 
         val PACKET_CODEC: StreamCodec<ByteBuf, IngredientComponent> =
-            ByteBufCodecs.fromCodec(CODEC)
+            codecStreamCodec(CODEC)
     }
 
     override fun equals(other: Any?): Boolean {

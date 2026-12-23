@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.fishing
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.cobblemon.mod.common.api.conditional.ITEM_REGISTRY_LIKE_CODEC
 import com.cobblemon.mod.common.api.conditional.RegistryLikeCondition
 import com.cobblemon.mod.common.api.events.CobblemonEvents
@@ -54,7 +55,7 @@ class SpawnBait(
             ).apply(instance, ::SpawnBait)
         }
 
-        val STREAM_CODEC = ByteBufCodecs.fromCodec(CODEC)
+        val STREAM_CODEC = codecStreamCodec(CODEC)
     }
 
     object Effects {

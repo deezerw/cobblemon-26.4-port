@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.item.components
 
+import com.cobblemon.mod.common.util.codecStreamCodec
 import com.cobblemon.mod.common.api.fishing.SpawnBait
 import com.mojang.serialization.Codec
 import io.netty.buffer.ByteBuf
@@ -27,7 +28,7 @@ class BaitEffectsComponent(
 ) {
     companion object {
         val CODEC: Codec<BaitEffectsComponent> = Identifier.CODEC.listOf().xmap(::BaitEffectsComponent, BaitEffectsComponent::effects)
-        val PACKET_CODEC: StreamCodec<ByteBuf, BaitEffectsComponent> = ByteBufCodecs.fromCodec(CODEC)
+        val PACKET_CODEC: StreamCodec<ByteBuf, BaitEffectsComponent> = codecStreamCodec(CODEC)
     }
 
     override fun equals(other: Any?): Boolean {
