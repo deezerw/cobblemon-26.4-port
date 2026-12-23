@@ -69,7 +69,8 @@ import com.cobblemon.mod.common.client.render.gui.translate
 import com.cobblemon.mod.common.client.render.gui.scale
 import com.cobblemon.mod.common.client.render.gui.mulPose
 
-class BattleOverlay : Gui(Minecraft.getInstance()), Schedulable {
+class BattleOverlay : Schedulable {
+    private val minecraft: Minecraft = Minecraft.getInstance()
     companion object {
         const val MAX_OPACITY = 1.0
         const val MIN_OPACITY = 0.5
@@ -124,7 +125,7 @@ class BattleOverlay : Gui(Minecraft.getInstance()), Schedulable {
     var hidePortraits = false
     override val schedulingTracker = SchedulingTracker()
 
-    override fun extractRenderState(context: GuiGraphicsExtractor, tickCounter: DeltaTracker) {
+    fun extractRenderState(context: GuiGraphicsExtractor, tickCounter: DeltaTracker) {
         val tickDelta = tickCounter.realtimeDeltaTicks.takeIf { !Minecraft.getInstance()!!.isPaused } ?: 0F
         schedulingTracker.update(tickDelta / 20F)
         passedSeconds += tickDelta / 20

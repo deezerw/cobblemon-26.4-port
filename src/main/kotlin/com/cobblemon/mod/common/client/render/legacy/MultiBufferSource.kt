@@ -18,4 +18,10 @@ import net.minecraft.client.renderer.rendertype.RenderType
  */
 interface MultiBufferSource {
     fun getBuffer(renderType: RenderType): VertexConsumer
+
+    /** Flushes the batch. Deferred sources flush with the frame, so this does nothing for them. */
+    fun endBatch() {}
+
+    /** The 1.21.1 name for the batching source, kept so the render code keeps its signatures. */
+    interface BufferSource : MultiBufferSource
 }

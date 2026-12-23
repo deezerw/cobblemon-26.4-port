@@ -86,12 +86,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/drop/CommandDropEntry.kt:43:13 Argument type mismatch: actual type is 'CommandSourceStack?', but 'CommandSourceStack' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/drop/ItemDropEntry.kt:60:76 Smart cast to 'TypeVariable(T)' is impossible, because 'components' is a property that has an open or custom getter.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:180:16 Unresolved reference 'toFlatList' on receiver of type 'MutableComponent'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:209:103 Unresolved reference 'MultiBufferSource.BufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:256:36 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:262:27 Unresolved reference 'endBatch'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:281:91 Unresolved reference 'MultiBufferSource.BufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:316:39 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:324:30 Unresolved reference 'endBatch'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/MoLangFunctions.kt:494:11 Return type mismatch: expected 'Any', actual 'MoValue?'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/GeneralMoLangFunctions.kt:119:60 Argument type mismatch: actual type is 'CommandSourceStack?', but 'CommandSourceStack' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/PlayerMoLangFunctions.kt:142:28 No value passed for parameter 'prediction'.
@@ -348,37 +342,14 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/NPCClientDelegate.kt:51:82 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'animation'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/entity/PokemonClientDelegate.kt:170:40 No value passed for parameter 'sendToSwingingEntity'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PartyOverlay.kt:54:22 No value passed for parameter 'hud'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PartyOverlay.kt:54:22 No value passed for parameter 'guiRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PartyOverlay.kt:87:35 Unresolved reference 'hideGui' on receiver of type 'Options'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PartyOverlay.kt:129:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(deltaTracker: DeltaTracker, shouldRenderLevel: Boolean, resourcesLoaded: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:61:48 Unresolved reference 'BufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:101:48 Unresolved reference 'BufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:107:91 Unresolved reference 'MultiBufferSource.BufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:175:39 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:184:30 Unresolved reference 'endBatch'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:191:22 Unresolved reference 'endBatch'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:38:29 No value passed for parameter 'hud'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:38:29 No value passed for parameter 'guiRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:81:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(deltaTracker: DeltaTracker, shouldRenderLevel: Boolean, resourcesLoaded: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:89:31 Unresolved reference 'hideGui' on receiver of type 'Options'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:236:55 Expression 'xpos' of type 'Double' cannot be invoked as a function. Function 'invoke()' is not found.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:237:55 Expression 'ypos' of type 'Double' cannot be invoked as a function. Function 'invoke()' is not found.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:237:55 Cannot access 'field xpos: Double': it is private in 'net.minecraft.client.MouseHandler'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/RideControlsOverlay.kt:238:55 Cannot access 'field ypos: Double': it is private in 'net.minecraft.client.MouseHandler'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:129:5 'extractListItems' overrides nothing. Potential signatures for overriding:
 fun extractListItems(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:39 Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:47 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:55 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:64 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:72:23 No value passed for parameter 'hud'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:72:23 No value passed for parameter 'guiRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:127:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
-fun extractRenderState(deltaTracker: DeltaTracker, shouldRenderLevel: Boolean, resourcesLoaded: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:516:95 Unresolved reference 'MultiBufferSource.BufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:530:36 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:534:23 Unresolved reference 'endBatch'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:128:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
 fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:181:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
@@ -475,7 +446,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:271:62 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/Summary.kt:720:54 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/EvolutionSelectScreen.kt:70:9 'extractWidgetRenderState' hides member of supertype 'SummaryScrollList' and needs an 'override' modifier.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/ModelWidget.kt:132:24 Unresolved reference 'MultiBufferSource.BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/stats/StatWidget.kt:39:34 Unresolved reference 'Tesselator'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/MovesScrollingWidget.kt:88:9 'extractWidgetRenderState' hides member of supertype 'ScrollingWidget' and needs an 'override' modifier.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:460:17 Cannot access 'field visible: Boolean': it is protected in 'net.minecraft.client.gui.components.AbstractWidget'.
@@ -496,7 +466,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun extractContents(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:178:58 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:462:54 Null cannot be a value of a non-null type 'Screen'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/PartySendBinding.kt:99:67 Unresolved reference 'hideGui' on receiver of type 'Options'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueClosedHandler.kt:18:36 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueClosedHandler.kt:20:37 Null cannot be a value of a non-null type 'Screen'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueOpenedHandler.kt:18:36 Unresolved reference 'screen' on receiver of type 'Minecraft'.
@@ -517,33 +486,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:106:68 No value passed for parameter 'outlineColor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/ItemColor.kt:60:29 Unresolved reference 'ID_MAPPER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:191:46 Unresolved reference 'getAttackAnim' on receiver of type 'Player'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:195:45 Unresolved reference 'BufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:214:103 Unresolved reference 'BufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:239:1 Class 'CobblemonModelPipRenderer' is not abstract and does not implement abstract base class member:
-fun renderToTexture(renderState: T, poseStack: PoseStack, submitNodeCollector: SubmitNodeCollector): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:239:65 Unresolved reference 'BufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:239:130 Too many arguments for 'constructor<T : PictureInPictureRenderState>(): PictureInPictureRenderer<T>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:242:5 'prepare' overrides nothing. Potential signatures for overriding:
-fun prepare(renderState: CobblemonModelPipState, guiRenderState: GuiRenderState, featureRenderDispatcher: FeatureRenderDispatcher, guiScale: Int): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:244:15 No value passed for parameter 'guiScale'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:244:52 Argument type mismatch: actual type is 'Int', but 'FeatureRenderDispatcher' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:249:5 'renderToTexture' overrides nothing. Potential signatures for overriding:
-fun renderToTexture(renderState: CobblemonModelPipState, poseStack: PoseStack, submitNodeCollector: SubmitNodeCollector): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:256:37 Unresolved reference 'bufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:270:25 Unresolved reference 'GpuBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:36 None of the following candidates is applicable:
-
-fun createBuffer(label: Supplier<String>?, usage: Int, size: Long): GpuBuffer
-fun createBuffer(label: Supplier<String>?, usage: Int, data: ByteBuffer): GpuBuffer:
-  Argument type mismatch: actual type is 'Long', but 'ByteBuffer' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:111 Unresolved reference 'GpuBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:111 Argument type mismatch: actual type is 'BigInteger', but 'Int' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:138 Unresolved reference 'GpuBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:179 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:179 Candidate 'fun <T> T.also(block: (T) -> Unit): T' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:275:184 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:35:135 Too many arguments for 'constructor(codepoint: Int): CharacterEvent'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:35:138 Too many arguments for 'constructor(codepoint: Int): CharacterEvent'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonModelPredicateRegistry.kt:47:40 Unresolved reference 'ID_MAPPER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonModelPredicateRegistry.kt:71:35 Unresolved reference 'ID_MAPPER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonSpecialModelRenderers.kt:34:31 Unresolved reference 'ID_MAPPER'.
@@ -813,6 +755,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/C
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:51:52 Unresolved reference 'BlockEntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:52:52 Unresolved reference 'EntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:143:42 Unresolved reference 'PLAYER'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:150:79 Too many arguments for 'constructor(): CobblemonModelPipRenderer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:150:94 Unresolved reference 'renderBuffers' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:168:9 Unresolved reference 'BlockEntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:172:9 Unresolved reference 'EntityRendererRegistry'.

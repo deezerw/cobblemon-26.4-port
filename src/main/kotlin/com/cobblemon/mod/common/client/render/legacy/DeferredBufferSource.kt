@@ -22,7 +22,7 @@ import net.minecraft.client.renderer.rendertype.RenderType
  * decided when it is recorded, render code may pose shared models, read entity state, etc. exactly as it used to.
  * Render types are batched together in the same way MultiBufferSource.BufferSource batched them.
  */
-class DeferredBufferSource(val submitNodeCollector: SubmitNodeCollector) : MultiBufferSource {
+class DeferredBufferSource(val submitNodeCollector: SubmitNodeCollector) : MultiBufferSource.BufferSource {
     private val buffers = LinkedHashMap<RenderType, RecordingVertexConsumer>()
 
     override fun getBuffer(renderType: RenderType): VertexConsumer = buffers.getOrPut(renderType) {

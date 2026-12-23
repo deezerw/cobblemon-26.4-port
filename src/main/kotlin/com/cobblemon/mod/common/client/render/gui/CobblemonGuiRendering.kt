@@ -8,9 +8,11 @@
 
 package com.cobblemon.mod.common.client.render.gui
 
+import com.cobblemon.mod.common.client.render.legacy.DeferredBufferSource
 import net.minecraft.client.gui.GuiPipeline
 
 import com.mojang.blaze3d.buffers.Std140Builder
+import com.mojang.renderpearl.api.buffers.GpuBuffer
 import com.mojang.blaze3d.platform.Lighting
 import com.mojang.blaze3d.pipeline.RenderPipeline
 import com.mojang.blaze3d.systems.RenderSystem
@@ -236,24 +238,29 @@ class CobblemonModelPipState(
     }
 }
 
-class CobblemonModelPipRenderer(bufferSource: MultiBufferSource.BufferSource) : PictureInPictureRenderer<CobblemonModelPipState>(bufferSource) {
+class CobblemonModelPipRenderer : PictureInPictureRenderer<CobblemonModelPipState>() {
     private var guiScale = 1
 
-    override fun prepare(renderState: CobblemonModelPipState, guiRenderState: net.minecraft.client.renderer.state.gui.GuiRenderState, guiScale: Int) {
+    override fun prepare(
+        renderState: CobblemonModelPipState,
+        guiRenderState: net.minecraft.client.renderer.state.gui.GuiRenderState,
+        featureRenderDispatcher: net.minecraft.client.renderer.feature.FeatureRenderDispatcher,
+        guiScale: Int
+    ) {
         this.guiScale = guiScale
-        super.prepare(renderState, guiRenderState, guiScale)
+        super.prepare(renderState, guiRenderState, featureRenderDispatcher, guiScale)
     }
 
     override fun getRenderStateClass() = CobblemonModelPipState::class.java
 
-    override fun renderToTexture(renderState: CobblemonModelPipState, poseStack: PoseStack) {
+    override fun renderToTexture(renderState: CobblemonModelPipState, poseStack: PoseStack, submitNodeCollector: net.minecraft.client.renderer.SubmitNodeCollector) {
         // Replace the default PIP transform with one mapping GUI space straight onto the texture.
         poseStack.setIdentity()
         poseStack.scale(guiScale.toFloat(), guiScale.toFloat(), 1F)
         poseStack.translate(-renderState.x0().toFloat(), -renderState.y0().toFloat(), 0F)
         poseStack.mulPose(renderState.guiPose.to4f())
         Minecraft.getInstance().gameRenderer.lighting().setupFor(Lighting.Entry.ENTITY_IN_UI)
-        renderState.draw(poseStack, bufferSource)
+        renderState.draw(poseStack, DeferredBufferSource(submitNodeCollector))
     }
 
     override fun getTranslateY(height: Int, guiScale: Int) = 0F

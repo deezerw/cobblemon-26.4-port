@@ -35,7 +35,8 @@ import net.minecraft.resources.Identifier
 import net.minecraft.util.Mth
 import kotlin.math.max
 
-class RideControlsOverlay : Gui(Minecraft.getInstance()) {
+class RideControlsOverlay {
+    private val minecraft: Minecraft = Minecraft.getInstance()
 
     companion object {
         private const val CONTROLS_FADE_FRAMES = 20F
@@ -78,7 +79,7 @@ class RideControlsOverlay : Gui(Minecraft.getInstance()) {
 
     var currentBehaviourKey: Identifier? = null
 
-    override fun extractRenderState(context: GuiGraphicsExtractor, tickCounter: DeltaTracker) {
+    fun extractRenderState(context: GuiGraphicsExtractor, tickCounter: DeltaTracker) {
         val minecraft = Minecraft.getInstance()
 
         // Hiding if a Screen is open and not exempt
@@ -86,7 +87,7 @@ class RideControlsOverlay : Gui(Minecraft.getInstance()) {
             if ((!screenExemptions.contains(screen.javaClass as Class<out Screen>))) return
         }
 
-        if (minecraft.options.hideGui || minecraft.debugOverlay.showDebugScreen()) return
+        if (minecraft.gui.hud.isHidden || minecraft.debugOverlay.showDebugScreen()) return
 
         minecraft.player?.let { player ->
             val riddenEntity = player.vehicle
@@ -233,8 +234,8 @@ class RideControlsOverlay : Gui(Minecraft.getInstance()) {
         val screenWidth = minecraft.window.screenWidth
         val screenHeight = minecraft.window.screenHeight
 
-        val mouseX = Mth.floor(minecraft.mouseHandler.xpos() * scaledWidth.toDouble() / screenWidth.toDouble())
-        val mouseY = Mth.floor(minecraft.mouseHandler.ypos() * scaledHeight.toDouble() / screenHeight.toDouble())
+        val mouseX = Mth.floor(minecraft.mouseHandler.getScaledXPos(minecraft.window))
+        val mouseY = Mth.floor(minecraft.mouseHandler.getScaledYPos(minecraft.window))
 
         val deltaMouseX = mouseX - lastMouseX
         val deltaMouseY = mouseY - lastMouseY

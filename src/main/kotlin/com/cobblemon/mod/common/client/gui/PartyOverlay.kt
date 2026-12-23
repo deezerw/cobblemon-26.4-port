@@ -51,7 +51,8 @@ import com.cobblemon.mod.common.client.render.gui.translate
 import com.cobblemon.mod.common.client.render.gui.scale
 import com.cobblemon.mod.common.client.render.gui.mulPose
 
-class PartyOverlay : Gui(Minecraft.getInstance()) {
+class PartyOverlay {
+    private val minecraft: Minecraft = Minecraft.getInstance()
 
     companion object {
         private const val SLOT_HEIGHT = 30
@@ -84,7 +85,7 @@ class PartyOverlay : Gui(Minecraft.getInstance()) {
                 if (!screenExemptions.contains(minecraft.gui.screen()?.javaClass as Class<out Screen>))
                     return false
             }
-            if (minecraft.options.hideGui || minecraft.debugOverlay.showDebugScreen()) {
+            if (minecraft.gui.hud.isHidden || minecraft.debugOverlay.showDebugScreen()) {
                 return false
             }
             // Hiding if toggled via Keybind
@@ -126,7 +127,7 @@ class PartyOverlay : Gui(Minecraft.getInstance()) {
         return state.second
     }
 
-    override fun extractRenderState(context: GuiGraphicsExtractor, tickCounter: DeltaTracker) {
+    fun extractRenderState(context: GuiGraphicsExtractor, tickCounter: DeltaTracker) {
         if (!canRender()) return
 
         val partialDeltaTicks = tickCounter.realtimeDeltaTicks
