@@ -15,7 +15,7 @@ import com.cobblemon.mod.common.util.giveOrDropItemStack
 import com.cobblemon.mod.common.util.isServerSide
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
-import net.minecraft.core.dispenser.DispenseItemBehavior
+import net.minecraft.core.dispenser.DispenseBehavior
 import net.minecraft.core.particles.ParticleTypes
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.sounds.SoundEvents
@@ -70,8 +70,8 @@ class SaccharineLeafBlock(settings: Properties) : LeavesBlock(0F, settings), Bon
         const val MIN_AGE = 0
         const val DISTANCE_MAX = 7
 
-        fun createBehavior(item: Item): DispenseItemBehavior {
-            return DispenseItemBehavior { source, stack ->
+        fun createBehavior(item: Item): DispenseBehavior {
+            return DispenseBehavior { source, stack ->
                 val level = source.level
                 val facing = source.state.getValue(DispenserBlock.FACING)
                 val pos = source.pos.relative(facing)

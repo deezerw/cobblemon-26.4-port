@@ -49,3 +49,4 @@ and the feature list below is checked off.
 - Tick (03:2x): PushReaction.BLOCK -> IMMOVEABLE; InputConstants.Type.KEYSYM -> KEYBOARD. 2344 errors.
   Note: DispenseItemBehavior, SingletonArgumentInfo, FeaturePlaceContext and ContextAwarePredicate are not in the 26.4 jar at all: each needs a redesign, not a rename.
 - Tick (03:3x): advancement criteria ContextAwarePredicate -> EntityPredicate.CODEC (shortcut: custom criterion conditions now match on EntityPredicate only, not the old full predicate). 2293 errors.
+- Tick (03:4x): DispenseItemBehavior -> DispenseBehavior (26.x name); BlockPos.bottomCenter shim added. 2253 errors.

@@ -14,7 +14,7 @@ import com.cobblemon.mod.common.CobblemonBlocks
 import com.mojang.serialization.MapCodec
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
-import net.minecraft.core.dispenser.DispenseItemBehavior
+import net.minecraft.core.dispenser.DispenseBehavior
 import net.minecraft.core.particles.ParticleOptions
 import net.minecraft.core.particles.ParticleTypes
 import net.minecraft.sounds.SoundEvents
@@ -43,8 +43,8 @@ class SaccharineLogSlatheredBlock(properties: Properties) : HorizontalDirectiona
         val CODEC: MapCodec<SaccharineLogSlatheredBlock> = simpleCodec(::SaccharineLogSlatheredBlock)
         val HONEY_TYPE: IntegerProperty = IntegerProperty.create("honey_type", 0, HONEY_TYPE_MAX)
 
-        fun createBehavior(): DispenseItemBehavior {
-            return DispenseItemBehavior { source, stack ->
+        fun createBehavior(): DispenseBehavior {
+            return DispenseBehavior { source, stack ->
                 val level = source.level
                 val pos = source.pos.relative(source.state.getValue(DispenserBlock.FACING))
                 val blockState = level.getBlockState(pos)

@@ -9,14 +9,14 @@
 package com.cobblemon.mod.common.block.dispenser
 
 import net.minecraft.core.dispenser.BlockSource
-import net.minecraft.core.dispenser.DispenseItemBehavior
+import net.minecraft.core.dispenser.DispenseBehavior
 import net.minecraft.world.item.ItemStack
 import java.util.concurrent.CopyOnWriteArrayList
 
-class ChainedDispenseItemBehavior(private val base: DispenseItemBehavior) : DispenseItemBehavior {
-    private val extras = CopyOnWriteArrayList<DispenseItemBehavior>()
+class ChainedDispenseItemBehavior(private val base: DispenseBehavior) : DispenseBehavior {
+    private val extras = CopyOnWriteArrayList<DispenseBehavior>()
 
-    fun add(behavior: DispenseItemBehavior) {
+    fun add(behavior: DispenseBehavior) {
         extras.add(behavior)
     }
 

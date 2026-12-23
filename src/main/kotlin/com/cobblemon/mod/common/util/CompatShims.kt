@@ -37,3 +37,7 @@ fun propertiesCodec(): com.mojang.serialization.MapCodec<net.minecraft.world.lev
 
 fun <T : net.minecraft.world.level.block.Block> simpleCodec(factory: (net.minecraft.world.level.block.state.BlockBehaviour.Properties) -> T): com.mojang.serialization.MapCodec<T> =
     com.mojang.serialization.MapCodec.unit { factory(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()) }
+
+/** BlockPos.getBottomCenter was removed in 26.x; same value as Vec3.atBottomCenterOf. */
+val net.minecraft.core.BlockPos.bottomCenter: net.minecraft.world.phys.Vec3
+    get() = net.minecraft.world.phys.Vec3.atBottomCenterOf(this)

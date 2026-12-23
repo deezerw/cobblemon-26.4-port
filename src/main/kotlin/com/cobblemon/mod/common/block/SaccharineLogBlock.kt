@@ -14,7 +14,7 @@ import com.cobblemon.mod.common.block.SaccharineLogSlatheredBlock.Companion.HONE
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
 import net.minecraft.core.dispenser.BlockSource
-import net.minecraft.core.dispenser.DispenseItemBehavior
+import net.minecraft.core.dispenser.DispenseBehavior
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.sounds.SoundEvents
 import net.minecraft.sounds.SoundSource
@@ -35,8 +35,8 @@ import kotlin.random.Random
 
 class SaccharineLogBlock(properties: Properties) : RotatedPillarBlock(properties) {
     companion object {
-        fun createBehavior(): DispenseItemBehavior {
-            return DispenseItemBehavior { source, stack ->
+        fun createBehavior(): DispenseBehavior {
+            return DispenseBehavior { source, stack ->
                 val level = source.level
                 val facing = source.state.getValue(DispenserBlock.FACING)
                 val pos = source.pos.relative(facing)

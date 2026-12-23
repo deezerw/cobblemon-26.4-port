@@ -140,13 +140,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:24:71 Initializer type mismatch: expected 'Registry<MapCodec<out EntitySubPredicate>>', actual 'Registry<Codec<out EntitySubPredicate>>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:26:87 Initializer type mismatch: expected 'ResourceKey<Registry<MapCodec<out EntitySubPredicate>>>', actual 'ResourceKey<Registry<Codec<out EntitySubPredicate>>>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/FishingBobberPredicate.kt:22:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PlaceHoneyInSaccLeavesTaskConfig.kt:97:46 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PlaceHoneyInSaccLeavesTaskConfig.kt:100:46 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PlaceHoneyInSaccLeavesTaskConfig.kt:103:64 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PollinateFlowerTaskConfig.kt:95:46 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PollinateFlowerTaskConfig.kt:99:46 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PollinateFlowerTaskConfig.kt:102:64 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PollinateFlowerTaskConfig.kt:108:56 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:62:28 No value passed for parameter 'y'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:62:28 No value passed for parameter 'z'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:62:37 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
@@ -582,8 +575,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/HeartyGrainsBlock.kt:149:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/LecternBlock.kt:94:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/LecternBlock.kt:163:67 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/LecternBlock.kt:95:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MagnetBlock.kt:29:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MagnetBlock.kt:29:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<MagnetBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MedicinalLeekBlock.kt:58:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
@@ -608,12 +600,10 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:29:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:29:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<OrbBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PCBlock.kt:238:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PCBlock.kt:295:33 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PCBlock.kt:313:36 Too many arguments for 'fun getSource(): FluidState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PastureBlock.kt:185:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PastureBlock.kt:304:32 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PastureBlock.kt:353:36 Too many arguments for 'fun getSource(): FluidState'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PCBlock.kt:239:5 'codec' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PCBlock.kt:314:36 Too many arguments for 'fun getSource(): FluidState'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PastureBlock.kt:186:5 'codec' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PastureBlock.kt:354:36 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PlaqueBlock.kt:28:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PlaqueBlock.kt:28:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<PlaqueBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:73:40 Unresolved reference 'WHITE_CANDLE'.
@@ -645,7 +635,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RootBlock.kt:95:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:18:37 Unresolved reference 'DispenseItemBehavior'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:59:1 Class 'SaccharineLeafBlock' is not abstract and does not implement abstract members:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
@@ -653,10 +642,9 @@ fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, sta
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:59:63 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:60:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:62:5 'spawnFallingLeavesParticle' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:73:41 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:20 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:43 Cannot infer type for value parameter 'source'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:51 Cannot infer type for value parameter 'stack'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:20 Interface 'interface DispenseBehavior : Any' does not have constructors.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:39 Cannot infer type for value parameter 'source'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:47 Cannot infer type for value parameter 'stack'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:75:36 Unresolved reference 'level'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:76:37 Unresolved reference 'state'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:76:43 Cannot infer type for type parameter 'V'. Specify it explicitly.
@@ -685,22 +673,18 @@ fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:368:44 Argument type mismatch: actual type is 'Player', but 'BlockPos' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:368:52 Argument type mismatch: actual type is 'BlockPos', but 'BlockState' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:368:57 Too many arguments for 'fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:17:37 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:38:31 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:39:20 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:39:43 Cannot infer type for value parameter 'source'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:39:51 Cannot infer type for value parameter 'stack'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:39:20 Interface 'interface DispenseBehavior : Any' does not have constructors.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:39:39 Cannot infer type for value parameter 'source'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:39:47 Cannot infer type for value parameter 'stack'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:40:36 Unresolved reference 'level'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:41:37 Unresolved reference 'state'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:41:43 Cannot infer type for type parameter 'V'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:42:34 Unresolved reference 'pos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:110:58 No value passed for parameter 'prediction'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogBlock.kt:138:60 Unresolved reference 'HONEY_BLOCK_PLACE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:17:37 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:46:31 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:47:20 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:47:43 Cannot infer type for value parameter 'source'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:47:51 Cannot infer type for value parameter 'stack'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:47:20 Interface 'interface DispenseBehavior : Any' does not have constructors.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:47:39 Cannot infer type for value parameter 'source'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:47:47 Cannot infer type for value parameter 'stack'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:48:36 Unresolved reference 'level'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:49:34 Unresolved reference 'pos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:49:54 Unresolved reference 'state'.
@@ -740,12 +724,10 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedDirectionalShapeBlock.kt:60:29 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedStackableItemBlock.kt:46:96 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedStackableItemBlock.kt:47:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WallAttachedStackableItemBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:65:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:66:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CampfireBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:145:32 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:161:47 Unresolved reference 'center' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:194:40 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:229:5 'codec' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:66:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:67:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CampfireBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:162:47 Unresolved reference 'center' on receiver of type 'BlockPos'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:230:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:39:82 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:39:88 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CampfirePotBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:112:5 'codec' overrides nothing.
@@ -797,38 +779,21 @@ fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, sta
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerVineBlock.kt:35:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerVineBlock.kt:35:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WistensuFlowerVineBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerVineBlock.kt:39:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:12:37 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:16:53 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:16:77 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:17:47 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:19:23 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:29:19 Unresolved reference 'dispense'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:41:18 Unresolved reference 'dispense'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:15:37 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:21:48 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:23:65 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:27:54 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:29:55 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:33:35 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:33:43 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:40:35 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:40:43 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:44:45 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:46:31 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:46:39 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:16:1 Class 'ChainedDispenseItemBehavior' is not abstract and does not implement abstract members:
+fun execute(source: BlockSource, dispensed: ItemStack): DispenseBehavior.DispenseResult
+fun codec(): MapCodec<out DispenseBehavior>
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:23:5 'dispense' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:29:19 Unresolved reference 'dispense' on receiver of type 'DispenseBehavior'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:41:18 Unresolved reference 'dispense' on receiver of type 'DispenseBehavior'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:44:62 Unresolved reference 'NOOP'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:49:28 Unresolved reference 'registerBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:53:59 Unresolved reference 'DispenseItemBehavior'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:55:46 Cannot access class 'DispenseItemBehavior'. Check your module classpath for missing or conflicting dependencies.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:56:13 Cannot access class 'DispenseItemBehavior'. Check your module classpath for missing or conflicting dependencies.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:56:13 Cannot access class 'DispenseItemBehavior'. Check your module classpath for missing or conflicting dependencies.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:58:13 Unresolved reference 'DispenseItemBehavior'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:58:30 Unresolved reference 'LOGGER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/BerryBlockEntity.kt:320:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:222:48 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:449:39 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:463:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:450:39 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:464:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:488:37 Unresolved reference 'center' on receiver of type 'BlockPos'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:489:37 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/DiscShelfBlockEntity.kt:238:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/DiscShelfBlockEntity.kt:263:34 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
@@ -839,8 +804,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/FossilMultiblockEntity.kt:159:104 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/FossilMultiblockEntity.kt:170:36 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/GildedChestBlockEntity.kt:179:50 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/HealingMachineBlockEntity.kt:132:33 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/HealingMachineBlockEntity.kt:234:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/HealingMachineBlockEntity.kt:235:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/LecternBlockEntity.kt:47:46 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:306:42 Argument type mismatch: actual type is 'Tag?', but 'Tag' was expected.
@@ -887,12 +851,10 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:171:37 Unresolved reference 'BlockPredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockStructure.kt:235:82 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockStructure.kt:241:45 Unresolved reference 'center' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:107:22 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:108:28 Unresolved reference 'CODEC'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:108:71 Unresolved reference 'properties'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:138:50 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:161:40 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:192:5 'codec' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:108:22 Cannot infer type for type parameter 'T1'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:109:28 Unresolved reference 'CODEC'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:109:71 Unresolved reference 'properties'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:193:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineMenu.kt:88:30 No value passed for parameter 'section'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineMenu.kt:92:26 No value passed for parameter 'section'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineMenu.kt:100:30 No value passed for parameter 'section'.

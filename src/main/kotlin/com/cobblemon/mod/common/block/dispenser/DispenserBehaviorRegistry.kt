@@ -12,19 +12,19 @@ import com.cobblemon.mod.common.block.SaccharineLeafBlock
 import com.cobblemon.mod.common.block.SaccharineLogBlock
 import com.cobblemon.mod.common.block.SaccharineLogSlatheredBlock
 import com.cobblemon.mod.common.mixin.accessor.DispenserBlockAccessor
-import net.minecraft.core.dispenser.DispenseItemBehavior
+import net.minecraft.core.dispenser.DispenseBehavior
 import net.minecraft.world.item.Item
 import net.minecraft.world.item.Items
 import net.minecraft.world.level.block.DispenserBlock
 
 object DispenserBehaviorRegistry {
-    private val behaviors = mutableMapOf<Item, DispenseItemBehavior>()
+    private val behaviors = mutableMapOf<Item, DispenseBehavior>()
 
-    fun register(items: List<Item>, behaviorProvider: (Item) -> DispenseItemBehavior) {
+    fun register(items: List<Item>, behaviorProvider: (Item) -> DispenseBehavior) {
         register(behaviorProvider, items = items)
     }
 
-    fun register(vararg behaviorProviders: (Item) -> DispenseItemBehavior, items: List<Item>) {
+    fun register(vararg behaviorProviders: (Item) -> DispenseBehavior, items: List<Item>) {
         for (item in items) {
             val providedBehaviors = behaviorProviders.map { provider -> provider(item) }
 
@@ -41,7 +41,7 @@ object DispenserBehaviorRegistry {
                 continue
             }
 
-            val base = currentRegistered ?: DispenseItemBehavior.NOOP
+            val base = currentRegistered ?: DispenseBehavior.NOOP
             val chained = ChainedDispenseItemBehavior(base)
             providedBehaviors.forEach { chained.add(it) }
 
@@ -50,12 +50,12 @@ object DispenserBehaviorRegistry {
         }
     }
 
-    private fun getCurrentRegisteredBehavior(item: Item): DispenseItemBehavior? {
+    private fun getCurrentRegisteredBehavior(item: Item): DispenseBehavior? {
         return try {
             val map = DispenserBlockAccessor.getItemBehaviors()
             map[item]
         } catch (t: Throwable) {
-            DispenseItemBehavior.LOGGER.error("Failed to read existing dispenser behaviors via mixin accessor", t)
+            DispenseBehavior.LOGGER.error("Failed to read existing dispenser behaviors via mixin accessor", t)
             null
         }
     }

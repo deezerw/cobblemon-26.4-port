@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.tmmachine
 
+import com.cobblemon.mod.common.util.bottomCenter
 import com.cobblemon.mod.common.util.dropContentsOnDestroy
 import com.cobblemon.mod.common.api.block.LegacyOnRemove
 import com.cobblemon.mod.common.CobblemonBlockEntities

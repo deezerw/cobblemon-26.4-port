@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import com.cobblemon.mod.common.util.bottomCenter
 import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.world.phys.shapes.Shapes
 import com.cobblemon.mod.common.CobblemonBlockEntities

@@ -9,7 +9,7 @@
 package com.cobblemon.mod.common.mixin.accessor;
 
 import net.minecraft.world.item.Item;
-import net.minecraft.core.dispenser.DispenseItemBehavior;
+import net.minecraft.core.dispenser.DispenseBehavior;
 import net.minecraft.world.level.block.DispenserBlock;
 
 import java.util.Map;
@@ -20,7 +20,7 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin(DispenserBlock.class)
 public interface DispenserBlockAccessor {
 	@Accessor("DISPENSER_REGISTRY")
-	static Map<Item, DispenseItemBehavior> getItemBehaviors() {
+	static Map<Item, DispenseBehavior> getItemBehaviors() {
 		throw new AssertionError();
 	}
 }
