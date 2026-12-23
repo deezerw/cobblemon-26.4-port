@@ -58,16 +58,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:180:16 Unresolved reference 'toFlatList' on receiver of type 'MutableComponent'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/MoLangFunctions.kt:494:11 Return type mismatch: expected 'Any', actual 'MoValue?'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/GeneralMoLangFunctions.kt:119:60 Argument type mismatch: actual type is 'CommandSourceStack?', but 'CommandSourceStack' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/PlayerMoLangFunctions.kt:142:28 No value passed for parameter 'prediction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/PlayerMoLangFunctions.kt:160:44 No value passed for parameter 'animation'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/PlayerMoLangFunctions.kt:160:44 No value passed for parameter 'sendToSwingingEntity'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/PlayerMoLangFunctions.kt:173:20 None of the following candidates is applicable:
-
-fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, avoidanceTag: TagKey<Block>): Boolean:
-  No value passed for parameter 'avoidanceTag'.
-
-fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, isInvalidPosition: Predicate<BlockState>): Boolean:
-  No value passed for parameter 'isInvalidPosition'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/WorldMoLangFunctions.kt:279:50 Unresolved reference 'COMMAND'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:457:14 Assignment type mismatch: actual type is 'WeatheringCopperCollection<Item>', but 'Item' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/PokedexEntry.kt:94:80 Argument type mismatch: actual type is 'List<PokedexForm>', but 'MutableList<PokedexForm>' was expected.
@@ -450,37 +440,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/e
 fun checkFallDamage(onGround: Boolean, onState: BlockState, pos: BlockPos): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/boat/CobblemonChestBoatEntity.kt:78:51 Too many arguments for 'fun chestVehicleDestroyed(source: DamageSource, level: ServerLevel): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokeball/EmptyPokeBallEntity.kt:192:53 Argument type mismatch: actual type is 'Holder<SoundEvent>', but 'SoundEvent' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:771:21 Unresolved reference 'not' for operator '!'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:771:27 None of the following candidates is applicable:
-
-fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, avoidanceTag: TagKey<Block>): Boolean:
-  No value passed for parameter 'avoidanceTag'.
-
-fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, isInvalidPosition: Predicate<BlockState>): Boolean:
-  No value passed for parameter 'isInvalidPosition'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:798:37 One type argument expected for 'class MoveControl<T : Mob> : Any, Control'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2042:5 'checkFallDamage' overrides nothing. Potential signatures for overriding:
-fun checkFallDamage(onGround: Boolean, onState: BlockState, pos: BlockPos): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2043:31 Argument type mismatch: actual type is 'Double', but 'Boolean' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2043:34 Argument type mismatch: actual type is 'Boolean', but 'BlockState' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2043:44 Argument type mismatch: actual type is 'BlockState', but 'BlockPos' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2043:51 Too many arguments for 'fun checkFallDamage(onGround: Boolean, onState: BlockState, pos: BlockPos): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2178:34 Unresolved reference 'BLACK_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2179:33 Unresolved reference 'BLUE_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2180:34 Unresolved reference 'BROWN_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2181:33 Unresolved reference 'CYAN_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2182:33 Unresolved reference 'GRAY_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2183:34 Unresolved reference 'GREEN_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2184:39 Unresolved reference 'LIGHT_BLUE_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2185:39 Unresolved reference 'LIGHT_GRAY_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2186:33 Unresolved reference 'LIME_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2187:36 Unresolved reference 'MAGENTA_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2188:35 Unresolved reference 'ORANGE_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2189:35 Unresolved reference 'PURPLE_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2190:32 Unresolved reference 'RED_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2191:35 Unresolved reference 'YELLOW_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2192:33 Unresolved reference 'PINK_WOOL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:2193:31 Unresolved reference 'WHITE_WOOL'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/sensors/FlowerSensor.kt:51:33 No value passed for parameter 'y'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/sensors/FlowerSensor.kt:51:33 No value passed for parameter 'z'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/sensors/FlowerSensor.kt:51:42 Argument type mismatch: actual type is 'BlockPos!', but 'Int' was expected.

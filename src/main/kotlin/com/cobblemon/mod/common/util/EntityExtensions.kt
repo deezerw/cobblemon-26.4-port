@@ -286,3 +286,13 @@ fun <T : Any> SynchedEntityData.update(data: EntityDataAccessor<T>, mutator: (T)
         set(data, newValue)
     }
 }
+/**
+ * 1.21.1's Entity.randomTeleport: moves to (x, y, z) when the entity fits there, and reports whether it did.
+ * shortcut: the 1.21.1 teleport particles and sound are not replayed.
+ */
+fun net.minecraft.world.entity.Entity.randomTeleport(x: Double, y: Double, z: Double, @Suppress("UNUSED_PARAMETER") showParticles: Boolean): Boolean {
+    val box = boundingBox.move(x - this.x, y - this.y, z - this.z)
+    if (!level().noCollision(this, box)) return false
+    teleportTo(x, y, z)
+    return true
+}

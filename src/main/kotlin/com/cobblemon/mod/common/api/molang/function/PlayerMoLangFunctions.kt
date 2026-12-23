@@ -9,6 +9,7 @@
 package com.cobblemon.mod.common.api.molang.function
 
 import com.cobblemon.mod.common.util.displayClientMessage
+import com.cobblemon.mod.common.util.randomTeleport
 import com.bedrockk.molang.runtime.MoLangEnvironment
 import com.bedrockk.molang.runtime.MoParams
 import com.bedrockk.molang.runtime.struct.ArrayStruct
@@ -139,7 +140,7 @@ object PlayerMoLangFunctions : AbstractMoLangFunctionHolder<Player>() {
 
             if (freeSlot == -1) {
                 if (dropIfFull) {
-                    player.drop(stack, false)
+                    player.drop(stack, false, net.minecraft.util.Prediction.SERVER_ONLY)
                     return@giveItem DoubleValue.ONE
                 } else {
                     return@giveItem DoubleValue.ZERO
@@ -157,7 +158,7 @@ object PlayerMoLangFunctions : AbstractMoLangFunctionHolder<Player>() {
                 ),
             )
         }
-        functions["swing_hand"] = { player.swing(player.usedItemHand) }
+        functions["swing_hand"] = { player.swing(player.usedItemHand, net.minecraft.world.item.component.SwingAnimation.DEFAULT, false) }
         functions["food_level"] = { DoubleValue(player.foodData.foodLevel) }
         functions["saturation_level"] = { DoubleValue(player.foodData.saturationLevel) }
         functions["tell"] = { params ->

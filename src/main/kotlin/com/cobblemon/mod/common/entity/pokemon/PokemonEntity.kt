@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.entity.pokemon
 
+import com.cobblemon.mod.common.util.randomTeleport
 import com.cobblemon.mod.common.util.center
 import com.cobblemon.mod.common.util.shoulderEntityLeft
 import com.cobblemon.mod.common.util.shoulderEntityRight
@@ -795,7 +796,7 @@ open class PokemonEntity(
         //return this.position().subtract(prevPosition)
     }
 
-    fun setMoveControl(moveControl: MoveControl) {
+    fun setMoveControl(moveControl: MoveControl<*>) {
         this.moveControl = moveControl
     }
 
@@ -2039,8 +2040,9 @@ open class PokemonEntity(
     fun isFalling() =
         this.fallDistance > 0 && this.level().getBlockState(this.blockPosition().below()).isAir && !this.isFlying()
 
-    override fun checkFallDamage(y: Double, onGround: Boolean, state: BlockState, pos: BlockPos) {
-        super.checkFallDamage(y, onGround, state, pos)
+    override fun checkFallDamage(onGround: Boolean, state: BlockState, pos: BlockPos) {
+        super.checkFallDamage(onGround, state, pos)
+        val y = deltaMovement.y
         if (isFlying() && this.passengers.isEmpty() && y < 0.0 && !onGround) {
             fallDistance = 0.0 // Prevent fall damage after flying without a rider
         }
@@ -2175,22 +2177,22 @@ open class PokemonEntity(
         for (j in 0..i) {
             val color = this.pokemon.getFeature<StringSpeciesFeature>(DataKeys.CAN_BE_COLORED)?.value ?: "white"
             val woolItem = when (color) {
-                "black" -> Items.BLACK_WOOL
-                "blue" -> Items.BLUE_WOOL
-                "brown" -> Items.BROWN_WOOL
-                "cyan" -> Items.CYAN_WOOL
-                "gray" -> Items.GRAY_WOOL
-                "green" -> Items.GREEN_WOOL
-                "light_blue" -> Items.LIGHT_BLUE_WOOL
-                "light_gray" -> Items.LIGHT_GRAY_WOOL
-                "lime" -> Items.LIME_WOOL
-                "magenta" -> Items.MAGENTA_WOOL
-                "orange" -> Items.ORANGE_WOOL
-                "purple" -> Items.PURPLE_WOOL
-                "red" -> Items.RED_WOOL
-                "yellow" -> Items.YELLOW_WOOL
-                "pink" -> Items.PINK_WOOL
-                else -> Items.WHITE_WOOL
+                "black" -> Items.WOOL.black()
+                "blue" -> Items.WOOL.blue()
+                "brown" -> Items.WOOL.brown()
+                "cyan" -> Items.WOOL.cyan()
+                "gray" -> Items.WOOL.gray()
+                "green" -> Items.WOOL.green()
+                "light_blue" -> Items.WOOL.lightBlue()
+                "light_gray" -> Items.WOOL.lightGray()
+                "lime" -> Items.WOOL.lime()
+                "magenta" -> Items.WOOL.magenta()
+                "orange" -> Items.WOOL.orange()
+                "purple" -> Items.WOOL.purple()
+                "red" -> Items.WOOL.red()
+                "yellow" -> Items.WOOL.yellow()
+                "pink" -> Items.WOOL.pink()
+                else -> Items.WOOL.white()
             }
             val itemEntity = this.spawnAtLocation(level, ItemStack(woolItem), 1F) ?: return
             jitterDropItem(itemEntity)
