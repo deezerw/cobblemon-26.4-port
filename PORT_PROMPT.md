@@ -50,3 +50,5 @@ and the feature list below is checked off.
   Note: DispenseItemBehavior, SingletonArgumentInfo, FeaturePlaceContext and ContextAwarePredicate are not in the 26.4 jar at all: each needs a redesign, not a rename.
 - Tick (03:3x): advancement criteria ContextAwarePredicate -> EntityPredicate.CODEC (shortcut: custom criterion conditions now match on EntityPredicate only, not the old full predicate). 2293 errors.
 - Tick (03:4x): DispenseItemBehavior -> DispenseBehavior (26.x name); BlockPos.bottomCenter shim added. 2253 errors.
+- Tick (03:5x): KeyEvent.scancode -> keycode(); Minecraft.screen -> minecraft.gui.screen() (26.4 moved the accessor to Gui). 2218 errors.
+  Remaining: MultiBufferSource 99 + getBuffer 31 (rendering), SingletonArgumentInfo 15, FeaturePlaceContext 12, BlockStateConfiguration 12 (worldgen redesign).

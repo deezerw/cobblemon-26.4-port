@@ -1138,7 +1138,7 @@ class TMMachineScreen(containerMenu: TMMachineMenu, val inventory: Inventory, ti
 
     override fun keyPressed(event: KeyEvent): Boolean  {
         val keyCode = event.key()
-        val scanCode = event.scancode()
+        val scanCode = event.keycode()
         val modifiers = event.modifiers()
         ticksElapsed = 0
         if (resetScreenSaver()) return false

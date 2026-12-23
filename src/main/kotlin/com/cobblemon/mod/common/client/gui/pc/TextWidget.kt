@@ -100,7 +100,7 @@ abstract class TextWidget(
 
     override fun keyPressed(event: KeyEvent): Boolean  {
         val keyCode = event.key()
-        val scanCode = event.scancode()
+        val scanCode = event.keycode()
         val modifiers = event.modifiers()
         if (isFocused && (keyCode == InputConstants.KEY_RETURN || keyCode == InputConstants.KEY_NUMPADENTER)) unfocused()
         return super.keyPressed(event)

@@ -831,7 +831,7 @@ class PokedexGUI private constructor(
 
     override fun keyPressed(event: KeyEvent): Boolean  {
         val keyCode = event.key()
-        val scanCode = event.scancode()
+        val scanCode = event.keycode()
         val modifiers = event.modifiers()
         if (isInventoryKeyPressed(minecraft, keyCode, scanCode) && focused !is EditBox) {
             onClose()

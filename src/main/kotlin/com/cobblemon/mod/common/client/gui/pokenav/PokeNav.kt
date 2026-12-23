@@ -87,7 +87,7 @@ class PokeNav : Screen(Component.translatable("cobblemon.ui.pokenav.title")), Co
      */
     override fun keyPressed(event: KeyEvent): Boolean  {
         val pKeyCode = event.key()
-        val pScanCode = event.scancode()
+        val pScanCode = event.keycode()
         val pModifiers = event.modifiers()
         if (isInventoryKeyPressed(minecraft, pKeyCode, pScanCode)) {
             Minecraft.getInstance().setScreenAndShow(null)
@@ -117,7 +117,7 @@ class PokeNav : Screen(Component.translatable("cobblemon.ui.pokenav.title")), Co
 
     override fun keyReleased(event: KeyEvent): Boolean  {
         val pKeyCode = event.key()
-        val pScanCode = event.scancode()
+        val pScanCode = event.keycode()
         val pModifiers = event.modifiers()
         if ((pKeyCode == PokeNavigatorBinding.boundKey().value || pKeyCode == InputConstants.KEY_LSHIFT || pKeyCode == InputConstants.KEY_RSHIFT) && aboutToClose) {
             Minecraft.getInstance().setScreenAndShow(null) // So we only close if the Key was released

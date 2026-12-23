@@ -97,7 +97,7 @@ class DialogueTextInputWidget(
 
     override fun keyPressed(event: KeyEvent): Boolean  {
         val keyCode = event.key()
-        val scanCode = event.scancode()
+        val scanCode = event.keycode()
         val modifiers = event.modifiers()
         if (keyCode == InputConstants.KEY_ESCAPE || keyCode == GLFW.GLFW_KEY_ENTER || keyCode == GLFW.GLFW_KEY_KP_ENTER) {
             this.dialogueScreen.sendToServer(InputToDialoguePacket(dialogueScreen.dialogueDTO.dialogueInput.inputId, value.trim()))

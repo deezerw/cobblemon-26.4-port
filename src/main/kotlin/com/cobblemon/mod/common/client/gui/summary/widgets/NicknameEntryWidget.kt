@@ -124,7 +124,7 @@ class NicknameEntryWidget(
 
     override fun keyPressed(event: KeyEvent): Boolean  {
         val keyCode = event.key()
-        val scanCode = event.scancode()
+        val scanCode = event.keycode()
         val modifiers = event.modifiers()
         if (keyCode == InputConstants.KEY_ESCAPE) {
             this.updateNickname(value.trim().ifBlank { this.pokemonName })

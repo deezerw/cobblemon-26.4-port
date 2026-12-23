@@ -28,7 +28,7 @@ class InteractWheelGUI(private val options: Multimap<Orientation, InteractWheelO
 
     override fun keyPressed(event: KeyEvent): Boolean  {
         val keyCode = event.key()
-        val scanCode = event.scancode()
+        val scanCode = event.keycode()
         val modifiers = event.modifiers()
         if (isInventoryKeyPressed(minecraft, keyCode, scanCode)) {
             onClose()

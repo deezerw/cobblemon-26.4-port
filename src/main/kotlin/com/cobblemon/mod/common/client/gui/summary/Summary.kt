@@ -376,7 +376,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
     /**
      * Returns if this Screen is open or not
      */
-    private fun isOpen() = Minecraft.getInstance().screen == this
+    private fun isOpen() = Minecraft.getInstance().gui.screen() == this
 
     /**
      * Switch center screen
@@ -700,7 +700,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
 
     override fun keyPressed(event: KeyEvent): Boolean  {
         val keyCode = event.key()
-        val scanCode = event.scancode()
+        val scanCode = event.keycode()
         val modifiers = event.modifiers()
         val nicknameSelected = this::nicknameEntryWidget.isInitialized && nicknameEntryWidget.isFocused
 

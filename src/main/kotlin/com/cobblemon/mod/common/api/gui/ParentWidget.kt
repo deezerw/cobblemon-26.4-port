@@ -95,7 +95,7 @@ abstract class ParentWidget(
 
     override fun keyPressed(event: KeyEvent): Boolean  {
         val pKeyCode = event.key()
-        val pScanCode = event.scancode()
+        val pScanCode = event.keycode()
         val pModifiers = event.modifiers()
         return children.any {
             it.keyPressed(pKeyCode, pScanCode, pModifiers)
@@ -104,7 +104,7 @@ abstract class ParentWidget(
 
     override fun keyReleased(event: KeyEvent): Boolean  {
         val pKeyCode = event.key()
-        val pScanCode = event.scancode()
+        val pScanCode = event.keycode()
         val pModifiers = event.modifiers()
         children.forEach {
             it.keyReleased(pKeyCode, pScanCode, pModifiers)

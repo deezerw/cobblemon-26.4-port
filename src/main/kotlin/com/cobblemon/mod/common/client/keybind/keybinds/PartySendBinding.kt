@@ -79,7 +79,7 @@ object PartySendBinding : CobblemonBlockingKeyBinding(
             return
         }
 
-        if (Minecraft.getInstance().screen != null) return
+        if (Minecraft.getInstance().gui.screen() != null) return
 
         val selectedPartyPokemon = if (CobblemonClient.storage.selectedSlot >= 0) {
             CobblemonClient.storage.party.get(CobblemonClient.storage.selectedSlot)
