@@ -118,7 +118,10 @@ abstract class InfoTextScrollWidget(val pX: Int, val pY: Int): ScrollingWidget<I
         get() = left + width - scrollBarWidth
 
     class TextSlot(val text : String) : Slot<TextSlot>() {
-        override fun extractContent(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, hovered: Boolean, tickDelta: Float) {
+        override fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean) =
+            extractContent(graphics, graphics.mouseX(), graphics.mouseY(), hovered, graphics.partialTicks())
+
+        fun extractContent(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, hovered: Boolean, tickDelta: Float) {
             // Entry geometry is no longer passed in (1.21.9); these match the old arguments.
             val y = getContentY()
             val x = getX()
