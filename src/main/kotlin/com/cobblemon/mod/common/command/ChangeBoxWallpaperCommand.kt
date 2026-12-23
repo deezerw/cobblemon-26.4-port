@@ -23,7 +23,8 @@ import com.mojang.brigadier.CommandDispatcher
 import net.minecraft.commands.arguments.IntegerArgument
 import net.minecraft.commands.arguments.StringArgument
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
-import com.mojang.brigadier.suggestion.SuggestionProvider
+import com.mojang.brigadier.context.CommandContext
+import net.minecraft.commands.suggestions.ServerOnlyCustomSuggestion
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
 import net.minecraft.commands.arguments.EntityArgument
@@ -41,12 +42,14 @@ object ChangeBoxWallpaperCommand {
             .then(Commands.argument("player", EntityArgument.player())
                 .then(Commands.argument("box", IntegerArgument.integer(1))
                     .then(Commands.argument("wallpaper", StringArgument.greedyString())
-                        .suggests(SuggestionProvider { context, builder ->
-                            Cobblemon.wallpapers[EntityArgument.getPlayer(context, "player").uuid]?.forEach {
+                        .suggests(ServerOnlyCustomSuggestion { _, context, builder ->
+                            @Suppress("UNCHECKED_CAST")
+                            val source = context as CommandContext<CommandSourceStack>
+                            Cobblemon.wallpapers[EntityArgument.getPlayer(source, "player").uuid]?.forEach {
                                 builder.suggest(it.toString())
                             }
                             builder.buildFuture()
-                        })
+                        }.toBrigadier())
                         .executes { context ->
                             val player = context.player()
                             val box = IntegerArgument.getInteger(context, "box")
