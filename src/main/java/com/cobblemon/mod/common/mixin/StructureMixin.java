@@ -23,6 +23,7 @@ import net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.levelgen.structure.StructurePiece;
 import net.minecraft.world.level.levelgen.structure.StructureStart;
+import net.minecraft.world.level.levelgen.structure.pieces.PiecesContainer;
 import net.minecraft.world.level.levelgen.structure.pools.SinglePoolElement;
 import net.minecraft.world.level.levelgen.structure.pools.StructurePoolElement;
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessor;
@@ -82,7 +83,7 @@ public abstract class StructureMixin {
 			);
 
 			if (!valid) {
-				cir.setReturnValue(StructureStart.INVALID_START);
+				cir.setReturnValue(new StructureStart(selected.value(), chunkPos, references, new PiecesContainer(java.util.List.of()))); // shortcut: an empty start stands in for the removed INVALID_START constant
 				return;
 			}
 		}

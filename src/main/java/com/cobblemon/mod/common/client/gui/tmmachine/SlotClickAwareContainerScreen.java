@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.tmmachine;
 
+import net.minecraft.client.gui.components.inventory.SlotWidget;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
@@ -26,7 +27,7 @@ public abstract class SlotClickAwareContainerScreen<T extends AbstractContainerM
     }
 
     @Override
-    protected void slotClicked(Slot slot, int slotId, int mouseButton, ContainerInput input) {
+    protected void slotClicked(SlotWidget slot, int slotId, int mouseButton, ContainerInput input) {
         super.slotClicked(slot, slotId, mouseButton, input);
         afterSlotClicked();
     }

@@ -118,7 +118,7 @@ public abstract class SoundEngineMixin implements SoundEngineDuck {
     @Inject(method = "calculatePitch", at = @At("HEAD"), cancellable = true)
     private void cobblemon$allowExtendedNoteblockPitch(SoundInstance sound, CallbackInfoReturnable<Float> cir) {
         if (sound.getIdentifier().getPath().startsWith("block.note_block.")) {
-            cir.setReturnValue(Mth.clamp(sound.getPitch(), 0.5F, 4.0F));
+            cir.setReturnValue(cobblemon$clamp(sound.getPitch(), 0.5F, 4.0F));
         }
     }
 
@@ -133,5 +133,9 @@ public abstract class SoundEngineMixin implements SoundEngineDuck {
             });
             cb.cancel();
         }
+    }
+
+    private static float cobblemon$clamp(float value, float min, float max) {
+        return Math.max(min, Math.min(max, value));
     }
 }

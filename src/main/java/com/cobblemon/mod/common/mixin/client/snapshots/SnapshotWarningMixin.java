@@ -34,7 +34,7 @@ public final class SnapshotWarningMixin {
 
     @Inject(method = "addInitialScreens", at = @At("TAIL"))
     public void cobblemon$addSnapshotWarningScreen(List<Function<Runnable, Screen>> output, CallbackInfoReturnable<Boolean> callback) {
-        if (CobblemonBuildDetails.SNAPSHOT && !this.cobblemon$isAcknowledged() && !SharedConstants.IS_RUNNING_IN_IDE) {
+        if (CobblemonBuildDetails.SNAPSHOT && !this.cobblemon$isAcknowledged()) {
             output.add((runnable) -> new SnapshotWarningScreen((acknowledgement, dsa) -> {
                 if (acknowledgement == SnapshotWarningScreen.Acknowledgement.NO) {
                     Minecraft.getInstance().stop();

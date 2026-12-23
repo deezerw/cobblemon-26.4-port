@@ -39,11 +39,11 @@ public abstract class BeeEntityMixin {
         }
 
         ServerLevel level = (ServerLevel) this.bee.level();
-        if (!bonemealable.isValidBonemealTarget(level, pos, blockState)) {
+        if (!bonemealable.isValidBonemealTarget(level, pos, blockState, net.minecraft.world.level.block.BonemealSource.MOB)) {
             return null;
         }
 
-        bonemealable.performBonemeal(level, this.bee.getRandom(), pos, blockState);
+        bonemealable.performBonemeal(level, this.bee.getRandom(), pos, blockState, net.minecraft.world.level.block.BonemealSource.MOB);
         return level.getBlockState(pos);
     }
 }

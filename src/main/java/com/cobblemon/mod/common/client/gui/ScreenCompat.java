@@ -18,6 +18,6 @@ public final class ScreenCompat {
     private ScreenCompat() {}
 
     public static void clearScreen(Minecraft minecraft) {
-        minecraft.getGui().setScreen(null);
+        minecraft.gui.setScreen(null);
     }
 }

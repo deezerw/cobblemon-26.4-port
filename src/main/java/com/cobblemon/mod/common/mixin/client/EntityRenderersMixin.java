@@ -29,7 +29,7 @@ public class EntityRenderersMixin {
             CallbackInfoReturnable<Map<EntityType<?>, EntityRenderer<?, ?>>> cir
     ) {
         Map<EntityType<?>, EntityRenderer<?, ?>> renderers = new HashMap<>(cir.getReturnValue());
-        for (var entry : CobblemonRendererRegistrations.entityRenderers) {
+        for (var entry : CobblemonRendererRegistrations.INSTANCE.getEntityRenderers()) {
             renderers.put(entry.getFirst(), entry.getSecond().create(context));
         }
         cir.setReturnValue(renderers);

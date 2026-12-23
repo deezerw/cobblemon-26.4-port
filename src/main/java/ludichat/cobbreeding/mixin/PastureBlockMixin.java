@@ -56,7 +56,7 @@ public abstract class PastureBlockMixin {
             if (pastureInventory != null && !pastureInventory.isEmpty() && is_bottom_part) {
                 // Get the egg
                 ItemStack egg = pastureInventory.removeItemNoUpdate();
-                player.getInventory().placeItemBackInInventory(egg);
+                player.getInventory().placeItemBackInInventory(egg, net.minecraft.util.Prediction.SERVER_ONLY);
                 player.getInventory().tick();
                 world.setBlockAndUpdate(pos, state.setValue(HAS_EGG, !pastureInventory.isEmpty()));
 
