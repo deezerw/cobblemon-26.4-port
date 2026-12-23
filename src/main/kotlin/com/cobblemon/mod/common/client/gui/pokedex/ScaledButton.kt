@@ -45,7 +45,6 @@ class ScaledButton(
         }
 
     var isWidgetActive = false
-    var isVisible = true
 
     override fun mouseDragged(event: MouseButtonEvent, dragX: Double, dragY: Double): Boolean {
         return false
