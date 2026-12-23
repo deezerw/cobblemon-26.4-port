@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipes": "cobblemon:campfire_pot/coward_candy"
+        "recipes": "cobblemon:campfire_pot/coward_candy_l"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
