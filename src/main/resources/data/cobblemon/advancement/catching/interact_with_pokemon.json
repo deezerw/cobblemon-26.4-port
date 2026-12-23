@@ -15,8 +15,12 @@
     "bucket_interactable_pokemon": {
       "conditions": {
         "player": {
-          "flags": {
-            "is_sneaking": false
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:flags": {
+              "is_sneaking": false
+            }
           }
         },
         "entity": {
@@ -35,8 +39,12 @@
     "shear_interactable_pokemon": {
       "conditions": {
         "player": {
-          "flags": {
-            "is_sneaking": false
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:flags": {
+              "is_sneaking": false
+            }
           }
         },
         "entity": {
@@ -55,8 +63,12 @@
     "bottle_interactable_pokemon": {
       "conditions": {
         "player": {
-          "flags": {
-            "is_sneaking": false
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:flags": {
+              "is_sneaking": false
+            }
           }
         },
         "entity": {
@@ -75,8 +87,12 @@
     "brush_interactable_pokemon": {
       "conditions": {
         "player": {
-          "flags": {
-            "is_sneaking": false
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:flags": {
+              "is_sneaking": false
+            }
           }
         },
         "entity": {
@@ -95,8 +111,12 @@
     "bonemeal_interactable_pokemon": {
       "conditions": {
         "player": {
-          "flags": {
-            "is_sneaking": false
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:flags": {
+              "is_sneaking": false
+            }
           }
         },
         "entity": {
@@ -115,8 +135,12 @@
     "bowl_interactable_pokemon": {
       "conditions": {
         "player": {
-          "flags": {
-            "is_sneaking": false
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:flags": {
+              "is_sneaking": false
+            }
           }
         },
         "entity": {
