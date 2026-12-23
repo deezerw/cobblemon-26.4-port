@@ -59,7 +59,7 @@ import net.minecraft.client.renderer.rendertype.RenderSetup
 import com.cobblemon.mod.common.client.render.CobblemonRenderPipelines
 import com.cobblemon.mod.common.util.cobblemonResource
 import net.minecraft.client.renderer.rendertype.RenderType
-import net.minecraft.client.renderer.texture.DynamicTexture
+import com.cobblemon.mod.common.client.render.texture.DynamicTexture
 import net.minecraft.resources.Identifier
 import net.minecraft.util.Mth
 import net.minecraft.world.entity.Entity
@@ -436,7 +436,7 @@ open class PosableModel(@Transient override val rootPart: Bone) : ModelFrame {
         fun register(texture: DynamicTexture): Identifier {
             val id = cobblemonResource("dynamic_layer/${next}")
             next = (next + 1) % SLOTS
-            Minecraft.getInstance().textureManager.register(id, texture)
+            com.cobblemon.mod.common.client.render.texture.DynamicTexture.register(id, texture)
             return id
         }
     }

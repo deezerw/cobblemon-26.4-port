@@ -23,7 +23,7 @@ import com.cobblemon.mod.common.entity.npc.NPCPlayerModelType
 import com.cobblemon.mod.common.util.cobblemonResource
 import com.mojang.blaze3d.platform.NativeImage
 import net.minecraft.client.Minecraft
-import net.minecraft.client.renderer.texture.DynamicTexture
+import com.cobblemon.mod.common.client.render.texture.DynamicTexture
 import net.minecraft.network.syncher.EntityDataAccessor
 
 class NPCClientDelegate : PosableState(), NPCSideDelegate {
@@ -48,7 +48,7 @@ class NPCClientDelegate : PosableState(), NPCSideDelegate {
             val currentTexture = getEntity().entityData.get(NPCEntity.NPC_PLAYER_TEXTURE)
             val textureResource = cobblemonResource(npcEntity.uuid.toString())
             if (currentTexture.model != NPCPlayerModelType.NONE) {
-                Minecraft.getInstance().textureManager.register(textureResource, DynamicTexture(textureResource::toString, NativeImage.read(currentTexture.texture)))
+                com.cobblemon.mod.common.client.render.texture.DynamicTexture.register(textureResource, com.cobblemon.mod.common.client.render.texture.DynamicTexture(textureResource::toString, NativeImage.read(currentTexture.texture)))
                 runtime.environment.setSimpleVariable("texture", StringValue(textureResource.toString()))
             }
         } else if (data == HITBOX_EYES_HEIGHT) {

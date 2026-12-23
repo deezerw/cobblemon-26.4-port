@@ -22,7 +22,7 @@ import com.google.gson.GsonBuilder
 import com.google.gson.annotations.SerializedName
 import com.mojang.blaze3d.platform.NativeImage
 import net.minecraft.client.Minecraft
-import net.minecraft.client.renderer.texture.DynamicTexture
+import com.cobblemon.mod.common.client.render.texture.DynamicTexture
 import kotlin.math.floor
 import net.minecraft.resources.Identifier
 import org.joml.Vector3f

@@ -74,11 +74,11 @@ class EventTriggerTimeline(var map: MutableMap<Double, MutableList<String>>): En
     }
 
     override fun encode(buffer: RegistryFriendlyByteBuf) {
-        buffer.writeMap(map, { pb, k -> pb.writeDouble(k) }, { pb: FriendlyByteBuf, v: Collection<String> -> pb.writeCollection(v) { _: FriendlyByteBuf, s: String -> pb.writeString(s) } })
+        buffer.writeMap(map, { pb, k -> pb.writeDouble(k) }, { pb: FriendlyByteBuf, v: MutableList<String> -> pb.writeCollection(v) { _: FriendlyByteBuf, s: String -> pb.writeString(s) } })
     }
 
     override fun decode(buffer: RegistryFriendlyByteBuf) {
-        map = buffer.readMap({ pb -> pb.readDouble() }, { pb: FriendlyByteBuf -> pb.readList { _: FriendlyByteBuf -> pb.readString() }.toMutableList() }).toMutableMap()
+        map = buffer.readMap({ pb -> pb.readDouble() }, { pb -> FriendlyByteBuf(pb).readList { it.readString() }.toMutableList() }).toMutableMap()
     }
 
     fun check(storm: ParticleStorm, particle: SnowstormParticle?, previousTime: Double, newTime: Double) {

@@ -15,7 +15,6 @@ import net.minecraft.client.gui.screens.MenuScreens
 import net.minecraft.core.RegistrationInfo
 import net.minecraft.core.WritableRegistry
 import net.minecraft.core.registries.BuiltInRegistries
-import net.minecraft.core.registries.Registries
 import net.minecraft.resources.ResourceKey
 
 /** Adds Cobblemon's menu screens to vanilla's screen registry while MenuScreens bootstraps. */
@@ -26,12 +25,12 @@ object CobblemonMenuScreens {
         add(registry, CobblemonMenuType.TM_MACHINE) { menu, inventory, title -> TMMachineScreen(menu, inventory, title) }
     }
 
-    private fun <T : net.minecraft.world.inventory.AbstractContainerMenu, U : net.minecraft.client.gui.screens.Screen> add(
+    private fun <T : net.minecraft.world.inventory.AbstractContainerMenu, U> add(
         registry: WritableRegistry<MenuScreens.ScreenConstructor<*, *>>,
         menuType: net.minecraft.world.inventory.MenuType<T>,
         factory: (T, net.minecraft.world.entity.player.Inventory, net.minecraft.network.chat.Component) -> U
-    ) {
-        val key = ResourceKey.create(Registries.MENU, BuiltInRegistries.MENU.getKey(menuType))
+    ) where U : net.minecraft.client.gui.screens.Screen, U : net.minecraft.client.gui.screens.inventory.MenuAccess<T> {
+        val key = ResourceKey.create(registry.key(), BuiltInRegistries.MENU.getKey(menuType)!!)
         registry.register(key, MenuScreens.ScreenConstructor<T, U> { menu, inventory, title -> factory(menu, inventory, title) }, RegistrationInfo.BUILT_IN)
     }
 }
