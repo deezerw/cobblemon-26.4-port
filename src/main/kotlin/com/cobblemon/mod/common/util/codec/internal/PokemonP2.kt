@@ -97,13 +97,6 @@ internal data class PokemonP2(
                         return DataResult.success(a.result().orElse(Pair.of(ItemStack.EMPTY, input)))
                     }
 
-                    override fun <T : Any> coApply(
-                        ops: DynamicOps<T>,
-                        input: ItemStack?,
-                        t: DataResult<T>
-                    ): DataResult<T> {
-                        return t
-                    }
                 }).optionalFieldOf(DataKeys.HELD_ITEM, ItemStack.EMPTY).forGetter(PokemonP2::heldItem),
                 CompoundTag.CODEC.fieldOf(DataKeys.POKEMON_PERSISTENT_DATA).forGetter(PokemonP2::persistentData),
                 UUIDUtil.LENIENT_CODEC.optionalFieldOf(DataKeys.TETHERING_ID).forGetter(PokemonP2::tetheringId),

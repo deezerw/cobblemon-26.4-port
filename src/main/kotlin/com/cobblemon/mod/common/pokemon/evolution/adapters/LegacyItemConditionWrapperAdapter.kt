@@ -59,7 +59,7 @@ class LegacyItemConditionWrapperAdapter(val registryAccess: HolderGetter.Provide
                 val nbtPredicate = NbtPredicate.CODEC.decode(JsonOps.INSTANCE, jObject.get(LEGACY_NBT)).result().get().first
                 val itemCustomDataPredicate = CustomDataPredicate(nbtPredicate)
                 return this.withLazyTag(builder
-                    .withComponents(net.minecraft.advancements.criterion.DataComponentMatchers.Builder.components().partial(DataComponentPredicates.CUSTOM_DATA, itemCustomDataPredicate).build())
+                    .withComponents(net.minecraft.advancements.predicates.DataComponentMatchers.Builder.components().partial(DataComponentPredicates.CUSTOM_DATA, itemCustomDataPredicate).build())
                     .build(), jObject.get(LEGACY_ITEM).asString)
             }
         }

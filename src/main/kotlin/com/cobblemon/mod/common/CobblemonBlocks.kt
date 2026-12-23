@@ -205,7 +205,7 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
                 entity === EntityTypes.OCELOT || entity === EntityTypes.PARROT
             }.isSuffocating { _: BlockState?, _: BlockGetter?, _: BlockPos? ->
                 false
-            }.isViewBlocking { _: BlockState?, _: BlockGetter?, _: BlockPos? ->
+            }.isViewBlocking { _: BlockState, _: BlockGetter, _: BlockPos, _: net.minecraft.world.phys.AABB ->
                 false
             }.ignitedByLava().pushReaction(PushReaction.POPPED)
             .isRedstoneConductor { _: BlockState?, _: BlockGetter?, _: BlockPos? ->

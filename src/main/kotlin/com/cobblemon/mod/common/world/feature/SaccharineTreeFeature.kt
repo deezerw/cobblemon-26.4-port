@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.world.feature
 
+import net.minecraft.world.level.block.entity.BlockEntityTypes
 import com.mojang.serialization.MapCodec
 
 import com.cobblemon.mod.common.CobblemonEntities
@@ -223,7 +224,7 @@ class SaccharineTreeFeature(config: BlockStateConfiguration) : ConfiguredCobblem
     }
 
     private fun populateBeeNest(worldGenLevel: WorldGenLevel, pos: BlockPos) {
-        worldGenLevel.getBlockEntity(pos, BlockEntityType.BEEHIVE)
+        worldGenLevel.getBlockEntity(pos, BlockEntityTypes.BEEHIVE)
             .ifPresent(
                 Consumer { beehiveBlockEntity: BeehiveBlockEntity? ->
                     val randomSource: RandomSource = worldGenLevel.random

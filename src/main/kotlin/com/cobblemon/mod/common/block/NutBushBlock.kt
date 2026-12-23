@@ -88,7 +88,7 @@ class NutBushBlock(properties: Properties) : VegetationBlock(properties), Boneme
         hand: InteractionHand,
         hitResult: BlockHitResult
     ): InteractionResult {
-        return if (isValidBonemealTarget(level, pos, state) && stack.`is`(Items.BONE_MEAL))
+        return if (isValidBonemealTarget(level, pos, state, BonemealSource.INTERACTION) && stack.`is`(Items.BONE_MEAL))
             InteractionResult.PASS
         else super.useItemOn(stack, state, level, pos, player, hand, hitResult)
     }

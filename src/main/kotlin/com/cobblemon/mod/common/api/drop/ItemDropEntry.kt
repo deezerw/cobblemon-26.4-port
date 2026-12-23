@@ -55,9 +55,10 @@ open class ItemDropEntry : DropEntry {
                 it
             }
         }
-        if (components != null) {
+        val componentsNbt = components
+        if (componentsNbt != null) {
             val registryOps = RegistryOps.create(JsonOps.INSTANCE, world.registryAccess())
-            val decodeResult = DataComponentPatch.CODEC.parse(registryOps, components)
+            val decodeResult = DataComponentPatch.CODEC.parse(registryOps, componentsNbt)
             decodeResult.ifSuccess { patch ->
                 stack.applyComponentsAndValidate(patch)
             }.ifError { error ->

@@ -39,9 +39,9 @@ class CobblemonFeature(config: CobblemonFeatureConfiguration) : ConfiguredCobble
         val cobblemonFeatureConfiguration = context.config()
 
         val i = randomSource.nextInt(cobblemonFeatureConfiguration.cobblemonStructures.size)
-        val structureTemplateManager: StructureTemplateManager = worldGenLevel.level.server.structureManager
+        val structureTemplateManager: StructureTemplateManager = worldGenLevel.level.server.structureTemplateManager
         val structureTemplate: StructureTemplate =
-            structureTemplateManager.getOrCreate(cobblemonFeatureConfiguration.cobblemonStructures[i])
+            structureTemplateManager.getOrEmpty(cobblemonFeatureConfiguration.cobblemonStructures[i])
 
         val structurePlaceSettings = StructurePlaceSettings()
             .setRotation(rotation)

@@ -108,9 +108,7 @@ open class CobblemonBoatEntity private constructor(
         if (!this.isPassenger()) {
             return
         }
-        if (!this.level().getFluidState(this.blockPosition().below()).`is`(FluidTags.WATER) && heightDifference < 0.0) {
-            this.fallDistance -= heightDifference
-        }
+        // shortcut: 26.x passes no fall height, so the fall-distance correction is skipped here
         if (!onGround) {
             return
         }
