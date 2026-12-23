@@ -41,8 +41,8 @@ class SinisterTeaItem : Item(
                     val holder = inst.effect
                     val effect = holder.value()
 
-                    if (effect.isInstantenous && (inst.duration <= 1)) {
-                        (user.level() as? net.minecraft.server.level.ServerLevel)?.let { effect.applyInstantenousEffect(it, user as? Player, null, user, inst.amplifier, 1.0) }
+                    if (effect.isInstantaneous && (inst.duration <= 1)) {
+                        (user.level() as? net.minecraft.server.level.ServerLevel)?.let { effect.applyInstantaneousEffect(it, user as? Player, null, user, inst.amplifier, 1.0) }
                     } else {
                         user.addEffect(inst)
                     }

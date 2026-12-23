@@ -15,7 +15,6 @@ import net.minecraft.world.InteractionResult
 import net.minecraft.world.entity.player.Player
 import net.minecraft.world.item.BlockItem
 import net.minecraft.world.item.ItemStack
-import net.minecraft.world.item.PlaceOnWaterBlockItem
 import net.minecraft.world.item.context.BlockPlaceContext
 import net.minecraft.world.item.context.UseOnContext
 import net.minecraft.world.level.ClipContext
@@ -30,7 +29,7 @@ class MedicinalLeekItem(block: MedicinalLeekBlock, settings: Properties) : Block
     override fun useOn(context: UseOnContext): InteractionResult = InteractionResult.PASS
 
     override fun use(world: Level, user: Player, hand: InteractionHand): InteractionResult {
-        val blockHitResult = PlaceOnWaterBlockItem.getPlayerPOVHitResult(world, user, ClipContext.Fluid.SOURCE_ONLY)
+        val blockHitResult = BlockItem.getPlayerPOVHitResult(world, user, ClipContext.Fluid.SOURCE_ONLY)
         val blockHitResult2 = blockHitResult.withPosition(blockHitResult.blockPos.above())
         val placeResult = this.place(BlockPlaceContext(UseOnContext(user, hand, blockHitResult2)))
         val stack = user.getItemInHand(hand)

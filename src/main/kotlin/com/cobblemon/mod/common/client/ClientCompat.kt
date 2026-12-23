@@ -25,7 +25,7 @@ val Camera.partialTickTime: Float
     get() = Minecraft.getInstance().deltaTracker.getGameTimeDeltaPartialTick(true)
 
 val Minecraft.toasts: ToastManager
-    get() = toastManager
+    get() = gui.toastManager()
 
 val Minecraft.timer: DeltaTracker
     get() = deltaTracker

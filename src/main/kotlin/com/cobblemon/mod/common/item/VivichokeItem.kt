@@ -14,14 +14,13 @@ import net.minecraft.world.InteractionHand
 import net.minecraft.world.entity.player.Player
 import net.minecraft.world.item.BlockItem
 import net.minecraft.world.item.ItemStack
-import net.minecraft.world.item.PlaceOnWaterBlockItem
 import net.minecraft.world.item.context.UseOnContext
 import net.minecraft.world.level.ClipContext
 import net.minecraft.world.level.Level
 
 class VivichokeItem(block: VivichokeBlock) : BlockItem(block, Properties().useItemDescriptionPrefix()) {
     override fun use(world: Level, user: Player, hand: InteractionHand): InteractionResult {
-        val blockHitResult = PlaceOnWaterBlockItem.getPlayerPOVHitResult(world, user, ClipContext.Fluid.SOURCE_ONLY)
+        val blockHitResult = BlockItem.getPlayerPOVHitResult(world, user, ClipContext.Fluid.SOURCE_ONLY)
         val blockHitResult2 = blockHitResult.withPosition(blockHitResult.blockPos.above())
         val actionResult: InteractionResult = super.useOn(UseOnContext(user, hand, blockHitResult2))
         return actionResult
