@@ -8,7 +8,7 @@
           "type": "minecraft:item",
           "modifier": [
             {
-              "destination": "cobblemon:shipwreck_cove",
+              "destination": "#cobblemon:shipwreck_cove",
               "decoration": "red_x",
               "zoom": 4,
               "skip_existing_chunks": true,

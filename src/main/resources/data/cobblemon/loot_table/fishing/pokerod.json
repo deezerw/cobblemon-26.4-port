@@ -18,8 +18,7 @@
           "condition": {
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "cobblemon:poke_bobber",
+              "cobblemon:poke_bobber": {
                 "in_open_water": true
               }
             },
@@ -34,8 +33,7 @@
           "condition": {
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "cobblemon:poke_bobber",
+              "cobblemon:poke_bobber": {
                 "in_open_water": true
               }
             },
