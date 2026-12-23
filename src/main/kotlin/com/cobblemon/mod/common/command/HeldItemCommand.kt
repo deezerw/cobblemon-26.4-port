@@ -34,7 +34,7 @@ object HeldItemCommand {
             .permission(CobblemonPermissions.HELD_ITEM)
             .then(argument(TARGET, EntityArgument.player())
                 .then(argument(SLOT, PartySlotArgumentType.partySlot())
-                    .then(argument(ITEM, ItemArgument.item(commandRegistryAccess))
+                    .then(argument(ITEM, ItemArgument.item())
                         .executes(this::execute)
                     )
                 )

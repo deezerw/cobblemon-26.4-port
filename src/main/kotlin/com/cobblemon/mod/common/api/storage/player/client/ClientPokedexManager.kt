@@ -39,7 +39,7 @@ class ClientPokedexManager(
                 { buf.readString().asIdentifierDefaultingNamespace() },
                 { SpeciesDexRecord().also { it.decode(buf) } }
             )
-            return SetClientPlayerDataPacket(PlayerInstancedDataStoreTypes.POKEDEX, ClientPokedexManager(map))
+            return SetClientPlayerDataPacket(PlayerInstancedDataStoreTypes.POKEDEX, ClientPokedexManager(map.toMutableMap()))
         }
 
         fun runAction(data: ClientInstancedPlayerData) {

@@ -75,7 +75,7 @@ object GiveTmCommand {
             val stackSize = remaining.coerceAtMost(64)
             val stack = TMMoveComponent.createStack(move).copyWithCount(stackSize)
             if (!player.addItem(stack)) {
-                player.drop(stack, false)
+                player.drop(stack, false, net.minecraft.util.Prediction.SERVER_ONLY)
             }
             remaining -= stackSize
         }

@@ -16,7 +16,7 @@ import net.minecraft.resources.Identifier
 import net.minecraft.world.level.storage.loot.BuiltInLootTables
 import net.minecraft.world.level.storage.loot.LootPool
 import net.minecraft.world.level.storage.loot.entries.NestedLootTable
-import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator
+import net.minecraft.world.level.storage.loot.providers.number.ints.UniformGenerator
 import org.jetbrains.annotations.ApiStatus
 
 /**

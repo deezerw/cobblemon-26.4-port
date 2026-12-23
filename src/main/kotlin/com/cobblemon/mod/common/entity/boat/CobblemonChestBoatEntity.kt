@@ -75,7 +75,7 @@ class CobblemonChestBoatEntity(entityType: EntityType<CobblemonChestBoatEntity>,
 
     public override fun destroy(level: ServerLevel, source: DamageSource) {
         this.destroy(level, this.dropItem())
-        this.chestVehicleDestroyed(source, level, this)
+        this.chestVehicleDestroyed(source, level)
     }
 
     override fun remove(reason: RemovalReason) {

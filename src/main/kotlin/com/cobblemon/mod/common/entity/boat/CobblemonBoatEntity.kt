@@ -102,7 +102,7 @@ open class CobblemonBoatEntity private constructor(
     override fun getSinglePassengerXOffset(): Float = this.boatType.mountedOffset
 
     // Boats broke into planks and sticks when falling onto land until 1.21.2; Cobblemon's boats keep doing so.
-    override fun checkFallDamage(heightDifference: Double, onGround: Boolean, state: BlockState, landedPosition: BlockPos) {
+    override fun checkFallDamage(onGround: Boolean, state: BlockState, landedPosition: BlockPos) {
         val accessor = this.accessor()
         accessor.setFallVelocity(this.deltaMovement.y)
         if (!this.isPassenger()) {

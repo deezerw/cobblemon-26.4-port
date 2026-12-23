@@ -176,9 +176,6 @@ fun drawString(
     font: Identifier? = null
 ) {
     val comp = Component.literal(text).also {
-        font?.run {
-            it.toFlatList(it.style.withFont(this))
-        }
     }
     val textRenderer = Minecraft.getInstance().font
     context.text(textRenderer, comp, x.toInt(), y.toInt(), legacyTextColour(colour), shadow)

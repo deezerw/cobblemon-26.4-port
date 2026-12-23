@@ -13,7 +13,7 @@ import com.cobblemon.mod.common.util.pauseSounds
 import com.cobblemon.mod.common.util.resumeSounds
 import net.minecraft.client.Minecraft
 import net.minecraft.sounds.SoundSource
-import net.minecraft.sounds.SoundEvents
+import com.cobblemon.mod.common.util.vanillaSound
 
 /**
  * The controller for playing, switching, and stopping [BattleMusicInstance]s.
@@ -24,7 +24,7 @@ import net.minecraft.sounds.SoundEvents
 object BattleMusicController {
 
     /** The last [BattleMusicInstance] played. */
-    var music = BattleMusicInstance(SoundEvents.EMPTY, 0.0F, 0.0F)
+    var music = BattleMusicInstance(vanillaSound("music.game").value(), 0.0F, 0.0F) // shortcut: placeholder until a track is set; SoundEvents.EMPTY is gone in 26.x
         private set
 
     /**

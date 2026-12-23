@@ -43,7 +43,7 @@ data class Seat(
             return Seat(
                 buffer.readNullable { buffer.readString() } ?: "",
                 buffer.readNullable { buffer.readString().asExpression() },
-                buffer.readNullable { buffer.readList { SeatPoseAnimations.decode(buffer) } },
+                buffer.readNullable { buffer.readList { SeatPoseAnimations.decode(buffer) }.toMutableList() },
                 buffer.readBoolean()
             )
         }

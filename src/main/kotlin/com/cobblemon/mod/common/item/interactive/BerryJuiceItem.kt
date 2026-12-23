@@ -66,7 +66,7 @@ class BerryJuiceItem : CobblemonItem(Properties()), PokemonSelectingItem, Healin
             val woodenBowlItemStack = ItemStack(Items.BOWL)
             if (!player.inventory.add(woodenBowlItemStack)) {
                 // Drop the item into the world if the inventory is full
-                player.drop(woodenBowlItemStack, false)
+                player.drop(woodenBowlItemStack, false, net.minecraft.util.Prediction.SERVER_ONLY)
             }
         }
         return InteractionResult.SUCCESS
@@ -79,7 +79,7 @@ class BerryJuiceItem : CobblemonItem(Properties()), PokemonSelectingItem, Healin
             val woodenBowlItemStack = ItemStack(Items.BOWL)
             if (!player.inventory.add(woodenBowlItemStack)) {
                 // Drop the item into the world if the inventory is full
-                player.drop(woodenBowlItemStack, false)
+                player.drop(woodenBowlItemStack, false, net.minecraft.util.Prediction.SERVER_ONLY)
             }
         }
     }

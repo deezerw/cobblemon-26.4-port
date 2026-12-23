@@ -91,7 +91,7 @@ class PokedexEntry(
                 form
             }
             val variations = buffer.readList { PokedexCosmeticVariation().also { it.decode(buffer) } }
-            return PokedexEntry(id, entryId, displayAspects, conditionAspects, forms, variations)
+            return PokedexEntry(id, entryId, displayAspects, conditionAspects, forms.toMutableList(), variations.toMutableList())
         }
     }
 }

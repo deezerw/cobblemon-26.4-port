@@ -18,7 +18,7 @@ import com.mojang.serialization.Dynamic
 abstract class PokemonFix(outputSchema: Schema) : DataFix(outputSchema, false) {
     override fun makeRule(): TypeRewriteRule {
         val oldPokemonType = inputSchema.getType(CobblemonTypeReferences.POKEMON)
-        return this.fixTypeEverywhereTyped(this::class.simpleName, oldPokemonType) { pokemon ->
+        return this.fixTypeEverywhereTyped(this::class.simpleName ?: "PokemonFix", oldPokemonType) { pokemon ->
             pokemon.update(DSL.remainderFinder(), ::fixPokemonData)
         }
     }

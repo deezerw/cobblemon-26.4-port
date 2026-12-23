@@ -40,4 +40,4 @@ fun EditBox.setFilter(filter: Predicate<String>) {
  * press is reported as the enter key without modifiers.
  */
 fun net.minecraft.client.gui.components.AbstractButton.onPress() =
-    onPress(net.minecraft.client.input.KeyEvent(com.mojang.blaze3d.platform.InputConstants.KEY_RETURN, 0, 0))
+    onPress(net.minecraft.client.input.KeyEvent(com.mojang.blaze3d.platform.InputConstants.KEY_RETURN, 0, 0, false))

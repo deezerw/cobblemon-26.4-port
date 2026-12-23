@@ -48,4 +48,4 @@ abstract class ArbitrarilyMappedSerializableCompanion<T : CodecMapped, K>(
     }
 }
 
-class RegisteredSubtype<T>(val clazz: Class<out T>, val codec: Codec<out T>)
+class RegisteredSubtype<T : Any>(val clazz: Class<out T>, val codec: Codec<out T>)
