@@ -39,10 +39,10 @@ class MintLitterBlock(properties: Properties) : Block(properties) {
 
     override fun getStateForPlacement(context: BlockPlaceContext): BlockState? {
         val blockState = context.getLevel().getBlockState(context.getClickedPos())
-        return if (blockState.`is`(this)) blockState.setValue<Int, Int>(
+        return if (blockState.`is`(this)) blockState.setValue<Int>(
             AMOUNT,
             min(4, blockState.getValue<Int>(AMOUNT) as Int + 1)
-        ) as BlockState else this.defaultBlockState().setValue<Direction, Direction>(
+        ) as BlockState else this.defaultBlockState().setValue<Direction>(
             FACING,
             context.getHorizontalDirection().getOpposite()
         ) as BlockState

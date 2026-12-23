@@ -12,7 +12,7 @@ import net.minecraft.world.Container
 import net.minecraft.world.inventory.Slot
 import net.minecraft.world.item.ItemStack
 
-class SeasoningSlot(val menu: CookingPotMenu, container: Container, slot: Int, x: Int, y: Int) : Slot(container, slot, x, y) {
+class SeasoningSlot(val menu: CookingPotMenu, container: Container, slot: Int, x: Int, y: Int) : Slot(container, slot, x, y, Slot.Section.CONTAINER) {
     override fun mayPlace(stack: ItemStack): Boolean {
         val recipe = menu.currentActiveRecipe?.value() ?: return false
         return stack.`is`(recipe.seasoningTag) && super.mayPlace(stack)

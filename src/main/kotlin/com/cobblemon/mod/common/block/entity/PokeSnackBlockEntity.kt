@@ -304,7 +304,7 @@ open class PokeSnackBlockEntity(pos: BlockPos, state: BlockState) :
 
         if (tag.contains(DataKeys.FOOD_COLOUR)) {
             CobblemonItemComponents.FOOD_COLOUR.codec()
-                ?.parse(NbtOps.INSTANCE, tag.get(DataKeys.FOOD_COLOUR))
+                ?.parse(NbtOps.INSTANCE, tag.get(DataKeys.FOOD_COLOUR)!!)
                 ?.result()
                 ?.ifPresent { component ->
                     foodColourComponent = component

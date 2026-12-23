@@ -86,7 +86,7 @@ class CookingPotMenu : RecipeBookMenu, ContainerListener {
         for ((index, slotIndex) in CampfireBlockEntity.CRAFTING_GRID_SLOTS.withIndex()) {
             val i = index / CampfireBlockEntity.CRAFTING_GRID_WIDTH
             val j = index % CampfireBlockEntity.CRAFTING_GRID_WIDTH
-            addSlot(Slot(this.container, slotIndex, 33 + j * 18, 18 + i * 18))
+            addSlot(Slot(this.container, slotIndex, 33 + j * 18, 18 + i * 18, Slot.Section.CONTAINER))
         }
 
         for ((index, slotIndex) in CampfireBlockEntity.SEASONING_SLOTS.withIndex()) {
@@ -96,11 +96,11 @@ class CookingPotMenu : RecipeBookMenu, ContainerListener {
         for ((index, _) in CampfireBlockEntity.PLAYER_INVENTORY_SLOTS.withIndex()) {
             val i = index / CampfireBlockEntity.PLAYER_INVENTORY_WIDTH
             val j = index % CampfireBlockEntity.PLAYER_INVENTORY_WIDTH
-            addSlot(Slot(playerInventory, index + 9, 8 + j * 18, 84 + i * 18))
+            addSlot(Slot(playerInventory, index + 9, 8 + j * 18, 84 + i * 18, Slot.Section.INVENTORY))
         }
 
         for ((index, _) in CampfireBlockEntity.PLAYER_HOTBAR_SLOTS.withIndex()) {
-            addSlot(Slot(playerInventory, index, 8 + index * 18, 142))
+            addSlot(Slot(playerInventory, index, 8 + index * 18, 142, Slot.Section.HOTBAR))
         }
     }
 

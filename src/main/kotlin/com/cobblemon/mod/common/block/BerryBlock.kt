@@ -36,7 +36,7 @@ import net.minecraft.world.entity.LivingEntity
 import net.minecraft.world.entity.player.Player
 import net.minecraft.world.item.ItemStack
 import net.minecraft.world.item.Items
-import net.minecraft.world.item.ShovelItem
+import net.minecraft.tags.ItemTags
 import net.minecraft.world.level.BlockGetter
 import net.minecraft.world.level.Level
 import net.minecraft.world.level.LevelAccessor
@@ -210,7 +210,7 @@ class BerryBlock(private val berryIdentifier: Identifier, settings: Properties) 
         blockHitResult: BlockHitResult
     ): InteractionResult {
         val treeEntity = world.getBlockEntity(pos) as BerryBlockEntity
-        if (player.getItemInHand(InteractionHand.MAIN_HAND).item is ShovelItem && getMulch(treeEntity) != MulchVariant.NONE) {
+        if (player.getItemInHand(InteractionHand.MAIN_HAND).`is`(ItemTags.SHOVELS) && getMulch(treeEntity) != MulchVariant.NONE) {
             treeEntity.setMulch(MulchVariant.NONE, world, state, pos)
             treeEntity.setChanged()
             world.playSound(null, pos, CobblemonSounds.MULCH_REMOVE, SoundSource.BLOCKS, 0.6F, 1F)

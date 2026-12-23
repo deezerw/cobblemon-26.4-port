@@ -39,7 +39,7 @@ open class WallAttachedDirectionalBlock(settings: Properties): HorizontalDirecti
             .setValue(WATERLOGGED, false))
     }
 
-    fun codec(): MapCodec<out WallAttachedDirectionalBlock> = CODEC
+    open fun codec(): MapCodec<out WallAttachedDirectionalBlock> = CODEC
 
     override fun createBlockStateDefinition(builder: StateDefinition.Builder<Block, BlockState>) {
         builder.add(HORIZONTAL_FACING, WATERLOGGED)

@@ -22,7 +22,7 @@ class CookingPotResultSlot(
     index: Int,
     x: Int,
     y: Int
-) : Slot(container, index, x, y) {
+) : Slot(container, index, x, y, Slot.Section.RESULT) {
 
     override fun onTake(player: Player, stack: ItemStack) {
         if (stack.has(CobblemonItemComponents.FLAVOUR)) {

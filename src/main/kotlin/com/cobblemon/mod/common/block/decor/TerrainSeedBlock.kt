@@ -247,14 +247,14 @@ class TerrainSeedBlock(private val terrainSeedType: TerrainSeedType, settings: P
     }
 
     override fun playerDestroy(
-        level: Level,
-        player: Player,
+        level: ServerLevel,
+        player: ServerPlayer,
         pos: BlockPos,
         state: BlockState,
         blockEntity: BlockEntity?,
-        tool: ItemStack
+        destroyedWith: ItemStack
     ) {
-        super.playerDestroy(level, player, pos, Blocks.AIR.defaultBlockState(), blockEntity, tool)
+        super.playerDestroy(level, player, pos, Blocks.AIR.defaultBlockState(), blockEntity, destroyedWith)
     }
 
     fun preventDropFromBottomPart(level: Level, pos: BlockPos, state: BlockState, player: Player?) {
