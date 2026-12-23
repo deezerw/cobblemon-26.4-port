@@ -46,3 +46,5 @@ and the feature list below is checked off.
 - CompatShims: clamp, sidedSuccessCompat, ownerUUID, suggestStrings, propertiesCodec/simpleCodec (shortcut: codecs drop properties).
 - Stale net.minecraft imports rewritten (scratch imports.py).
 - 2383 errors. Open: MultiBufferSource (99) + getBuffer (31) rendering, ContextAwarePredicate (23, advancement criteria redesigned in 26.4), DispenseItemBehavior (21), screen (20), KEYSYM (20).
+- Tick (03:2x): PushReaction.BLOCK -> IMMOVEABLE; InputConstants.Type.KEYSYM -> KEYBOARD. 2344 errors.
+  Note: DispenseItemBehavior, SingletonArgumentInfo, FeaturePlaceContext and ContextAwarePredicate are not in the 26.4 jar at all: each needs a redesign, not a rename.

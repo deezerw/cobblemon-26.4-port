@@ -101,25 +101,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/C
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:204:71 Unresolved reference 'PARROT'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:207:30 Argument type mismatch: actual type is '(BlockState?, BlockGetter?, BlockPos?) -> Boolean', but '(BlockState, BlockGetter, BlockPos, AABB) -> Boolean' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:218:90 Unresolved reference 'OAK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:493:59 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:498:59 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:503:59 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:508:59 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:513:59 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:518:102 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:524:59 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:534:44 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:540:153 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:543:163 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:772:162 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:774:185 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:776:185 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:778:188 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:781:185 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:784:147 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:792:44 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:805:180 Unresolved reference 'BLOCK'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:812:194 Unresolved reference 'BLOCK'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1311:81 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1312:9 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1314:9 'spawnFallingLeavesParticle' overrides nothing.
@@ -1504,8 +1485,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:152:53 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:152:61 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/widgets/SimpleNPCTextInputWidget.kt:152:69 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/party/PartyTutorialToasts.kt:38:47 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/party/PartyTutorialToasts.kt:43:49 Unresolved reference 'KEYSYM'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PasturePokemonScrollList.kt:95:5 'extractWidgetRenderState' overrides nothing. Potential signatures for overriding:
 fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pasture/PasturePokemonScrollList.kt:109:49 Too many arguments for 'fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit'.
@@ -2322,26 +2301,8 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/TradeGUI.kt:558:55 Argument type mismatch: actual type is 'SoundEvent', but 'Holder<SoundEvent>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/CobblemonBlockingKeyBinding.kt:24:53 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/CobblemonCustomKeyBinding.kt:24:53 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/CobblemonKeyBinding.kt:23:53 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/DebugKeybindings.kt:37:29 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/DebugKeybindings.kt:53:29 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/DebugKeybindings.kt:70:29 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/DebugKeybindings.kt:86:29 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/DebugKeybindings.kt:103:29 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/DebugKeybindings.kt:120:29 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/DebugKeybindings.kt:136:29 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/DebugKeybindings.kt:155:29 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/DownShiftPartyBinding.kt:19:25 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/HidePartyBinding.kt:17:25 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/PartySendBinding.kt:39:25 Unresolved reference 'KEYSYM'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/PartySendBinding.kt:82:37 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/PartySendBinding.kt:99:67 Unresolved reference 'hideGui' on receiver of type 'Options'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/PokeNavigatorBinding.kt:21:25 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/RidingFreelookBinding.kt:19:25 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/SummaryBinding.kt:20:25 Unresolved reference 'KEYSYM'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/keybind/keybinds/UpShiftPartyBinding.kt:19:25 Unresolved reference 'KEYSYM'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/battle/BattleApplyPassResponseHandler.kt:23:43 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/battle/BattleMadeInvalidChoiceHandler.kt:22:43 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/dialogue/DialogueClosedHandler.kt:18:36 Unresolved reference 'screen' on receiver of type 'Minecraft'.
@@ -3901,6 +3862,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 52s
+BUILD FAILED in 51s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1

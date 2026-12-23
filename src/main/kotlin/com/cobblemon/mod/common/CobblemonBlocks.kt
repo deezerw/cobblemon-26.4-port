@@ -490,38 +490,38 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
     @JvmField
     val BLACK_CAMPFIRE_POT = create("campfire_pot_black", { CampfirePotBlock(
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).sound(CobblemonSounds.CAMPFIRE_POT_SOUNDS)
-                .strength(0.5F).pushReaction(PushReaction.BLOCK).noOcclusion()
+                .strength(0.5F).pushReaction(PushReaction.IMMOVEABLE).noOcclusion()
         ) })
     @JvmField
     val BLUE_CAMPFIRE_POT = create("campfire_pot_blue", { CampfirePotBlock(
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLUE).sound(CobblemonSounds.CAMPFIRE_POT_SOUNDS)
-                .strength(0.5F).pushReaction(PushReaction.BLOCK).noOcclusion()
+                .strength(0.5F).pushReaction(PushReaction.IMMOVEABLE).noOcclusion()
         ) })
     @JvmField
     val GREEN_CAMPFIRE_POT = create("campfire_pot_green", { CampfirePotBlock(
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GREEN).sound(CobblemonSounds.CAMPFIRE_POT_SOUNDS)
-                .strength(0.5F).pushReaction(PushReaction.BLOCK).noOcclusion()
+                .strength(0.5F).pushReaction(PushReaction.IMMOVEABLE).noOcclusion()
         ) })
     @JvmField
     val PINK_CAMPFIRE_POT = create("campfire_pot_pink", { CampfirePotBlock(
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PINK).sound(CobblemonSounds.CAMPFIRE_POT_SOUNDS)
-                .strength(0.5F).pushReaction(PushReaction.BLOCK).noOcclusion()
+                .strength(0.5F).pushReaction(PushReaction.IMMOVEABLE).noOcclusion()
         ) })
     @JvmField
     val RED_CAMPFIRE_POT = create("campfire_pot_red", { CampfirePotBlock(
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).sound(CobblemonSounds.CAMPFIRE_POT_SOUNDS)
-                .strength(0.5F).pushReaction(PushReaction.BLOCK).noOcclusion()
+                .strength(0.5F).pushReaction(PushReaction.IMMOVEABLE).noOcclusion()
         ) })
     @JvmField
     val WHITE_CAMPFIRE_POT = create("campfire_pot_white", { CampfirePotBlock(
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GRAY)
-                .sound(CobblemonSounds.CAMPFIRE_POT_SOUNDS).strength(0.5F).pushReaction(PushReaction.BLOCK)
+                .sound(CobblemonSounds.CAMPFIRE_POT_SOUNDS).strength(0.5F).pushReaction(PushReaction.IMMOVEABLE)
                 .noOcclusion()
         ) })
     @JvmField
     val YELLOW_CAMPFIRE_POT = create("campfire_pot_yellow", { CampfirePotBlock(
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).sound(CobblemonSounds.CAMPFIRE_POT_SOUNDS)
-                .strength(0.5F).pushReaction(PushReaction.BLOCK).noOcclusion()
+                .strength(0.5F).pushReaction(PushReaction.IMMOVEABLE).noOcclusion()
         ) })
 
     @JvmField
@@ -531,16 +531,16 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
             properties = BlockBehaviour.Properties.of()
                 .mapColor(MapColor.STONE)
                 .strength(1.5F, Blocks.OBSIDIAN.explosionResistance)
-                .pushReaction(PushReaction.BLOCK)
+                .pushReaction(PushReaction.IMMOVEABLE)
         ) }
     )
 
 
     @JvmField
-    val CAMPFIRE = create("campfire", { CampfireBlock(BlockBehaviour.Properties.of().sound(BlockSoundSets.WOOD).noOcclusion().pushReaction(PushReaction.BLOCK).mapColor(MapColor.PODZOL).strength(2.0F).lightLevel{14}, false) })
+    val CAMPFIRE = create("campfire", { CampfireBlock(BlockBehaviour.Properties.of().sound(BlockSoundSets.WOOD).noOcclusion().pushReaction(PushReaction.IMMOVEABLE).mapColor(MapColor.PODZOL).strength(2.0F).lightLevel{14}, false) })
 
     @JvmField
-    val SOUL_CAMPFIRE = create("soul_campfire", { CampfireBlock(BlockBehaviour.Properties.of().sound(BlockSoundSets.WOOD).noOcclusion().pushReaction(PushReaction.BLOCK).mapColor(MapColor.PODZOL).strength(2.0F).lightLevel{9}, true) })
+    val SOUL_CAMPFIRE = create("soul_campfire", { CampfireBlock(BlockBehaviour.Properties.of().sound(BlockSoundSets.WOOD).noOcclusion().pushReaction(PushReaction.IMMOVEABLE).mapColor(MapColor.PODZOL).strength(2.0F).lightLevel{9}, true) })
 
     @JvmField
     val RELIC_COIN_POUCH = create("relic_coin_pouch", { CoinPouchBlock(BlockBehaviour.Properties.of().sound(CobblemonSounds.RELIC_COIN_POUCH_SOUNDS).pushReaction(PushReaction.POPPED).noOcclusion(), true) })
@@ -769,19 +769,19 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
     val PP_MAX = create("pp_max", { StackableItemBlock(BlockBehaviour.Properties.of().sound(CobblemonSounds.ITEM_BLOCK_BOTTLE_PILLS_SOUNDS).mapColor(MapColor.NONE).noOcclusion(), StackableItemBlock.StackableItemBlockType.VITAMIN) })
 
     @JvmField
-    val MONITOR = create("monitor", { MonitorBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.BLOCK).requiresCorrectToolForDrops().strength(5.0F, 6.0F).lightLevel { if (it.getValue(MonitorBlock.SCREEN) != MonitorBlock.MonitorScreen.OFF) 13 else 0 }) })
+    val MONITOR = create("monitor", { MonitorBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.IMMOVEABLE).requiresCorrectToolForDrops().strength(5.0F, 6.0F).lightLevel { if (it.getValue(MonitorBlock.SCREEN) != MonitorBlock.MonitorScreen.OFF) 13 else 0 }) })
     @JvmField
-    val DAMAGED_MONITOR = create("damaged_monitor", { DamagedMonitorBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.BLOCK).requiresCorrectToolForDrops().strength(5.0F, 6.0F).lightLevel { when (it.getValue(DamagedMonitorBlock.SCREEN)) { DamagedMonitorBlock.BrokenMonitorScreen.GLITCHING -> 10; else -> 0 } }) })
+    val DAMAGED_MONITOR = create("damaged_monitor", { DamagedMonitorBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.IMMOVEABLE).requiresCorrectToolForDrops().strength(5.0F, 6.0F).lightLevel { when (it.getValue(DamagedMonitorBlock.SCREEN)) { DamagedMonitorBlock.BrokenMonitorScreen.GLITCHING -> 10; else -> 0 } }) })
     @JvmField
-    val FOSSIL_ANALYZER = create("fossil_analyzer", { FossilAnalyzerBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.BLOCK).requiresCorrectToolForDrops().strength(5.0F, 6.0F).noOcclusion()) })
+    val FOSSIL_ANALYZER = create("fossil_analyzer", { FossilAnalyzerBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.IMMOVEABLE).requiresCorrectToolForDrops().strength(5.0F, 6.0F).noOcclusion()) })
     @JvmField
-    val RESTORATION_TANK = create("restoration_tank", { RestorationTankBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.GLASS).pushReaction(PushReaction.BLOCK).requiresCorrectToolForDrops().strength(5.0F, 6.0F).noOcclusion()) })
+    val RESTORATION_TANK = create("restoration_tank", { RestorationTankBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.GLASS).pushReaction(PushReaction.IMMOVEABLE).requiresCorrectToolForDrops().strength(5.0F, 6.0F).noOcclusion()) })
 
     @JvmField
-    val HEALING_MACHINE = create("healing_machine", { HealingMachineBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.BLOCK).strength(2F).noOcclusion().lightLevel { if (it.getValue(HealingMachineBlock.CHARGE_LEVEL) >= HealingMachineBlock.MAX_CHARGE_LEVEL) 12 else 5 }) })
+    val HEALING_MACHINE = create("healing_machine", { HealingMachineBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.IMMOVEABLE).strength(2F).noOcclusion().lightLevel { if (it.getValue(HealingMachineBlock.CHARGE_LEVEL) >= HealingMachineBlock.MAX_CHARGE_LEVEL) 12 else 5 }) })
 
     @JvmField
-    val PC = create("pc", { PCBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.BLOCK).strength(2F).noOcclusion().lightLevel { if ((it.getValue(PCBlock.ON) as Boolean) && (it.getValue(PCBlock.PART) == PCBlock.PCPart.TOP)) 13 else 0 }) })
+    val PC = create("pc", { PCBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(BlockSoundSets.METAL).pushReaction(PushReaction.IMMOVEABLE).strength(2F).noOcclusion().lightLevel { if ((it.getValue(PCBlock.ON) as Boolean) && (it.getValue(PCBlock.PART) == PCBlock.PCPart.TOP)) 13 else 0 }) })
 
     @JvmField
     val TM_MACHINE = create(
@@ -789,7 +789,7 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
             BlockBehaviour.Properties.of()
                 .mapColor(MapColor.COLOR_GREEN)
                 .sound(BlockSoundSets.METAL)
-                .pushReaction(PushReaction.BLOCK)
+                .pushReaction(PushReaction.IMMOVEABLE)
                 .strength(2F)
                 .noOcclusion()
         ) })
@@ -802,14 +802,14 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
     val DISC_SHELF = create("disc_shelf", { DiscShelfBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).sound(BlockSoundSets.METAL).strength(2.5F)) })
 
     @JvmField
-    val DISPLAY_CASE = create("display_case", { DisplayCaseBlock(BlockBehaviour.Properties.of().sound(CobblemonSounds.DISPLAY_CASE_SOUNDS).noOcclusion().pushReaction(PushReaction.BLOCK).mapColor(MapColor.STONE).strength(0.3F).requiresCorrectToolForDrops()) })
+    val DISPLAY_CASE = create("display_case", { DisplayCaseBlock(BlockBehaviour.Properties.of().sound(CobblemonSounds.DISPLAY_CASE_SOUNDS).noOcclusion().pushReaction(PushReaction.IMMOVEABLE).mapColor(MapColor.STONE).strength(0.3F).requiresCorrectToolForDrops()) })
 
     // TODO after 1.7
 //    @JvmField
-//    val INCENSE_SWEET = create("incense_sweet", { SweetIncenseBlock(BlockBehaviour.Properties.of().sound(CobblemonSounds.DISPLAY_CASE_SOUNDS).noOcclusion().pushReaction(PushReaction.BLOCK).mapColor(MapColor.STONE).strength(0.3F)) })
+//    val INCENSE_SWEET = create("incense_sweet", { SweetIncenseBlock(BlockBehaviour.Properties.of().sound(CobblemonSounds.DISPLAY_CASE_SOUNDS).noOcclusion().pushReaction(PushReaction.IMMOVEABLE).mapColor(MapColor.STONE).strength(0.3F)) })
 
     @JvmField
-    val PASTURE = create("pasture", { PastureBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).sound(BlockSoundSets.WOOD).strength(2F).noOcclusion().pushReaction(PushReaction.BLOCK).lightLevel { if ((it.getValue(PastureBlock.ON) as Boolean) && (it.getValue(PastureBlock.PART) == PastureBlock.PasturePart.TOP)) 13 else 0 }) })
+    val PASTURE = create("pasture", { PastureBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).sound(BlockSoundSets.WOOD).strength(2F).noOcclusion().pushReaction(PushReaction.IMMOVEABLE).lightLevel { if ((it.getValue(PastureBlock.ON) as Boolean) && (it.getValue(PastureBlock.PART) == PastureBlock.PasturePart.TOP)) 13 else 0 }) })
     @JvmField
     val RED_MINT = create("red_mint", { MintBlock(MintType.RED, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).noCollision().randomTicks().instabreak().sound(CobblemonSounds.MINT_SOUNDS).pushReaction(PushReaction.POPPED)) })
     @JvmField
