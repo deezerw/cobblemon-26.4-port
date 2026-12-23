@@ -311,7 +311,7 @@ class PCBlock(properties: Properties): BaseEntityBlock(properties), LegacyOnRemo
 
     override fun getFluidState(state: BlockState): FluidState {
         return if (state.getValue(WATERLOGGED)) {
-            Fluids.WATER.getSource(false)
+            Fluids.WATER.getSource()
         } else super.getFluidState(state)
     }
 

@@ -115,7 +115,7 @@ class GildedChestBlock(settings: Properties, val type: Type = Type.RED) : BaseEn
 
     override fun getFluidState(state: BlockState): FluidState {
         return if (state.getValue(WATERLOGGED)) {
-            Fluids.WATER.getSource(false)
+            Fluids.WATER.getSource()
         } else super.getFluidState(state)
     }
 

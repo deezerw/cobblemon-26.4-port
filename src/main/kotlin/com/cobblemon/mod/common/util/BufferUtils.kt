@@ -364,3 +364,11 @@ fun <T> FriendlyByteBuf.readCollection(reader: (FriendlyByteBuf) -> T): List<T> 
 
 /** Same VarInt-prefixed list as [RegistryFriendlyByteBuf.readList], for plain buffers; callers assign to MutableList fields. */
 fun <T> FriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): MutableList<T> = readCollection(reader).toMutableList()
+
+/** VarInt-prefixed collection built with [factory] (for example a hash set sized for the count), as 1.21.1 read them. */
+fun <T, C : MutableCollection<T>> FriendlyByteBuf.readCollection(factory: (Int) -> C, reader: (FriendlyByteBuf) -> T): C {
+    val size = readVarInt()
+    val collection = factory(size)
+    repeat(size) { collection.add(reader(this)) }
+    return collection
+}

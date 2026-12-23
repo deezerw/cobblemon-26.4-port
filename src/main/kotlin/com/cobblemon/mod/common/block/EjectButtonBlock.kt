@@ -71,7 +71,7 @@ class EjectButtonBlock(properties: Properties, ticksToStayPressed: Int) : Button
     }
 
     override fun getFluidState(blockState: BlockState): FluidState {
-        return if (blockState.getValue(WATERLOGGED)) Fluids.WATER.getSource(false) else super.getFluidState(blockState);
+        return if (blockState.getValue(WATERLOGGED)) Fluids.WATER.getSource() else super.getFluidState(blockState);
     }
 
     override fun getStateForPlacement(context: BlockPlaceContext): BlockState? {
