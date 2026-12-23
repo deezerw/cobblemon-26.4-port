@@ -118,7 +118,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
         fun open(party: Collection<Pokemon?>, editable: Boolean = true, selection: Int = 0) {
             val mc = Minecraft.getInstance()
             val screen = Summary(party, editable, selection)
-            mc.setScreen(screen)
+            mc.setScreenAndShow(screen)
         }
     }
 
@@ -267,7 +267,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
                 } else {
                     saveActiveMark()
                     saveMarkings()
-                    Minecraft.getInstance().setScreen(null)
+                    Minecraft.getInstance().setScreenAndShow(null)
                 }
             }
         )
@@ -713,7 +713,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
         if ( !nicknameSelected && (isInventoryKeyPressed(minecraft, keyCode, scanCode) || SummaryBinding.matches(event)) ){
             saveActiveMark()
             saveMarkings()
-            Minecraft.getInstance().setScreen(null)
+            Minecraft.getInstance().setScreenAndShow(null)
             return true
         }
 

@@ -275,7 +275,7 @@ class HabitatEditGUI(
             Button.builder(getPoolText()) {
                 val currentPool = habitatSettingsDTO.pool
                 val selectedPoolId = if (currentPool?.isReference == true) currentPool.id else null
-                Minecraft.getInstance().setScreen(
+                Minecraft.getInstance().setScreenAndShow(
                     HabitatPoolSelectionGUI(
                         isActivated = habitatSettingsDTO.isActivatedSpawning,
                         pools = pools,
@@ -295,7 +295,7 @@ class HabitatEditGUI(
                 val buckets = if (habitatSettingsDTO.isActivatedSpawning) activatedHabitatBuckets else worldBuckets
 
                 if (!pool.isReference) {
-                    Minecraft.getInstance().setScreen(
+                    Minecraft.getInstance().setScreenAndShow(
                         HabitatPoolEditorGUI(pool, habitatSettingsDTO.isActivatedSpawning, buckets, spawnablePositionTypes, maxPokemonLevel, this, editable = true)
                     )
                     return@builder
@@ -310,7 +310,7 @@ class HabitatEditGUI(
                     spawns = sourcePool.spawns.toMutableList()
                 }
 
-                Minecraft.getInstance().setScreen(
+                Minecraft.getInstance().setScreenAndShow(
                     HabitatPoolEditorGUI(viewPool, habitatSettingsDTO.isActivatedSpawning, buckets, spawnablePositionTypes, maxPokemonLevel, this, editable = false)
                 )
             }.bounds(10, y, buttonWidth, 20).build()
@@ -496,7 +496,7 @@ class HabitatEditGUI(
             blockPos = blockPos,
             settings = habitatSettingsDTO
         ).sendToServer()
-        Minecraft.getInstance().setScreen(null)
+        Minecraft.getInstance().setScreenAndShow(null)
     }
 
     private fun updateScrollBounds(contentBottomAtZeroOffset: Int) {

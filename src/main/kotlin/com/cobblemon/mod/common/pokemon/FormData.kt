@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.pokemon
 
+import com.cobblemon.mod.common.util.writeCollection
 import com.cobblemon.mod.common.util.readList
 import com.cobblemon.mod.common.util.readNullableOf
 import com.cobblemon.mod.common.Cobblemon

@@ -44,7 +44,7 @@ class MistleafFlowerBlock(lightLevel: (BlockState) -> Int) :
             .sound(BlockSoundSets.GRASS)
             .offsetType(OffsetType.XZ)
             .ignitedByLava()
-            .pushReaction(PushReaction.DESTROY)
+            .pushReaction(PushReaction.POPPED)
             .lightLevel(lightLevel)
     ) {
 

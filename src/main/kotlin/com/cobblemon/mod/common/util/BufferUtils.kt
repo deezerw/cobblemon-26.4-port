@@ -347,3 +347,17 @@ fun <T> FriendlyByteBuf.readNullableEntryList(reader: (FriendlyByteBuf) -> T?): 
     repeat(size) { list.add(reader(this)) }
     return list
 }
+
+/** FriendlyByteBuf#writeCollection was a member in 1.21.1 (VarInt length). Kept as an extension so call sites are unchanged. */
+fun <T> FriendlyByteBuf.writeCollection(collection: Collection<T>, writer: (FriendlyByteBuf, T) -> Unit) {
+    writeVarInt(collection.size)
+    collection.forEach { writer(this, it) }
+}
+
+/** Matching reader for writeCollection above (VarInt length). */
+fun <T> FriendlyByteBuf.readCollection(reader: (FriendlyByteBuf) -> T): List<T> {
+    val size = readVarInt()
+    val list = Lists.newArrayListWithCapacity<T>(size)
+    repeat(size) { list.add(reader(this)) }
+    return list
+}

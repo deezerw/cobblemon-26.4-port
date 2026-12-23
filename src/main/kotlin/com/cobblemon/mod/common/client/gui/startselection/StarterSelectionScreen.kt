@@ -370,7 +370,7 @@ class StarterSelectionScreen(private val categories: List<RenderableStarterCateg
         val scanCode = event.scancode()
         val modifiers = event.modifiers()
         if (minecraft?.options?.keyInventory?.matches(event) == true || SummaryBinding.matches(event)) {
-            Minecraft.getInstance().setScreen(null)
+            Minecraft.getInstance().setScreenAndShow(null)
             return true
         }
 

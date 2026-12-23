@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.net.messages.client.pokemon.update.evolution
 
+import com.cobblemon.mod.common.util.writeCollection
+import com.cobblemon.mod.common.util.readList
 import com.cobblemon.mod.common.api.events.CobblemonEvents
 import com.cobblemon.mod.common.api.events.pokemon.evolution.EvolutionDisplayEvent
 import com.cobblemon.mod.common.api.pokemon.PokemonSpecies

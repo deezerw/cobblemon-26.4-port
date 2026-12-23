@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.net.messages.client.trade
 
+import com.cobblemon.mod.common.util.writeCollection
 import com.cobblemon.mod.common.util.readNullableEntryList
 import com.cobblemon.mod.common.util.readList
 import com.cobblemon.mod.common.util.readNullableOf
