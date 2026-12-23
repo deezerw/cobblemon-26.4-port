@@ -1309,7 +1309,7 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
      * The leaves Blocks#leaves made before 1.21.5, when LeavesBlock became abstract: leaves without falling leaf
      * particles.
      */
-    class PlainLeavesBlock(properties: BlockBehaviour.Properties) : LeavesBlock(0F, properties) {
+    class PlainLeavesBlock(properties: BlockBehaviour.Properties) : LeavesBlock(java.util.Optional.empty(), properties) {
         fun codec(): com.mojang.serialization.MapCodec<out LeavesBlock> = CODEC
 
         fun spawnFallingLeavesParticle(level: net.minecraft.world.level.Level, pos: net.minecraft.core.BlockPos, random: net.minecraft.util.RandomSource) {}

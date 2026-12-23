@@ -13,7 +13,7 @@ import net.minecraft.core.dispenser.DispenseBehavior
 import net.minecraft.world.item.ItemStack
 import java.util.concurrent.CopyOnWriteArrayList
 
-class ChainedDispenseItemBehavior(private val base: DispenseBehavior) : DispenseBehavior {
+class ChainedDispenseItemBehavior(private val base: DispenseBehavior) : CobblemonDispenseBehavior() {
     private val extras = CopyOnWriteArrayList<DispenseBehavior>()
 
     fun add(behavior: DispenseBehavior) {

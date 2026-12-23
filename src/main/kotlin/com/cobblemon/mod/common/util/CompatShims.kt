@@ -85,3 +85,7 @@ fun getLightCoords(level: net.minecraft.world.level.BlockAndLightGetter, pos: ne
         level.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, pos),
         level.getBrightness(net.minecraft.world.level.LightLayer.SKY, pos)
     )
+
+/** A vanilla sound by its id. 26.x dropped many SoundEvents constants, so they are named here as they were in 1.21.1. */
+fun vanillaSound(path: String): net.minecraft.core.Holder<net.minecraft.sounds.SoundEvent> =
+    net.minecraft.core.Holder.direct(net.minecraft.sounds.SoundEvent.createVariableRangeEvent(net.minecraft.resources.Identifier.withDefaultNamespace(path)))

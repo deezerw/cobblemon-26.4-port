@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import com.cobblemon.mod.common.util.vanillaSound
 import net.minecraft.world.level.block.BonemealSource
 import com.cobblemon.mod.common.util.simpleCodec
 import com.bedrockk.molang.runtime.value.DoubleValue
@@ -17,6 +18,8 @@ import com.cobblemon.mod.common.util.isServerSide
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
 import net.minecraft.core.dispenser.DispenseBehavior
+import com.cobblemon.mod.common.block.dispenser.dispenseBehavior
+import com.cobblemon.mod.common.block.dispenser.dispense
 import net.minecraft.core.particles.ParticleTypes
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.sounds.SoundEvents
@@ -57,7 +60,7 @@ import net.minecraft.world.phys.shapes.Shapes
 import net.minecraft.world.phys.shapes.VoxelShape
 
 // Leaves have no falling leaf particles in 1.21.1, so the chance is 0 and spawning them does nothing.
-class SaccharineLeafBlock(settings: Properties) : LeavesBlock(0F, settings), BonemealableBlock {
+class SaccharineLeafBlock(settings: Properties) : LeavesBlock(java.util.Optional.empty(), settings), BonemealableBlock {
     fun codec(): com.mojang.serialization.MapCodec<out LeavesBlock> = CODEC
 
     fun spawnFallingLeavesParticle(level: Level, pos: BlockPos, random: RandomSource) {}
@@ -72,7 +75,7 @@ class SaccharineLeafBlock(settings: Properties) : LeavesBlock(0F, settings), Bon
         const val DISTANCE_MAX = 7
 
         fun createBehavior(item: Item): DispenseBehavior {
-            return DispenseBehavior { source, stack ->
+            return dispenseBehavior { source, stack ->
                 val level = source.level
                 val facing = source.state.getValue(DispenserBlock.FACING)
                 val pos = source.pos.relative(facing)
@@ -326,7 +329,7 @@ class SaccharineLeafBlock(settings: Properties) : LeavesBlock(0F, settings), Bon
                     }
                 }
 
-                level.playSound(null, pos, SoundEvents.HONEY_BLOCK_PLACE, SoundSource.BLOCKS)
+                level.playSound(null, pos, vanillaSound("block.honey_block.place"), SoundSource.BLOCKS)
                 level.setBlock(pos, state.setValue(AGE, 2), UPDATE_CLIENTS)
                 level.gameEvent(null, GameEvent.BLOCK_CHANGE, pos)
                 return InteractionResult.SUCCESS

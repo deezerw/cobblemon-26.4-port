@@ -70,22 +70,22 @@ class PokeSnackBlock(settings: Properties, val isLure: Boolean): BaseEntityBlock
         val CANDLE: IntegerProperty = IntegerProperty.create("candle", 0, MapColor.MATERIAL_COLORS.size - 1)
 
         val idToCandleBlock: Map<Int, Block> = mapOf(
-            MapColor.WOOL.id to Blocks.CANDLE.white(),
-            MapColor.COLOR_ORANGE.id to Blocks.CANDLE.orange(),
-            MapColor.COLOR_MAGENTA.id to Blocks.CANDLE.magenta(),
-            MapColor.COLOR_LIGHT_BLUE.id to Blocks.CANDLE.lightBlue(),
-            MapColor.COLOR_YELLOW.id to Blocks.CANDLE.yellow(),
-            MapColor.COLOR_LIGHT_GREEN.id to Blocks.CANDLE.lime(),
-            MapColor.COLOR_PINK.id to Blocks.CANDLE.pink(),
-            MapColor.COLOR_GRAY.id to Blocks.CANDLE.gray(),
-            MapColor.COLOR_LIGHT_GRAY.id to Blocks.CANDLE.lightGray(),
-            MapColor.COLOR_CYAN.id to Blocks.CANDLE.cyan(),
-            MapColor.COLOR_PURPLE.id to Blocks.CANDLE.purple(),
-            MapColor.COLOR_BLUE.id to Blocks.CANDLE.blue(),
-            MapColor.COLOR_BROWN.id to Blocks.CANDLE.brown(),
-            MapColor.COLOR_GREEN.id to Blocks.CANDLE.green(),
-            MapColor.COLOR_RED.id to Blocks.CANDLE.red(),
-            MapColor.COLOR_BLACK.id to Blocks.CANDLE.black()
+            MapColor.WOOL.id to Blocks.DYED_CANDLE.white(),
+            MapColor.COLOR_ORANGE.id to Blocks.DYED_CANDLE.orange(),
+            MapColor.COLOR_MAGENTA.id to Blocks.DYED_CANDLE.magenta(),
+            MapColor.COLOR_LIGHT_BLUE.id to Blocks.DYED_CANDLE.lightBlue(),
+            MapColor.COLOR_YELLOW.id to Blocks.DYED_CANDLE.yellow(),
+            MapColor.COLOR_LIGHT_GREEN.id to Blocks.DYED_CANDLE.lime(),
+            MapColor.COLOR_PINK.id to Blocks.DYED_CANDLE.pink(),
+            MapColor.COLOR_GRAY.id to Blocks.DYED_CANDLE.gray(),
+            MapColor.COLOR_LIGHT_GRAY.id to Blocks.DYED_CANDLE.lightGray(),
+            MapColor.COLOR_CYAN.id to Blocks.DYED_CANDLE.cyan(),
+            MapColor.COLOR_PURPLE.id to Blocks.DYED_CANDLE.purple(),
+            MapColor.COLOR_BLUE.id to Blocks.DYED_CANDLE.blue(),
+            MapColor.COLOR_BROWN.id to Blocks.DYED_CANDLE.brown(),
+            MapColor.COLOR_GREEN.id to Blocks.DYED_CANDLE.green(),
+            MapColor.COLOR_RED.id to Blocks.DYED_CANDLE.red(),
+            MapColor.COLOR_BLACK.id to Blocks.DYED_CANDLE.black()
         )
 
         fun getCandleById(id: Int): Block = idToCandleBlock[id] ?: Blocks.CANDLE

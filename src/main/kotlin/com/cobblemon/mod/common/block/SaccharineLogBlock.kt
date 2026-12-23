@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import com.cobblemon.mod.common.util.vanillaSound
 import com.cobblemon.mod.common.CobblemonBlocks
 import com.cobblemon.mod.common.block.SaccharineLogSlatheredBlock.Companion.HONEY_TYPE
 import com.cobblemon.mod.common.block.SaccharineLogSlatheredBlock.Companion.HONEY_TYPE_MAX
@@ -15,6 +16,8 @@ import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
 import net.minecraft.core.dispenser.BlockSource
 import net.minecraft.core.dispenser.DispenseBehavior
+import com.cobblemon.mod.common.block.dispenser.dispenseBehavior
+import com.cobblemon.mod.common.block.dispenser.dispense
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.sounds.SoundEvents
 import net.minecraft.sounds.SoundSource
@@ -36,7 +39,7 @@ import kotlin.random.Random
 class SaccharineLogBlock(properties: Properties) : RotatedPillarBlock(properties) {
     companion object {
         fun createBehavior(): DispenseBehavior {
-            return DispenseBehavior { source, stack ->
+            return dispenseBehavior { source, stack ->
                 val level = source.level
                 val facing = source.state.getValue(DispenserBlock.FACING)
                 val pos = source.pos.relative(facing)
@@ -135,7 +138,7 @@ class SaccharineLogBlock(properties: Properties) : RotatedPillarBlock(properties
                         .setValue(AXIS, Direction.Axis.Y)
                         .setValue(HONEY_TYPE, randomType)
                     changeLogType(level, pos, newState, player, itemStack)
-                    level.playSound(null, pos, SoundEvents.HONEY_BLOCK_PLACE, SoundSource.BLOCKS)
+                    level.playSound(null, pos, vanillaSound("block.honey_block.place"), SoundSource.BLOCKS)
                     return InteractionResult.SUCCESS
                 }
             }
