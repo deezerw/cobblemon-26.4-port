@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.api.net.NetworkPacket
 import com.mojang.brigadier.arguments.ArgumentType
 import kotlin.reflect.KClass
@@ -177,7 +178,7 @@ interface CobblemonImplementation {
         identifier: Identifier,
         type: PackType,
         dependencies: Collection<Identifier>,
-        reloaderFactory: (HolderLookup.Provider) -> PreparableReloadListener
+        reloaderFactory: (HolderGetter.Provider) -> PreparableReloadListener
     )
     /**
      * TODO

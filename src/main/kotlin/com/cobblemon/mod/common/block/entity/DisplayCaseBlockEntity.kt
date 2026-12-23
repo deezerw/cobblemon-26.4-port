@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.entity
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.loadAllItems
 import com.cobblemon.mod.common.util.saveAllItems
 import com.cobblemon.mod.common.util.asCompoundTag
@@ -128,7 +129,7 @@ class DisplayCaseBlockEntity(pos: BlockPos, state: BlockState) : BlockEntity(Cob
         return ClientboundBlockEntityDataPacket.create(this)
     }
 
-    override fun getUpdateTag(registryLookup: HolderLookup.Provider): CompoundTag {
+    override fun getUpdateTag(registryLookup: HolderGetter.Provider): CompoundTag {
         return this.saveWithoutMetadata(registryLookup)
     }
 

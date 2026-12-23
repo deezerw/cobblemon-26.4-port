@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.entity.pokemon
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.api.pokeball.PokeBalls
 import com.cobblemon.mod.common.api.pokemon.PokemonProperties
 import com.cobblemon.mod.common.api.pokemon.PokemonSpecies
@@ -48,10 +49,10 @@ interface EntityEffect {
     fun end(entity: PokemonEntity): CompletableFuture<PokemonEntity>?
 
     /** Saves this effect to NBT. */
-    fun saveToNbt(registryLookup: HolderLookup.Provider): CompoundTag
+    fun saveToNbt(registryLookup: HolderGetter.Provider): CompoundTag
 
     /** Loads this effect from NBT. */
-    fun loadFromNBT(nbt: CompoundTag, registryLookup: HolderLookup.Provider)
+    fun loadFromNBT(nbt: CompoundTag, registryLookup: HolderGetter.Provider)
 
     companion object {
 
@@ -70,7 +71,7 @@ interface EntityEffect {
 
         fun createDefault(id: String): EntityEffect? = defaults[id]?.invoke()
 
-        fun loadFromNbt(nbt: CompoundTag, registryLookup: HolderLookup.Provider): EntityEffect? {
+        fun loadFromNbt(nbt: CompoundTag, registryLookup: HolderGetter.Provider): EntityEffect? {
             if (nbt.contains(DataKeys.ENTITY_EFFECT_ID)) {
                 val id = nbt.getStringOr(DataKeys.ENTITY_EFFECT_ID, "")
                 return createDefault(id)?.also { it.loadFromNBT(nbt, registryLookup) }

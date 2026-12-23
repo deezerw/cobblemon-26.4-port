@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.data
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.endsWith
 import com.google.gson.Gson
 import com.google.gson.reflect.TypeToken
@@ -48,7 +49,7 @@ interface ServerJsonDataRegistry<T> : DataRegistry {
         //NO-OP, handled by reload(manager, registry)
     }
 
-    fun reload(manager: ResourceManager, registry: HolderLookup.Provider) {
+    fun reload(manager: ResourceManager, registry: HolderGetter.Provider) {
         val gson = setupParser(registry)
         val data = hashMapOf<Identifier, T>()
         manager.listResources(resourcePath) { path -> path.endsWith(JSON_EXTENSION) }.forEach { (identifier, resource) ->
@@ -78,14 +79,14 @@ interface ServerJsonDataRegistry<T> : DataRegistry {
     /**
      * Allows the creation of [Gson] instances which have adapters that are registry-aware, e.g. [com.cobblemon.mod.common.pokemon.evolution.adapters.LegacyItemConditionWrapperAdapter]
      */
-    fun setupParser(registry: HolderLookup.Provider): Gson
+    fun setupParser(registry: HolderGetter.Provider): Gson
 
     /**
      * Reloads this registry from the deserialized data.
      *
      * @param data A map of the data associating an instance to the respective identifier from the [ResourceManager].
      */
-    fun reload(data: Map<Identifier, T>, registry: HolderLookup.Provider)
+    fun reload(data: Map<Identifier, T>, registry: HolderGetter.Provider)
 
     companion object {
         const val JSON_EXTENSION = ".json"

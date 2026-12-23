@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.multiblock
 
+import net.minecraft.core.HolderGetter
 import net.minecraft.core.BlockPos
 import net.minecraft.core.HolderLookup
 import net.minecraft.nbt.CompoundTag
@@ -37,7 +38,7 @@ interface MultiblockStructure {
     fun syncToClient(world: Level)
 
     fun markDirty(world: Level)
-    fun writeToNbt(registryLookup: HolderLookup.Provider): CompoundTag
+    fun writeToNbt(registryLookup: HolderGetter.Provider): CompoundTag
     fun getAnalogOutputSignal(state: BlockState, world: Level?, pos: BlockPos?): Int {
         return 0
     }

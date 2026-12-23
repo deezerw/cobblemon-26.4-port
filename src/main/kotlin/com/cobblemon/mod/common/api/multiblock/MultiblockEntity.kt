@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.multiblock
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.asCompoundTag
 import net.minecraft.world.level.storage.ValueInput
 import com.cobblemon.mod.common.util.blockEntityRegistries
@@ -47,7 +48,7 @@ abstract class MultiblockEntity(
         return ClientboundBlockEntityDataPacket.create(this)
     }
 
-    override fun getUpdateTag(registryLookup: HolderLookup.Provider): CompoundTag {
+    override fun getUpdateTag(registryLookup: HolderGetter.Provider): CompoundTag {
         return saveCustomOnly(registryLookup)
     }
 

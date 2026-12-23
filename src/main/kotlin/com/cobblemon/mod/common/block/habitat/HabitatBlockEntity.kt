@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.habitat
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.asCompoundTag
 import net.minecraft.world.level.storage.ValueInput
 import com.cobblemon.mod.common.util.blockEntityRegistries
@@ -232,7 +233,7 @@ class HabitatBlockEntity(pos: BlockPos, state: BlockState) :
         return ClientboundBlockEntityDataPacket.create(this)
     }
 
-    override fun getUpdateTag(registryLookup: HolderLookup.Provider): CompoundTag {
+    override fun getUpdateTag(registryLookup: HolderGetter.Provider): CompoundTag {
         // Don't tell the client everything, otherwise hackermans may learn too much
         val tag = CompoundTag()
         tag.putString(DataKeys.HABITAT_MIMIC, mimicId.toString())

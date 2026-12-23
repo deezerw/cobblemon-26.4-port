@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.entity
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.center
 import com.cobblemon.mod.common.util.bottomCenter
 import com.cobblemon.mod.common.util.loadAllItems
@@ -462,7 +463,7 @@ class CampfireBlockEntity(pos: BlockPos, state: BlockState) : BaseContainerBlock
         return ClientboundBlockEntityDataPacket.create(this)
     }
 
-    override fun getUpdateTag(registryLookup: HolderLookup.Provider): CompoundTag {
+    override fun getUpdateTag(registryLookup: HolderGetter.Provider): CompoundTag {
         return saveWithoutMetadata(registryLookup)
     }
 

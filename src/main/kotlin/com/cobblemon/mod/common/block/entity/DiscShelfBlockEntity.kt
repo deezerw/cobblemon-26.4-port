@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.entity
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.loadAllItems
 import com.cobblemon.mod.common.util.saveAllItems
 import com.cobblemon.mod.common.util.asCompoundTag
@@ -235,7 +236,7 @@ class DiscShelfBlockEntity(pos: BlockPos, state: BlockState) : BlockEntity(Cobbl
         return slot in items.indices
     }
 
-    override fun getUpdateTag(registries: HolderLookup.Provider): CompoundTag {
+    override fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag {
         return saveWithoutMetadata(registries)
     }
 

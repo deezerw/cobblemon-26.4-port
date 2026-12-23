@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.pokemon.evolution.adapters
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.adapters.CodecBackedAdapter
 import com.cobblemon.mod.common.util.adapters.RegistryAccessResolver
 import com.google.gson.JsonDeserializationContext
@@ -36,7 +37,7 @@ import java.util.Optional
 import java.util.stream.Stream
 
 // This is an ugly adapter because breaking changes are scary and people would ;(
-class LegacyItemConditionWrapperAdapter(val registryAccess: HolderLookup.Provider = RegistryAccessResolver.getAccess())
+class LegacyItemConditionWrapperAdapter(val registryAccess: HolderGetter.Provider = RegistryAccessResolver.getAccess())
     : JsonDeserializer<ItemPredicate>, JsonSerializer<ItemPredicate> {
 
     companion object {

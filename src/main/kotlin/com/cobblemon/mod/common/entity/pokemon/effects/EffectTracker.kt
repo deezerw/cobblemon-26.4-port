@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.entity.pokemon.effects
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.api.entity.pokemon.EntityEffect
 import com.cobblemon.mod.common.api.entity.pokemon.MocKEffect
 import com.cobblemon.mod.common.entity.pokemon.PokemonEntity
@@ -40,13 +41,13 @@ class EffectTracker(val entity: PokemonEntity) {
         mockEffect = null
     }
 
-    fun saveToNbt(registryLookup: HolderLookup.Provider): CompoundTag {
+    fun saveToNbt(registryLookup: HolderGetter.Provider): CompoundTag {
         val nbt = CompoundTag()
         mockEffect?.let { effect -> nbt.put(DataKeys.ENTITY_EFFECT_MOCK, effect.saveToNbt(registryLookup)) }
         return nbt
     }
 
-    fun loadFromNBT(nbt: CompoundTag, registryLookup: HolderLookup.Provider) {
+    fun loadFromNBT(nbt: CompoundTag, registryLookup: HolderGetter.Provider) {
         if (nbt.contains(DataKeys.ENTITY_EFFECT_MOCK)) {
             val mockTag = nbt.getCompoundOrEmpty(DataKeys.ENTITY_EFFECT_MOCK)
             this.mockEffect = EntityEffect.loadFromNbt(mockTag, registryLookup)?.takeIf { it is MocKEffect }?.let { it as MocKEffect }

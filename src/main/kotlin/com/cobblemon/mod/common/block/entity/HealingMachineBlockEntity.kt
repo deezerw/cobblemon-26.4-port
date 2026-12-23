@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.entity
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.bottomCenter
 import com.cobblemon.mod.common.util.asCompoundTag
 import net.minecraft.world.level.storage.ValueInput
@@ -232,7 +233,7 @@ class HealingMachineBlockEntity(
 
     override fun getUpdatePacket(): Packet<ClientGamePacketListener>? = ClientboundBlockEntityDataPacket.create(this)
 
-    override fun getUpdateTag(provider: HolderLookup.Provider): CompoundTag {
+    override fun getUpdateTag(provider: HolderGetter.Provider): CompoundTag {
         return super.saveWithFullMetadata(provider)
     }
 

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.fabric.data.generator.providers
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.CobblemonBlocks
 import com.cobblemon.mod.common.CobblemonItems
 import com.cobblemon.mod.common.block.TypeGemClusterBlock
@@ -35,7 +36,7 @@ import java.util.concurrent.CompletableFuture
 
 class TypeGemsLootTableProvider(
     dataOutput: FabricPackOutput,
-    val registryLookup: CompletableFuture<HolderLookup.Provider>
+    val registryLookup: CompletableFuture<HolderGetter.Provider>
 ) : FabricBlockLootSubProvider(dataOutput, registryLookup) {
 
     override fun getName(): String {

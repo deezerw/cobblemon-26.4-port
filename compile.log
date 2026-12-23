@@ -104,9 +104,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/C
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1311:81 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonCallbacks.kt:62:44 Argument type mismatch: actual type is 'Predicate<Identifier>', but 'ResourceManager.Selector' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonCallbacks.kt:63:50 Argument type mismatch: actual type is 'Predicate<Identifier>', but 'ResourceManager.Selector' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:14:31 Unresolved reference 'synchronization'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:147:35 Unresolved reference 'ArgumentTypeInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:147:151 Unresolved reference 'ArgumentTypeInfo'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:15:31 Unresolved reference 'synchronization'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:148:35 Unresolved reference 'ArgumentTypeInfo'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:148:151 Unresolved reference 'ArgumentTypeInfo'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:65:33 Unresolved reference 'SignItem'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:292:30 Cannot infer type for type parameter 'E'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:292:56 Unresolved reference 'SignItem'.
@@ -247,8 +247,6 @@ fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, i
   No value passed for parameter 'isInvalidPosition'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/WorldMoLangFunctions.kt:150:54 Unresolved reference 'LIGHTNING_BOLT'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/WorldMoLangFunctions.kt:278:50 Unresolved reference 'COMMAND'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/multiblock/MultiblockEntity.kt:50:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/multiblock/condition/BlockRelativeCondition.kt:12:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/multiblock/condition/BlockRelativeCondition.kt:30:21 Unresolved reference 'BlockPredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/multiblock/condition/BlockRelativeCondition.kt:31:22 Unresolved reference 'BlockPredicate'.
@@ -265,15 +263,15 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:457:14 Assignment type mismatch: actual type is 'WeatheringCopperCollection<Item>', but 'Item' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/PokedexEntry.kt:94:80 Argument type mismatch: actual type is 'List<PokedexForm>', but 'MutableList<PokedexForm>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/PokedexEntry.kt:94:87 Argument type mismatch: actual type is 'List<PokedexCosmeticVariation>', but 'MutableList<PokedexCosmeticVariation>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonProperties.kt:574:45 Method 'iterator()' is ambiguous for this expression. Applicable candidates:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonProperties.kt:575:45 Method 'iterator()' is ambiguous for this expression. Applicable candidates:
 fun <T> Enumeration<T>.iterator(): Iterator<T>
 fun <T> Iterator<T>.iterator(): Iterator<T>
 fun <K, V> Map<out K, V>.iterator(): Iterator<Map.Entry<K, V>>
 fun <K, V> MutableMap<K, V>.iterator(): MutableIterator<MutableMap.MutableEntry<K, V>>
 fun CharSequence.iterator(): CharIterator
 fun BufferedInputStream.iterator(): ByteIterator
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonProperties.kt:574:45 Unresolved reference 'entrySet' on receiver of type 'DataComponentPatch'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonProperties.kt:575:56 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonProperties.kt:575:45 Unresolved reference 'entrySet' on receiver of type 'DataComponentPatch'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonProperties.kt:576:56 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/riding/Seat.kt:46:17 Argument type mismatch: actual type is 'Any?', but 'MutableList<SeatPoseAnimations>?' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/riding/Seat.kt:66:35 Assignment type mismatch: actual type is 'List<RidingAnimation>', but 'MutableList<RidingAnimation>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/riding/behaviour/types/air/BirdBehaviour.kt:174:43 Smart cast to 'Matrix3fc' is impossible, because 'orientation' is a mutable property that could be mutated concurrently.
@@ -660,36 +658,10 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:44:62 Unresolved reference 'NOOP'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:49:28 Unresolved reference 'registerBehavior'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/DispenserBehaviorRegistry.kt:58:30 Unresolved reference 'LOGGER'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/BerryBlockEntity.kt:320:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:451:39 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/CampfireBlockEntity.kt:465:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/DiscShelfBlockEntity.kt:238:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/DiscShelfBlockEntity.kt:263:34 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/DisplayCaseBlockEntity.kt:124:32 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/DisplayCaseBlockEntity.kt:131:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/FossilMultiblockEntity.kt:157:104 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/FossilMultiblockEntity.kt:159:104 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/FossilMultiblockEntity.kt:170:36 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/GildedChestBlockEntity.kt:179:50 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/HealingMachineBlockEntity.kt:235:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/LecternBlockEntity.kt:47:46 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:306:42 Argument type mismatch: actual type is 'Tag?', but 'Tag' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:315:42 Argument type mismatch: actual type is 'Tag?', but 'Tag' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:324:42 Argument type mismatch: actual type is 'Tag?', but 'Tag' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:340:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/RestorationTankBlockEntity.kt:56:38 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/TMMachineBlockEntity.kt:280:58 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/TMMachineBlockEntity.kt:297:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/ViewerCountBlockEntity.kt:71:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/ViewerCountBlockEntity.kt:82:37 Unresolved reference 'calculateViewVector' on receiver of type 'Player'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:307:42 Argument type mismatch: actual type is 'Tag?', but 'Tag' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:316:42 Argument type mismatch: actual type is 'Tag?', but 'Tag' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokeSnackBlockEntity.kt:325:42 Argument type mismatch: actual type is 'Tag?', but 'Tag' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/ViewerCountBlockEntity.kt:83:37 Unresolved reference 'calculateViewVector' on receiver of type 'Player'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/general/MintLitterBlock.kt:43:62 One type argument expected for 'fun <T : Comparable<T>> setValue(property: Property<T>, value: T): BlockState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/general/MintLitterBlock.kt:46:63 One type argument expected for 'fun <T : Comparable<T>> setValue(property: Property<T>, value: T): BlockState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/general/MintLitterBlock.kt:96:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
@@ -711,8 +683,6 @@ fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/habitat/HabitatBlock.kt:144:55 Argument type mismatch: actual type is 'Player', but 'BlockPos' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/habitat/HabitatBlock.kt:144:63 Argument type mismatch: actual type is 'BlockPos', but 'BlockState' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/habitat/HabitatBlock.kt:144:68 Too many arguments for 'fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/habitat/HabitatBlockEntity.kt:235:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
-fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:22:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:162:28 Unresolved reference 'BlockPredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:166:36 Unresolved reference 'BlockPredicate'.
@@ -2253,8 +2223,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/i
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:19:64 Unresolved reference 'UniformGenerator'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:108:41 Argument type mismatch: actual type is 'ResourceKey<LootTable>', but 'Holder<LootTable>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:111:28 Unresolved reference 'UniformGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DataRegistrySyncPacket.kt:23:69 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DataRegistrySyncPacket.kt:32:74 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:72:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:72:55 Inapplicable candidate(s): static fun <E> newHashSetWithExpectedSize(expectedSize: Int): HashSet<E>
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:72:83 Too many arguments for 'fun <T> FriendlyByteBuf.readCollection(reader: (FriendlyByteBuf) -> T): List<T>'.
@@ -2269,11 +2237,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/n
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:96:91 Argument type mismatch: actual type is 'List<uninferred ??? (Unknown type for type parameter T)>', but 'Set<String>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/SpawnBaitRegistrySyncPacket.kt:26:32 Unresolved reference 'encode'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/SpawnBaitRegistrySyncPacket.kt:31:43 Unresolved reference 'decode'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/party/SetPartyPokemonPacket.kt:39:56 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCBoxPacket.kt:47:73 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCBoxPacket.kt:48:58 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCBoxPacket.kt:67:96 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/pc/SetPCPokemonPacket.kt:38:56 Argument type mismatch: actual type is 'HolderLookup.Provider', but 'RegistryAccess' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokedex/scanner/PokedexUsageContext.kt:242:71 None of the following candidates is applicable:
 
 static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
@@ -2324,12 +2287,12 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/p
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:2381:38 Argument type mismatch: actual type is 'T (of fun <T> loadFrom)', but 'Any' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/activestate/PokemonState.kt:208:75 Unresolved reference 'CANDLE_FALL'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/ai/OmniPathNodeMaker.kt:143:209 Unresolved reference 'TRAPDOOR'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:61:64 Unresolved reference 'criterion'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:62:64 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/sherds/CobblemonSherds.kt:53:42 Unresolved reference 'DECORATED_POT_PATTERN'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:27 No value passed for parameter 'y'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:27 No value passed for parameter 'z'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:36 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MinecraftCompat.kt:124:134 Expression 'value' of type 'Holder<SoundEvent>!' cannot be invoked as a function. Function 'invoke()' is not found.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MinecraftCompat.kt:125:134 Expression 'value' of type 'Holder<SoundEvent>!' cannot be invoked as a function. Function 'invoke()' is not found.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:64 Type argument is not within its bounds: type parameter 'F (of class Pair<F : Any, S : Any>)' must be subtype of 'Any', but actual: 'A (of fun <A, B> A.toDF)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:67 Type argument is not within its bounds: type parameter 'S (of class Pair<F : Any, S : Any>)' must be subtype of 'Any', but actual: 'B (of fun <A, B> A.toDF)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:99 Cannot infer type for type parameter 'F'. Specify it explicitly.
@@ -2338,28 +2301,28 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/u
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:90:110 Argument type mismatch: actual type is 'B (of fun <A, B> A.toDF)', but 'Any' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/MiscUtils.kt:151:78 No value passed for parameter 'repeat'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/PlayerExtensions.kt:442:14 No value passed for parameter 'prediction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:29:1 Object 'WholeCompoundCodec' is not abstract and does not implement abstract base class member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:30:1 Object 'WholeCompoundCodec' is not abstract and does not implement abstract base class member:
 fun <T : Any> keys(p0: DynamicOps<T>): Stream<T>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:29:1 Object 'WholeCompoundCodec' is not abstract and does not implement abstract members:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:30:1 Object 'WholeCompoundCodec' is not abstract and does not implement abstract members:
 fun <T : Any> decode(p0: DynamicOps<T>, p1: MapLike<T>): DataResult<A>
 fun <T : Any> encode(p0: A, p1: DynamicOps<T>, p2: RecordBuilder<T>): RecordBuilder<T>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:30:5 'keys' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:31:5 'keys' overrides nothing. Potential signatures for overriding:
 fun <T : Any> keys(p0: DynamicOps<T>): Stream<T>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:30:43 Type argument is not within its bounds: type parameter 'T#2 (of interface DynamicOps<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> keys)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:32:5 'decode' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:31:43 Type argument is not within its bounds: type parameter 'T#2 (of interface DynamicOps<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> keys)'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:33:5 'decode' overrides nothing. Potential signatures for overriding:
 fun <T : Any> decode(p0: DynamicOps<T>, p1: MapLike<T>): DataResult<CompoundTag>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:32:45 Type argument is not within its bounds: type parameter 'T#2 (of interface DynamicOps<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> decode)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:32:64 Type argument is not within its bounds: type parameter 'T#2 (of interface MapLike<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> decode)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:42:5 'encode' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:33:45 Type argument is not within its bounds: type parameter 'T#2 (of interface DynamicOps<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> decode)'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:33:64 Type argument is not within its bounds: type parameter 'T#2 (of interface MapLike<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> decode)'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:43:5 'encode' overrides nothing. Potential signatures for overriding:
 fun <T : Any> encode(p0: CompoundTag, p1: DynamicOps<T>, p2: RecordBuilder<T>): RecordBuilder<T>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:42:65 Type argument is not within its bounds: type parameter 'T#2 (of interface DynamicOps<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> encode)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:42:91 Type argument is not within its bounds: type parameter 'T#2 (of interface RecordBuilder<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> encode)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:42:110 Type argument is not within its bounds: type parameter 'T#2 (of interface RecordBuilder<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> encode)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:18:46 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of class CodecBackedAdapter<T>)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:26:26 Cannot infer type for type parameter 'E'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:26:38 Argument type mismatch: actual type is 'Codec<T (of class CodecBackedAdapter<T>)>', but 'Decoder<uninferred E (of fun <E : Any> withDecoder)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:38:26 Cannot infer type for type parameter 'E'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:38:38 Argument type mismatch: actual type is 'Codec<T (of class CodecBackedAdapter<T>)>', but 'Encoder<uninferred E (of fun <E : Any> withEncoder)>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:43:65 Type argument is not within its bounds: type parameter 'T#2 (of interface DynamicOps<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> encode)'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:43:91 Type argument is not within its bounds: type parameter 'T#2 (of interface RecordBuilder<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> encode)'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/ValueIOCompat.kt:43:110 Type argument is not within its bounds: type parameter 'T#2 (of interface RecordBuilder<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> encode)'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:19:46 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of class CodecBackedAdapter<T>)'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:27:26 Cannot infer type for type parameter 'E'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:27:38 Argument type mismatch: actual type is 'Codec<T (of class CodecBackedAdapter<T>)>', but 'Decoder<uninferred E (of fun <E : Any> withDecoder)>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:39:26 Cannot infer type for type parameter 'E'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:39:38 Argument type mismatch: actual type is 'Codec<T (of class CodecBackedAdapter<T>)>', but 'Encoder<uninferred E (of fun <E : Any> withEncoder)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:18:15 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of fun <T> Codec<T>.kotlinOptionalFieldOf)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:18:64 Type argument is not within its bounds: type parameter 'A (of class MapCodec<A : Any>)' must be subtype of 'Any', but actual: 'T? (of fun <T> Codec<T>.kotlinOptionalFieldOf)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:19:18 Inapplicable candidate(s): static fun <F : Any> optionalField(p0: String, p1: Codec<F>, p2: Boolean): MapCodec<Optional<F>>
@@ -2633,22 +2596,22 @@ fun processBlock(level: LevelReader, targetPosition: BlockPos, referencePos: Blo
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:59:22 No value passed for parameter 'random'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:59:51 Argument type mismatch: actual type is 'RandomSource', but 'BlockPos' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:72:5 'getType' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:17:66 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:19:52 Unresolved reference 'world'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:20:41 Unresolved reference 'CompostableRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:48:43 Unresolved reference 'ArgumentTypeRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:61:41 Unresolved reference 'StrippableBlockRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:64:31 Unresolved reference 'synchronization'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:89:1 Object 'CobblemonFabric' is not abstract and does not implement abstract member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:18:27 No type arguments expected for 'interface Feature : Any'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:20:52 Unresolved reference 'world'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:21:41 Unresolved reference 'CompostableRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:49:43 Unresolved reference 'ArgumentTypeRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:62:41 Unresolved reference 'StrippableBlockRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:65:31 Unresolved reference 'synchronization'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:90:1 Object 'CobblemonFabric' is not abstract and does not implement abstract member:
 fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:284:50 Unresolved reference 'StrippableBlockRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:300:58 Unresolved reference 'PoiHelper'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:341:5 'registerCommandArgument' overrides nothing. Potential signatures for overriding:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:285:50 Unresolved reference 'StrippableBlockRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:301:58 Unresolved reference 'PoiHelper'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:342:5 'registerCommandArgument' overrides nothing. Potential signatures for overriding:
 fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:341:44 Unresolved reference 'ArgumentTypeInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:341:160 Unresolved reference 'ArgumentTypeInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:342:9 Unresolved reference 'ArgumentTypeRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:356:22 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:342:44 Unresolved reference 'ArgumentTypeInfo'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:342:160 Unresolved reference 'ArgumentTypeInfo'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:343:9 Unresolved reference 'ArgumentTypeRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:357:22 None of the following candidates is applicable:
 
 static fun <T : Any> register(registry: Registry<in T>, name: String, value: T): T:
   Argument type mismatch: actual type is 'Identifier', but 'String' was expected.
@@ -2671,7 +2634,7 @@ static fun <V : Any, T : V> register(registry: Registry<V>, key: ResourceKey<V>,
 static fun <V : Any, T : V> register(registry: WritableRegistry<V>, key: ResourceKey<V>, value: T): T:
   Argument type mismatch: actual type is 'Registry<Codec<out EntitySubPredicate>>', but 'WritableRegistry<uninferred V (of fun <V : Any, T : V> register)>' was expected.
   Argument type mismatch: actual type is 'Identifier', but 'ResourceKey<uninferred V (of fun <V : Any, T : V> register)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:374:9 Unresolved reference 'CompostableRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:375:9 Unresolved reference 'CompostableRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:51:52 Unresolved reference 'BlockEntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:52:52 Unresolved reference 'EntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:137:67 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
@@ -2679,23 +2642,29 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:150:94 Unresolved reference 'renderBuffers' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:168:9 Unresolved reference 'BlockEntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:172:9 Unresolved reference 'EntityRendererRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:22:47 Unresolved reference 'IntRange'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:31:58 Unresolved reference 'LootItemBlockStatePropertyCondition'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:32:64 Unresolved reference 'ConstantValue'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:33:64 Unresolved reference 'UniformGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:66:41 Unresolved reference 'UniformGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:73:68 Unresolved reference 'upperBound'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:96:33 Unresolved reference 'LootItemBlockStatePropertyCondition'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:103:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:103:34 Candidate 'fun <T> T.apply(block: T.() -> Unit): T' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:105:41 Unresolved reference 'UniformGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:108:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:109:37 Argument type mismatch: actual type is 'LootItemConditionalFunction.Builder<CapturedType(*)>', but '(uninferred T (of fun <T> T.apply)).() -> Unit' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:111:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:112:37 Argument type mismatch: actual type is 'LootItemConditionalFunction.Builder<CapturedType(*)>', but '(uninferred T (of fun <T> T.apply)).() -> Unit' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:112:68 Unresolved reference 'upperBound'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:115:37 Argument type mismatch: actual type is 'LootItemConditionalFunction.Builder<CapturedType(*)>', but '(uninferred T (of fun <T> T.apply)).() -> Unit' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:120:41 Unresolved reference 'ConstantValue'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/CobblemonFabricDataGenerator.kt:25:14 None of the following candidates is applicable:
+
+fun <T : DataProvider> addProvider(p0: FabricDataGenerator.Pack.Factory<T>): T
+fun <T : DataProvider> addProvider(p0: FabricDataGenerator.Pack.RegistryDependentFactory<T>): T
+fun <T : DataProvider> addProvider(factory: DataProvider.Factory<T>): T
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:23:47 Unresolved reference 'IntRange'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:32:58 Unresolved reference 'LootItemBlockStatePropertyCondition'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:33:64 Unresolved reference 'ConstantValue'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:34:64 Unresolved reference 'UniformGenerator'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:40:44 Argument type mismatch: actual type is 'CompletableFuture<HolderGetter.Provider>', but 'CompletableFuture<HolderLookup.Provider>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:67:41 Unresolved reference 'UniformGenerator'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:74:68 Unresolved reference 'upperBound'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:97:33 Unresolved reference 'LootItemBlockStatePropertyCondition'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:104:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:104:34 Candidate 'fun <T> T.apply(block: T.() -> Unit): T' is inapplicable because of a receiver type mismatch.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:106:41 Unresolved reference 'UniformGenerator'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:109:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:110:37 Argument type mismatch: actual type is 'LootItemConditionalFunction.Builder<CapturedType(*)>', but '(uninferred T (of fun <T> T.apply)).() -> Unit' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:112:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:113:37 Argument type mismatch: actual type is 'LootItemConditionalFunction.Builder<CapturedType(*)>', but '(uninferred T (of fun <T> T.apply)).() -> Unit' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:113:68 Unresolved reference 'upperBound'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:116:37 Argument type mismatch: actual type is 'LootItemConditionalFunction.Builder<CapturedType(*)>', but '(uninferred T (of fun <T> T.apply)).() -> Unit' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:121:41 Unresolved reference 'ConstantValue'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/permission/FabricPermissionValidator.kt:25:98 None of the following candidates is applicable:
 
 static fun check(p0: SharedSuggestionProvider, p1: String, p2: Boolean): Boolean:
@@ -2807,6 +2776,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 51s
+BUILD FAILED in 50s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.util
 
+import net.minecraft.core.HolderGetter
 import java.util.UUID
 import net.minecraft.core.UUIDUtil
 import net.minecraft.nbt.CompoundTag
@@ -43,11 +44,11 @@ fun writeBlockPos(pos: BlockPos): Tag = IntArrayTag(intArrayOf(pos.x, pos.y, pos
 fun CompoundTag.readBlockPos(key: String): Optional<BlockPos> = read(key, BlockPos.CODEC)
 
 /** ItemStack#saveOptional from 1.21.1: an empty compound for empty stacks, the ItemStack codec's encoding otherwise. */
-fun ItemStack.saveOptional(registries: HolderLookup.Provider): Tag =
+fun ItemStack.saveOptional(registries: HolderGetter.Provider): Tag =
     if (isEmpty) CompoundTag() else ItemStack.CODEC.encodeStart(registries.createSerializationContext(NbtOps.INSTANCE), this).getOrThrow()
 
 /** ItemStack#parseOptional from 1.21.1: an empty stack for an empty or unreadable tag. */
-fun parseOptionalItemStack(registries: HolderLookup.Provider, tag: CompoundTag): ItemStack =
+fun parseOptionalItemStack(registries: HolderGetter.Provider, tag: CompoundTag): ItemStack =
     if (tag.isEmpty) ItemStack.EMPTY else ItemStack.CODEC.parse(registries.createSerializationContext(NbtOps.INSTANCE), tag)
         .resultOrPartial { LOGGER.error("Tried to load invalid item: '{}'", it) }
         .orElse(ItemStack.EMPTY)
@@ -57,7 +58,7 @@ private val LOGGER = org.slf4j.LoggerFactory.getLogger("Cobblemon/NbtCompat")
 /**
  * ContainerHelper#saveAllItems from 1.21.1: an "Items" list of the non-empty stacks, each tagged with its "Slot" byte.
  */
-fun saveAllItems(tag: CompoundTag, items: net.minecraft.core.NonNullList<ItemStack>, alwaysPutTag: Boolean, registries: HolderLookup.Provider): CompoundTag {
+fun saveAllItems(tag: CompoundTag, items: net.minecraft.core.NonNullList<ItemStack>, alwaysPutTag: Boolean, registries: HolderGetter.Provider): CompoundTag {
     val list = net.minecraft.nbt.ListTag()
     for (i in items.indices) {
         val stack = items[i]
@@ -74,10 +75,10 @@ fun saveAllItems(tag: CompoundTag, items: net.minecraft.core.NonNullList<ItemSta
     return tag
 }
 
-fun saveAllItems(tag: CompoundTag, items: net.minecraft.core.NonNullList<ItemStack>, registries: HolderLookup.Provider) = saveAllItems(tag, items, true, registries)
+fun saveAllItems(tag: CompoundTag, items: net.minecraft.core.NonNullList<ItemStack>, registries: HolderGetter.Provider) = saveAllItems(tag, items, true, registries)
 
 /** ContainerHelper#loadAllItems from 1.21.1. */
-fun loadAllItems(tag: CompoundTag, items: net.minecraft.core.NonNullList<ItemStack>, registries: HolderLookup.Provider) {
+fun loadAllItems(tag: CompoundTag, items: net.minecraft.core.NonNullList<ItemStack>, registries: HolderGetter.Provider) {
     for (entry in tag.getListOrEmpty("Items")) {
         val compound = entry as? CompoundTag ?: continue
         val slot = compound.getByteOr("Slot", 0).toInt() and 255

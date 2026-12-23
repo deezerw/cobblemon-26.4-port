@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.interaction
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.conditional.RegistryLikeCondition
 import com.cobblemon.mod.common.api.data.ServerJsonDataRegistry
@@ -40,7 +41,7 @@ import net.minecraft.world.level.material.Fluid
 object PokemonInteractions : ServerJsonDataRegistry<PokemonInteractionSet> {
     override val id = cobblemonResource("pokemon_interactions")
     override val type = PackType.SERVER_DATA
-    override fun setupParser(registry: HolderLookup.Provider): Gson {
+    override fun setupParser(registry: HolderGetter.Provider): Gson {
         return GsonBuilder()
             .registerTypeAdapter(Identifier::class.java, IdentifierAdapter)
             .registerTypeAdapter(PokemonProperties::class.java, pokemonPropertiesShortAdapter)
@@ -69,7 +70,7 @@ object PokemonInteractions : ServerJsonDataRegistry<PokemonInteractionSet> {
         PokemonInteractionsSyncPacket(interactions).sendToPlayer(player)
     }
 
-    override fun reload(data: Map<Identifier, PokemonInteractionSet>, registry: HolderLookup.Provider) {
+    override fun reload(data: Map<Identifier, PokemonInteractionSet>, registry: HolderGetter.Provider) {
         interactions.clear()
         val split = data.entries
             .partition {

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.pokemon
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.Cobblemon.config
 import com.cobblemon.mod.common.CobblemonMovesetBuilders
@@ -678,7 +679,7 @@ open class PokemonProperties {
     }
 
     // TODO Codecs at some point
-    fun saveToNBT(registryLookup: HolderLookup.Provider): CompoundTag {
+    fun saveToNBT(registryLookup: HolderGetter.Provider): CompoundTag {
         val nbt = CompoundTag()
         originalString.let { nbt.putString(DataKeys.POKEMON_PROPERTIES_ORIGINAL_TEXT, it) }
         level?.let { nbt.putInt(DataKeys.POKEMON_LEVEL, it) }
@@ -715,7 +716,7 @@ open class PokemonProperties {
     }
 
     // TODO Codecs at some point
-    fun loadFromNBT(tag: CompoundTag, registryLookup: HolderLookup.Provider): PokemonProperties {
+    fun loadFromNBT(tag: CompoundTag, registryLookup: HolderGetter.Provider): PokemonProperties {
         originalString = tag.getStringOr(DataKeys.POKEMON_PROPERTIES_ORIGINAL_TEXT, "")
         level = if (tag.contains(DataKeys.POKEMON_LEVEL)) tag.getIntOr(DataKeys.POKEMON_LEVEL, 0) else null
         shiny = if (tag.contains(DataKeys.POKEMON_SHINY)) tag.getBooleanOr(DataKeys.POKEMON_SHINY, false) else null

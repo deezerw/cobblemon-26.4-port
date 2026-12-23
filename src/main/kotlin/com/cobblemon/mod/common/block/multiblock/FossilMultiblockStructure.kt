@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.multiblock
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.center
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.util.readBlockPos
@@ -627,7 +628,7 @@ class FossilMultiblockStructure (
         return true
     }
 
-    override fun writeToNbt(registryLookup: HolderLookup.Provider): CompoundTag {
+    override fun writeToNbt(registryLookup: HolderGetter.Provider): CompoundTag {
         val result = CompoundTag()
         result.put(DataKeys.MONITOR_POS, writeBlockPos(monitorPos))
         result.put(DataKeys.ANALYZER_POS, writeBlockPos(analyzerPos))
@@ -665,7 +666,7 @@ class FossilMultiblockStructure (
         const val TIME_PER_STAGE = TIME_TO_TAKE / 8
         const val PROTECTION_TIME = TICKS_PER_MINUTE * 5
 
-        fun fromNbt(nbt: CompoundTag, registryLookup: HolderLookup.Provider, animAge: Int = -1, partialTicks: Float = 0f): FossilMultiblockStructure {
+        fun fromNbt(nbt: CompoundTag, registryLookup: HolderGetter.Provider, animAge: Int = -1, partialTicks: Float = 0f): FossilMultiblockStructure {
             val monitorPos =  nbt.readBlockPos(DataKeys.MONITOR_POS).get()
             val compartmentPos = nbt.readBlockPos(DataKeys.ANALYZER_POS).get()
             val tankBasePos = nbt.readBlockPos(DataKeys.TANK_BASE_POS).get()

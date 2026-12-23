@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.data
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.*
 import com.cobblemon.mod.common.Cobblemon.LOGGER
 import com.cobblemon.mod.common.api.abilities.Abilities
@@ -174,7 +175,7 @@ object CobblemonDataProvider : DataProvider {
         }
     }
 
-    private class ServerResourceReloader(private val registryAccess: HolderLookup.Provider) : ResourceManagerReloadListener {
+    private class ServerResourceReloader(private val registryAccess: HolderGetter.Provider) : ResourceManagerReloadListener {
         override fun onResourceManagerReload(manager: ResourceManager) {
             // Check for a server running, this is due to the create a world screen triggering datapack reloads, these are fine to happen as many times as needed as players may be in the process of adding their datapacks.
             val reloadAllowed = server()?.isReady != true

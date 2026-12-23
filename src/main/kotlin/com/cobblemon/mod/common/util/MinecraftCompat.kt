@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.util
 
+import net.minecraft.core.HolderGetter
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Holder
 import net.minecraft.core.registries.BuiltInRegistries
@@ -153,12 +154,12 @@ fun net.minecraft.network.FriendlyByteBuf.readVec3() = net.minecraft.world.phys.
 
 /** Component.Serializer#toJson / fromJson before 1.21.5: a component as a JSON string, with registry access. */
 object ComponentJson {
-    fun toJson(component: Component, registries: net.minecraft.core.HolderLookup.Provider): String =
+    fun toJson(component: Component, registries: net.minecraft.core.HolderGetter.Provider): String =
         com.google.gson.Gson().toJson(
             net.minecraft.network.chat.ComponentSerialization.CODEC.encodeStart(registries.createSerializationContext(com.mojang.serialization.JsonOps.INSTANCE), component).getOrThrow()
         )
 
-    fun fromJson(json: String, registries: net.minecraft.core.HolderLookup.Provider): Component? {
+    fun fromJson(json: String, registries: net.minecraft.core.HolderGetter.Provider): Component? {
         val element = com.google.gson.JsonParser.parseString(json) ?: return null
         return net.minecraft.network.chat.ComponentSerialization.CODEC.parse(registries.createSerializationContext(com.mojang.serialization.JsonOps.INSTANCE), element).getOrThrow()
     }

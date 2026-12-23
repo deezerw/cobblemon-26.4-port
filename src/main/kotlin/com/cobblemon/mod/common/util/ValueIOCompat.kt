@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.util
 
+import net.minecraft.core.HolderGetter
 import com.mojang.serialization.DataResult
 import com.mojang.serialization.DynamicOps
 import com.mojang.serialization.MapCodec
@@ -62,7 +63,7 @@ fun ValueInput.asCompoundTag(): CompoundTag = read(WholeCompoundCodec).orElseGet
  * Registries for block entity save code that used to receive them as a parameter of saveAdditional. Block entities
  * are saved while in a level; the server's registries are the fallback.
  */
-fun net.minecraft.world.level.block.entity.BlockEntity.blockEntityRegistries(): net.minecraft.core.HolderLookup.Provider =
+fun net.minecraft.world.level.block.entity.BlockEntity.blockEntityRegistries(): net.minecraft.core.HolderGetter.Provider =
     level?.registryAccess()
         ?: com.cobblemon.mod.common.Cobblemon.implementation.server()?.registryAccess()
         ?: net.minecraft.core.RegistryAccess.EMPTY

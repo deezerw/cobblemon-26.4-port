@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.entity.pokemon.effects
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.api.entity.pokemon.MocKEffect
 import com.cobblemon.mod.common.api.pokemon.PokemonProperties
 import com.cobblemon.mod.common.api.pokemon.PokemonPropertyExtractor
@@ -57,7 +58,7 @@ class TransformEffect(
         }
     }
 
-    override fun saveToNbt(registryLookup: HolderLookup.Provider): CompoundTag {
+    override fun saveToNbt(registryLookup: HolderGetter.Provider): CompoundTag {
         val nbt = CompoundTag()
         nbt.putString(DataKeys.ENTITY_EFFECT_MOCK, ID)
         nbt.put(DataKeys.POKEMON_ENTITY_MOCK, mock.saveToNBT(registryLookup))
@@ -65,7 +66,7 @@ class TransformEffect(
         return nbt
     }
 
-    override fun loadFromNBT(nbt: CompoundTag, registryLookup: HolderLookup.Provider) {
+    override fun loadFromNBT(nbt: CompoundTag, registryLookup: HolderGetter.Provider) {
         if (nbt.contains(DataKeys.POKEMON_ENTITY_MOCK)) this.mock = PokemonProperties().loadFromNBT(nbt.getCompoundOrEmpty(DataKeys.POKEMON_ENTITY_MOCK), registryLookup)
         if (nbt.contains(DataKeys.POKEMON_ENTITY_SCALE)) this.scale = nbt.getFloatOr(DataKeys.POKEMON_ENTITY_SCALE, 0F)
     }

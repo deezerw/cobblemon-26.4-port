@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.entity
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.asCompoundTag
 import net.minecraft.world.level.storage.ValueInput
 import com.cobblemon.mod.common.util.blockEntityRegistries
@@ -337,7 +338,7 @@ open class PokeSnackBlockEntity(pos: BlockPos, state: BlockState) :
         }
     }
 
-    override fun getUpdateTag(registryLookup: HolderLookup.Provider): CompoundTag {
+    override fun getUpdateTag(registryLookup: HolderGetter.Provider): CompoundTag {
         return saveWithoutMetadata(registryLookup)
     }
 

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.fabric
 
+import net.minecraft.core.HolderGetter
 import net.fabricmc.fabric.api.`object`.builder.v1.entity.FabricEntityDataRegistry
 import net.fabricmc.fabric.api.recipe.v1.sync.RecipeSynchronization
 import com.cobblemon.mod.common.CobblemonRecipeCategories
@@ -361,7 +362,7 @@ object CobblemonFabric : CobblemonImplementation {
         identifier: Identifier,
         type: PackType,
         dependencies: Collection<Identifier>,
-        reloaderFactory: (HolderLookup.Provider) -> PreparableReloadListener
+        reloaderFactory: (HolderGetter.Provider) -> PreparableReloadListener
     ) {
         val resourceLoader = ResourceLoader.get(type)
         resourceLoader.registerReloadListener(identifier, CobblemonReloadListener(type, reloaderFactory))
@@ -385,7 +386,7 @@ object CobblemonFabric : CobblemonImplementation {
      */
     private class CobblemonReloadListener(
         private val type: PackType,
-        private val reloaderFactory: (HolderLookup.Provider) -> PreparableReloadListener
+        private val reloaderFactory: (HolderGetter.Provider) -> PreparableReloadListener
     ) : PreparableReloadListener {
         override fun reload(
             currentReload: PreparableReloadListener.SharedState,

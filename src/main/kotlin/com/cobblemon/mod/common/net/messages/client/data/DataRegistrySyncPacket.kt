@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.net.messages.client.data
 
+import net.minecraft.core.RegistryAccess
+import net.minecraft.core.HolderGetter
 import net.minecraft.core.HolderLookup
 import com.cobblemon.mod.common.util.writeCollection
 import com.cobblemon.mod.common.api.net.NetworkPacket
@@ -20,7 +22,7 @@ abstract class DataRegistrySyncPacket<T : Any, N : NetworkPacket<N>>(private val
     internal val entries = arrayListOf<T>()
 
     override fun encode(buffer: RegistryFriendlyByteBuf) {
-        val newBuffer = RegistryFriendlyByteBuf(Unpooled.buffer(), (buffer.registries() as HolderLookup.Provider))
+        val newBuffer = RegistryFriendlyByteBuf(Unpooled.buffer(), (buffer.registries() as RegistryAccess))
         newBuffer.writeCollection(registryEntries) { _, entry -> encodeEntry(newBuffer, entry) }
         buffer.writeInt(newBuffer.readableBytes())
         buffer.writeBytes(newBuffer)
@@ -29,7 +31,7 @@ abstract class DataRegistrySyncPacket<T : Any, N : NetworkPacket<N>>(private val
 
     internal fun decodeBuffer(buffer: RegistryFriendlyByteBuf) {
         val size = buffer.readInt()
-        val newBuffer = RegistryFriendlyByteBuf(buffer.readBytes(size), (buffer.registries() as HolderLookup.Provider))
+        val newBuffer = RegistryFriendlyByteBuf(buffer.readBytes(size), (buffer.registries() as RegistryAccess))
         this.buffer = newBuffer
     }
 

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.entity
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.loadAllItems
 import com.cobblemon.mod.common.util.saveAllItems
 import com.cobblemon.mod.common.util.asCompoundTag
@@ -294,7 +295,7 @@ class TMMachineBlockEntity(pos: BlockPos, state: BlockState) :
 
     override fun getUpdatePacket(): Packet<ClientGamePacketListener> = ClientboundBlockEntityDataPacket.create(this)
 
-    override fun getUpdateTag(registryLookup: HolderLookup.Provider): CompoundTag = saveWithoutMetadata(registryLookup)
+    override fun getUpdateTag(registryLookup: HolderGetter.Provider): CompoundTag = saveWithoutMetadata(registryLookup)
 
     override fun getContainerSize(): Int = tmMachineInventory.containerSize
 

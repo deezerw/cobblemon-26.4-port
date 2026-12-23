@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.entity
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.loadAllItems
 import com.cobblemon.mod.common.util.saveAllItems
 import com.cobblemon.mod.common.util.asCompoundTag
@@ -47,7 +48,7 @@ class LecternBlockEntity(blockPos: BlockPos, blockState: BlockState) : ViewerCou
         loadAllItems(compoundTag, inventory, registryLookup)
     }
 
-    override fun getUpdateTag(registryLookup: HolderLookup.Provider): CompoundTag {
+    override fun getUpdateTag(registryLookup: HolderGetter.Provider): CompoundTag {
         return this.saveWithoutMetadata(registryLookup)
     }
 

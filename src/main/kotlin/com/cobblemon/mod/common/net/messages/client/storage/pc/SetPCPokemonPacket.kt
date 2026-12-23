@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.net.messages.client.storage.pc
 
+import net.minecraft.core.HolderGetter
 import net.minecraft.core.HolderLookup
 import com.cobblemon.mod.common.api.net.NetworkPacket
 import com.cobblemon.mod.common.api.net.UnsplittablePacket
@@ -35,7 +36,7 @@ class SetPCPokemonPacket internal constructor(val storeID: UUID, val storePositi
     override fun encode(buffer: RegistryFriendlyByteBuf) {
         buffer.writeUUID(this.storeID)
         buffer.writePCPosition(this.storePosition)
-        Pokemon.S2C_CODEC.encode(buffer, this.pokemon((buffer.registries() as HolderLookup.Provider)))
+        Pokemon.S2C_CODEC.encode(buffer, this.pokemon((buffer.registries() as RegistryAccess)))
     }
 
     companion object {

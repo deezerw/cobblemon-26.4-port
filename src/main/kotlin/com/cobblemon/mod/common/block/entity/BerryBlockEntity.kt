@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.entity
 
+import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.util.asCompoundTag
 import net.minecraft.world.level.storage.ValueInput
 import com.cobblemon.mod.common.util.blockEntityRegistries
@@ -317,7 +318,7 @@ class BerryBlockEntity(pos: BlockPos, state: BlockState) : BlockEntity(Cobblemon
         return ClientboundBlockEntityDataPacket.create(this)
     }
 
-    override fun getUpdateTag(provider: HolderLookup.Provider): CompoundTag {
+    override fun getUpdateTag(provider: HolderGetter.Provider): CompoundTag {
         return this.saveWithoutMetadata(provider)
     }
 
