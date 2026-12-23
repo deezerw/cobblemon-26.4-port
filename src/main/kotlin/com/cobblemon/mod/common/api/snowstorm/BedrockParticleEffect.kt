@@ -74,8 +74,8 @@ class BedrockParticleOptions(
         id = buffer.readIdentifier()
         emitter.readFromBuffer(buffer)
         particle.readFromBuffer(buffer)
-        curves = buffer.readList { MoLangCurve.readFromBuffer(buffer) }
+        curves = buffer.readList { MoLangCurve.readFromBuffer(buffer) }.toMutableList()
         space.readFromBuffer(buffer)
-        events = buffer.readMap({ buffer.readString() }) { ParticleEvent().also { it.decode(buffer) } }
+        events = buffer.readMap({ buffer.readString() }) { ParticleEvent().also { it.decode(buffer) } }.toMutableMap()
     }
 }

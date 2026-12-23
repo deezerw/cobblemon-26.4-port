@@ -63,7 +63,7 @@ class SeatPoseAnimations {
         fun decode(buffer: RegistryFriendlyByteBuf) : SeatPoseAnimations {
             val animations = SeatPoseAnimations()
             animations.poseTypes.addAll(buffer.readList { buffer.readString().let { PoseType.valueOf(it) } })
-            animations.animations = buffer.readList { RidingAnimation.decode(buffer) }
+            animations.animations = buffer.readList { RidingAnimation.decode(buffer) }.toMutableList()
             return animations
         }
     }

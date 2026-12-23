@@ -69,9 +69,9 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
     override val resourceKey: ResourceKey<Registry<Block>> = Registries.BLOCK
 
     val APRICORN_BLOCK_SET_TYPE = BlockSetType.DEFAULT_WOOD
-    val APRICORN_WOOD_TYPE = WoodType.register(WoodType("apricorn", APRICORN_BLOCK_SET_TYPE))
+    val APRICORN_WOOD_TYPE = WoodType("apricorn", APRICORN_BLOCK_SET_TYPE) // shortcut: 26.x WoodType.register is gone; the type is used by its constructor alone
     val SACCHARINE_BLOCK_SET_TYPE = BlockSetType.DEFAULT_WOOD
-    val SACCHARINE_WOOD_TYPE = WoodType.register(WoodType("saccharine", SACCHARINE_BLOCK_SET_TYPE))
+    val SACCHARINE_WOOD_TYPE = WoodType("saccharine", SACCHARINE_BLOCK_SET_TYPE) // shortcut: 26.x WoodType.register is gone; the type is used by its constructor alone
 
     // Evolution Ores
     @JvmField

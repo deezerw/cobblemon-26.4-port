@@ -12,7 +12,6 @@ import com.cobblemon.mod.common.util.asIdentifierDefaultingNamespace
 import com.mojang.serialization.Codec
 import com.mojang.serialization.codecs.RecordCodecBuilder
 import net.minecraft.advancements.predicates.entity.EntityPredicate
-import net.minecraft.advancements.predicates.entity.EntityPredicate
 import net.minecraft.resources.Identifier
 import net.minecraft.server.level.ServerPlayer
 import java.util.Optional

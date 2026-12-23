@@ -57,7 +57,7 @@ object CobblemonCallbacks : DataRegistry {
 
         val unsortedCallbacks = mutableMapOf<Identifier, MutableList<Pair<String, ExpressionLike>>>()
         val folderBeforeNameRegex = ".*\\/([^\\/]+)\\/[^\\/]+\$".toRegex()
-        val predicate: Predicate<Identifier> = Predicate { path -> path.endsWith(CobblemonScripts.MOLANG_EXTENSION) }
+        val predicate = ResourceManager.Selector { path -> path.endsWith(CobblemonScripts.MOLANG_EXTENSION) }
 
         manager.listResources("callbacks", predicate)
             .plus(manager.listResources("flows", predicate)) // old name

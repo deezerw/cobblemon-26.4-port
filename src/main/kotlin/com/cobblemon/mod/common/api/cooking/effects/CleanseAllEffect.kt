@@ -16,8 +16,8 @@ import net.minecraft.world.entity.Entity
 import net.minecraft.world.entity.LivingEntity
 
 class CleanseAllEffect : MobEffect(MobEffectCategory.BENEFICIAL, 0xFFFFFF) {
-    override fun isInstantenous() = true
-    override fun applyInstantenousEffect(level: ServerLevel, source: Entity?, indirect: Entity?, target: LivingEntity, amplifier: Int, proximity: Double) {
+    override fun isInstantaneous() = true
+    override fun applyInstantaneousEffect(level: ServerLevel, source: Entity?, indirect: Entity?, target: LivingEntity, amplifier: Int, proximity: Double) {
         target.removeAllEffects()
     }
 
