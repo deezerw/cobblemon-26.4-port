@@ -1,0 +1,39 @@
+# Cobblemon -> Minecraft 26.4 (Fabric only) — standing instructions
+
+Goal: a Cobblemon jar for Minecraft 26.4 on Fabric that runs on the terra server (/home/deezer/minecraft-terra)
+with the same features and behaviour as Cobblemon 1.8.5 (source: /mnt/ssdshare/cobblemon-main.zip, 1.21.1).
+Done means: builds with zero compile errors, boots on a 26.4 test server copy with no errors in the log,
+and the feature list below is checked off.
+
+## Where things are
+- Working repo: /home/deezer/cobblemon-26.4 (git; base commit eff3fbb = unofficial 26.1.2 port by Scwunge, retargeted to 26.4 by probe; ~3,574 compile errors at start).
+- Reference 26.1.2 port (read-only, compiles clean): /home/deezer/cobblemon-ref-26.1
+- Original 1.21.1 source (read-only): /mnt/ssdshare/cobblemon-main.zip (mod_version 1.8.5)
+- Old attempt (superseded, keep for lookups): /home/deezer/cobblemon-26.4-old-attempt
+- Fixer helpers: /tmp/claude-1000/-home-deezer/87e1d9c6-56e1-4594-a268-cf78cbe5ec78/scratchpad/fixer.py (position-based rename from compile log)
+- Live server: /home/deezer/minecraft-terra — NEVER modify. Test copies only.
+- Versions: Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.170.1+26.4.1, Loom 1.19.7, Gradle 9.8.0, Java 25, Kotlin 2.4.21 (see gradle/libs.versions.toml).
+
+## Rules
+- Fabric only. NeoForge is out of scope.
+- Integrations with no 26.4 build (JEI, AppleSkin, Mod Menu, C2ME, LambDynamicLights, Adorn) are dropped.
+- Do NOT copy any jar into /home/deezer/minecraft-terra/mods and do NOT restart the live server. Deploy only after the user approves.
+- The terra world is kept (not reset). The "delete everything past 700 blocks from spawn" request applies to a COPY of the world for testing only; the live world is untouched.
+- Each fix: compile, read the new errors, fix the root cause once. Commit to git after each verified step (one logical change per commit).
+- Put every shortcut in code as `// shortcut: <limit>, <when to upgrade>`.
+- Keep a list of anything not verified in PORT_NOTES.md.
+
+## Procedure per tick
+1. `cd ~/cobblemon-26.4 && ./gradlew compileKotlin --no-daemon --continue > compile.log 2>&1`, then count `^e: ` lines and group by message.
+2. Fix the largest group of root causes first. Prefer small position-based rewrites and shim functions in util/CompatShims.kt over touching many call sites.
+3. Look up any 26.4 API with `javap -cp <minecraft-merged-deobf-26.4.jar> <class>` (jar under ~/.gradle/caches/fabric-loom/minecraftMaven/net/minecraft/minecraft-merged-deobf/26.4/).
+4. When compile errors reach 0: build the jar (`./gradlew build --no-daemon`), copy to a test server, boot it headless, and read the log for errors.
+5. Compare features against the 1.8.5 source (ssdshare zip) for anything the reference port dropped or changed.
+
+## Done checklist
+- [ ] compileKotlin: 0 errors
+- [ ] `./gradlew build` produces the Cobblemon 26.4 jar
+- [ ] test server (copy of terra, 26.4 + Fabric API + the terra server mods) boots with no errors in the log
+- [ ] Pokémon spawn, battle, capture, PC, party, evolution, berries, pasture, rides render and work (checked by a server-side smoke test where possible; list anything that needs a human in game)
+- [ ] feature list compared with the 1.8.5 source; differences recorded
+- [ ] report to the user: what was verified, what was not, and that deploy needs approval
