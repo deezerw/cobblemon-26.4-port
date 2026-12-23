@@ -53,7 +53,7 @@ class NoneBlockStateTransformer : BlockStateTransformer {
     override val type = BlockStateTransformerType.NONE
     override fun transform(blockState: BlockState) = blockState
 
-    override fun <T> encode(ops: DynamicOps<T>): DataResult<T> = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>): DataResult<T> = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) = throw NotImplementedError("Not supposed to use this for block state transformers")
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) = throw NotImplementedError("Not supposed to use this for block state transformers")
 }
@@ -76,7 +76,7 @@ class BerryTransformBlockStateTransformer(val minAge: Int, val maxAge: Int, val 
         .setValue(BerryBlock.AGE, Random.Default.nextInt(minAge, maxAge + 1))
         .setValue(BerryBlock.WAS_GENERATED, wild)
 
-    override fun <T> encode(ops: DynamicOps<T>): DataResult<T> = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>): DataResult<T> = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) = throw NotImplementedError("Not supposed to use this for block state transformers")
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) = throw NotImplementedError("Not supposed to use this for block state transformers")
 }

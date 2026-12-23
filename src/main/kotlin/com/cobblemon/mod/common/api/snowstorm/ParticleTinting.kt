@@ -77,7 +77,7 @@ class ExpressionParticleTinting(
         runtime.resolveDouble(blue).toFloat(),
         runtime.resolveDouble(alpha).toFloat()
     )
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
 
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         red = MoLang.createParser(buffer.readString()).parseExpression()
@@ -159,7 +159,7 @@ class GradientParticleTinting(
 
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
 
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         interpolant = MoLang.createParser(buffer.readString()).parseExpression()

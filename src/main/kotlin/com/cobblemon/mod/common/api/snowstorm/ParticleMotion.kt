@@ -91,7 +91,7 @@ class ParametricParticleMotion(
     }
 
     override fun getParticleDirection(runtime: MoLangRuntime, storm: ParticleStorm, velocity: Vec3, minSpeed: Float) = runtime.resolveVec3d(direction).normalize()
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         offset = Triple(
             MoLang.createParser(buffer.readString()).parseExpression(),
@@ -161,7 +161,7 @@ class DynamicParticleMotion(
     }
 
     override fun getParticleDirection(runtime: MoLangRuntime, storm: ParticleStorm, velocity: Vec3, minSpeed: Float) = velocity.normalize()
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
 
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         direction = ParticleMotionDirection.readFromBuffer(buffer)
@@ -221,7 +221,7 @@ class InwardsMotionDirection : ParticleMotionDirection {
             emitterPos.subtract(particlePos)
         }.normalize()
     }
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }
@@ -247,7 +247,7 @@ class OutwardsMotionDirection : ParticleMotionDirection {
         }.normalize()
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }
@@ -281,7 +281,7 @@ class CustomMotionDirection(
         return storm.emitterSpaceMatrix.matrix.transformDirection(v)
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         direction = Triple(
             MoLang.createParser(buffer.readString()).parseExpression(),
@@ -318,7 +318,7 @@ class StaticParticleMotion : ParticleMotion {
     override fun getInitialVelocity(runtime: MoLangRuntime, storm: ParticleStorm, particlePos: Vec3, emitterPos: Vec3) = Vec3.ZERO
     override fun getVelocity(runtime: MoLangRuntime, particle: SnowstormParticle, velocity: Vec3) = velocity
     override fun getParticleDirection(runtime: MoLangRuntime, storm: ParticleStorm, velocity: Vec3, minSpeed: Float) = velocity.normalize()
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }

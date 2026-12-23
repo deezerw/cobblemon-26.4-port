@@ -66,7 +66,7 @@ class InstantParticleEmitterRate(var amount: Expression = "1".asExpression()) : 
         }
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         amount = buffer.readString().asExpression()
     }
@@ -124,7 +124,7 @@ class SteadyParticleEmitterRate(
         return min(intComponent, max - currentlyActive)
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         rate = buffer.readString().asExpression()
         maximum = buffer.readString().asExpression()

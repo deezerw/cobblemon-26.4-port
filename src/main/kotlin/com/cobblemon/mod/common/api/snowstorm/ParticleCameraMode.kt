@@ -94,7 +94,7 @@ class RotateXYZCameraMode : ParticleCameraMode {
         return q
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }
@@ -129,7 +129,7 @@ class RotateYCameraMode : ParticleCameraMode {
         return q2
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }
@@ -144,7 +144,7 @@ class LookAtXYZ : ParticleCameraMode {
     }
 
     override val type = ParticleCameraModeType.LOOK_AT_XYZ
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 
@@ -196,7 +196,7 @@ class LookAtY : ParticleCameraMode {
         return q2
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }
@@ -230,7 +230,7 @@ class DirectionZ : ParticleCameraMode {
         return rotation
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }
@@ -268,7 +268,7 @@ class EmitterYZPlane : ParticleCameraMode {
         return rotation
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 
@@ -306,7 +306,7 @@ class EmitterXZPlane : ParticleCameraMode {
         return rotation
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 
@@ -345,7 +345,7 @@ class EmitterXYPlane : ParticleCameraMode {
         return rotation
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 
@@ -380,7 +380,7 @@ class DirectionY : ParticleCameraMode {
         return rotation
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }
@@ -415,7 +415,7 @@ class DirectionX : ParticleCameraMode {
         return rotation
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }
@@ -503,7 +503,7 @@ class LookAtDirection : ParticleCameraMode {
         return rotation
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {}
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {}
 }

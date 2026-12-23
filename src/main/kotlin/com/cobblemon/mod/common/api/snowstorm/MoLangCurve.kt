@@ -101,7 +101,7 @@ class LinearMoLangCurve(
         }
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         name = buffer.readString()
         input = MoLang.createParser(buffer.readString()).parseExpression()
@@ -153,7 +153,7 @@ class CatmullRomMoLangCurve(
         return curve.getY(pso)
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         name = buffer.readString()
         input = MoLang.createParser(buffer.readString()).parseExpression()
@@ -253,7 +253,7 @@ class BezierChainMoLangCurve(
         return curve.getY(t)
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         name = buffer.readString()
         input = MoLang.createParser(buffer.readString()).parseExpression()
@@ -305,7 +305,7 @@ class BezierMoLangCurve(
         return curve.getY(position)
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         name = buffer.readString()
         input = MoLang.createParser(buffer.readString()).parseExpression()

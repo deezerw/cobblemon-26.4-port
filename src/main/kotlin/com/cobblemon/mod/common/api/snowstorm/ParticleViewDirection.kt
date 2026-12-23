@@ -54,7 +54,7 @@ class FromMotionViewDirection(var minSpeed: Double = 0.01) : ParticleViewDirecti
     }
 
     override val type: ParticleViewDirectionType = ParticleViewDirectionType.FROM_MOTION
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {
         buffer.writeDouble(minSpeed)
     }
@@ -86,7 +86,7 @@ class CustomViewDirection(var direction: Triple<Expression, Expression, Expressi
 
     override val type = ParticleViewDirectionType.CUSTOM
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun writeToBuffer(buffer: RegistryFriendlyByteBuf) {
         buffer.writeString(direction.first.getString())
         buffer.writeString(direction.second.getString())

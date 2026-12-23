@@ -28,9 +28,9 @@ import net.minecraft.world.level.storage.ValueOutput
 
 /** A map codec covering every entry of the enclosing compound. */
 object WholeCompoundCodec : MapCodec<CompoundTag>() {
-    override fun <T> keys(ops: DynamicOps<T>): Stream<T> = Stream.empty()
+    override fun <T : Any> keys(ops: DynamicOps<T>): Stream<T> = Stream.empty()
 
-    override fun <T> decode(ops: DynamicOps<T>, input: MapLike<T>): DataResult<CompoundTag> {
+    override fun <T : Any> decode(ops: DynamicOps<T>, input: MapLike<T>): DataResult<CompoundTag> {
         val tag = CompoundTag()
         input.entries().forEach { entry ->
             ops.getStringValue(entry.first).result().ifPresent { key ->
@@ -40,7 +40,7 @@ object WholeCompoundCodec : MapCodec<CompoundTag>() {
         return DataResult.success(tag)
     }
 
-    override fun <T> encode(input: CompoundTag, ops: DynamicOps<T>, prefix: RecordBuilder<T>): RecordBuilder<T> {
+    override fun <T : Any> encode(input: CompoundTag, ops: DynamicOps<T>, prefix: RecordBuilder<T>): RecordBuilder<T> {
         @Suppress("UNCHECKED_CAST")
         val anyOps = ops as DynamicOps<Any>
         input.keySet().forEach { key ->

@@ -121,12 +121,12 @@ object CobblemonSchemas {
 
     private class CobblemonDataFixerCodec<R>(private val baseCodec: Codec<R>, private val typeReference: TypeReference) : Codec<R> {
 
-        override fun <T> encode(input: R, ops: DynamicOps<T>, prefix: T): DataResult<T> {
+        override fun <T : Any> encode(input: R, ops: DynamicOps<T>, prefix: T): DataResult<T> {
             return this.baseCodec.encode(input, ops, prefix)
                 .flatMap { encoded -> ops.mergeToMap(encoded, ops.createString(VERSION_KEY), ops.createInt(DATA_VERSION)) }
         }
 
-        override fun <T> decode(ops: DynamicOps<T>, input: T): DataResult<Pair<R, T>> {
+        override fun <T : Any> decode(ops: DynamicOps<T>, input: T): DataResult<Pair<R, T>> {
             val inputVersion = ops.get(input, VERSION_KEY)
                 .flatMap(ops::getNumberValue)
                 .map(Number::toInt)

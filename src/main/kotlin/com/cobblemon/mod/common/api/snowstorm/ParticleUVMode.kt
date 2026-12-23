@@ -89,7 +89,7 @@ class AnimatedParticleUVMode(
         }
     }
 
-    override fun <T> encode(ops: DynamicOps<T>): DataResult<T> {
+    override fun <T : Any> encode(ops: DynamicOps<T>): DataResult<T> {
         return CODEC.encodeStart(ops, this)
     }
 
@@ -198,7 +198,7 @@ class StaticParticleUVMode(
         )
     }
 
-    override fun <T> encode(ops: DynamicOps<T>): DataResult<T> {
+    override fun <T : Any> encode(ops: DynamicOps<T>): DataResult<T> {
         return CODEC.encodeStart(ops, this)
     }
 

@@ -1432,11 +1432,11 @@ open class Pokemon : ShowdownIdentifiable {
         return this
     }
 
-    open fun <T> saveTo(ops: DynamicOps<T>, prefix: T = ops.empty()): DataResult<T> {
+    open fun <T : Any> saveTo(ops: DynamicOps<T>, prefix: T = ops.empty()): DataResult<T> {
         return CODEC.encode(this, ops, prefix)
     }
 
-    open fun <T> loadFrom(ops: DynamicOps<T>, data: T): DataResult<Pair<Pokemon, T>> {
+    open fun <T : Any> loadFrom(ops: DynamicOps<T>, data: T): DataResult<Pair<Pokemon, T>> {
         return CODEC.decode(ops, data).ifSuccess { this.copyFrom(it.first) }
     }
 
@@ -2377,7 +2377,7 @@ open class Pokemon : ShowdownIdentifiable {
             return this.loadFrom(registryAccess.createSerializationContext(JsonOps.INSTANCE), json).orThrow.first
         }
 
-        private fun <T> loadFrom(ops: DynamicOps<T>, data: T): DataResult<Pair<Pokemon, T>> {
+        private fun <T : Any> loadFrom(ops: DynamicOps<T>, data: T): DataResult<Pair<Pokemon, T>> {
             return CODEC.decode(ops, data)
         }
 

@@ -21,11 +21,11 @@ class MappedCodec<A : CodecMapped, K>(
     val keyName: String = "type",
     val keyFromString: (String) -> K
 ) : Codec<A> {
-    override fun <T> encode(input: A, ops: DynamicOps<T>, prefix: T): DataResult<T> {
+    override fun <T : Any> encode(input: A, ops: DynamicOps<T>, prefix: T): DataResult<T> {
         return input.encode(ops)
     }
 
-    override fun <T> decode(ops: DynamicOps<T>, input: T): DataResult<Pair<A, T>> {
+    override fun <T : Any> decode(ops: DynamicOps<T>, input: T): DataResult<Pair<A, T>> {
         val thingCodec: Codec<ThingWithType> = RecordCodecBuilder.create { instance ->
             instance
                 .group(PrimitiveCodec.STRING.fieldOf(keyName).forGetter { it.string })
@@ -41,7 +41,7 @@ class MappedCodec<A : CodecMapped, K>(
 private class ThingWithType(val string: String)
 
 interface CodecMapped {
-    fun <T> encode(ops: DynamicOps<T>): DataResult<T>
+    fun <T : Any> encode(ops: DynamicOps<T>): DataResult<T>
     fun readFromBuffer(buffer: RegistryFriendlyByteBuf)
     fun writeToBuffer(buffer: RegistryFriendlyByteBuf)
 }

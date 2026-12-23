@@ -102,7 +102,7 @@ class SphereParticleEmitterShape(
 
     override val type = ParticleEmitterShapeType.SPHERE
 
-    override fun <T> encode(ops: DynamicOps<T>): DataResult<T> {
+    override fun <T : Any> encode(ops: DynamicOps<T>): DataResult<T> {
         return CODEC.encodeStart(ops, this)
     }
 
@@ -179,7 +179,7 @@ class PointParticleEmitterShape(
         return map
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         offset = Triple(
             MoLang.createParser(buffer.readString()).parseExpression(),
@@ -228,7 +228,7 @@ class BoxParticleEmitterShape(
 
     override val type = ParticleEmitterShapeType.BOX
 
-    override fun <T> encode(ops: DynamicOps<T>): DataResult<T> {
+    override fun <T : Any> encode(ops: DynamicOps<T>): DataResult<T> {
         return CODEC.encodeStart(ops, this)
     }
 
@@ -386,7 +386,7 @@ class DiscParticleEmitterShape(
         return map
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         offset = Triple(
             MoLang.createParser(buffer.readString()).parseExpression(),
@@ -481,7 +481,7 @@ class EntityBoundingBoxParticleEmitterShape(
 
     override fun getCenter(runtime: MoLangRuntime, entity: Entity?) = getBox(entity).center
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     fun getBox(entity: Entity?) = entity?.boundingBox ?: AABB.ofSize(
         Vec3(
             0.0,

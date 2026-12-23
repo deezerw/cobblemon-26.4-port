@@ -20,11 +20,11 @@ import com.mojang.serialization.codecs.PrimitiveCodec
 import java.util.Optional
 
 val EXPRESSION_CODEC = object : PrimitiveCodec<Expression> {
-    override fun <T> read(ops: DynamicOps<T>, input: T): DataResult<Expression> {
+    override fun <T : Any> read(ops: DynamicOps<T>, input: T): DataResult<Expression> {
         return ops.getStringValue(input).map { MoLang.createParser(it).parseExpression() }
     }
 
-    override fun <T> write(ops: DynamicOps<T>, value: Expression): T {
+    override fun <T : Any> write(ops: DynamicOps<T>, value: Expression): T {
         return ops.createString(value.getString())
     }
 }

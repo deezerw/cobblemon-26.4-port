@@ -46,7 +46,7 @@ class NicknameFix(outputSchema: Schema) : PokemonFix(outputSchema) {
         return dynamic
     }
 
-    private fun <T> asJsonOps(ops: DynamicOps<T>): DynamicOps<JsonElement> {
+    private fun <T : Any> asJsonOps(ops: DynamicOps<T>): DynamicOps<JsonElement> {
         return if (ops is RegistryOps<T>) {
             ops.withParent(JsonOps.INSTANCE)
         } else {

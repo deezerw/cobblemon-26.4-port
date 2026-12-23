@@ -61,7 +61,7 @@ class OnceEmitterLifetime(var activeTime: Expression = 1.0.asExpression()) : Par
         }
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         activeTime = MoLang.createParser(buffer.readString()).parseExpression()
     }
@@ -100,7 +100,7 @@ class ExpressionEmitterLifetime(var activation: Expression = NumberExpression(0.
         }
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         activation = MoLang.createParser(buffer.readString()).parseExpression()
         expiration = MoLang.createParser(buffer.readString()).parseExpression()
@@ -144,7 +144,7 @@ class LoopingEmitterLifetime(var activeTime: Expression = 1.0.asExpression(), va
         }
     }
 
-    override fun <T> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
+    override fun <T : Any> encode(ops: DynamicOps<T>) = CODEC.encodeStart(ops, this)
     override fun readFromBuffer(buffer: RegistryFriendlyByteBuf) {
         activeTime = MoLang.createParser(buffer.readString()).parseExpression()
         sleepTime = MoLang.createParser(buffer.readString()).parseExpression()
