@@ -11,7 +11,7 @@ package com.cobblemon.mod.common.client.render.player
 import com.mojang.blaze3d.vertex.PoseStack
 import com.mojang.math.Axis
 import net.minecraft.client.Minecraft
-import net.minecraft.client.renderer.MultiBufferSource
+import com.cobblemon.mod.common.client.render.legacy.MultiBufferSource
 
 object FirstPersonRecallBallRenderer {
     fun render(poseStack: PoseStack, buffer: MultiBufferSource, packedLight: Int, partialTicks: Float): Boolean {

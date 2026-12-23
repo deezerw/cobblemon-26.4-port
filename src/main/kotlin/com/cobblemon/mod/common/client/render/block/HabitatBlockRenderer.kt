@@ -27,7 +27,7 @@ import kotlin.math.sin
 import net.minecraft.client.Minecraft
 import net.minecraft.client.multiplayer.ClientLevel
 import net.minecraft.client.renderer.LevelRenderer
-import net.minecraft.client.renderer.MultiBufferSource
+import com.cobblemon.mod.common.client.render.legacy.MultiBufferSource
 import net.minecraft.client.renderer.rendertype.RenderType
 import com.cobblemon.mod.common.client.render.legacy.LegacyBlockEntityRenderer
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider

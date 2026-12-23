@@ -8,7 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.item
 
-import net.minecraft.client.renderer.MultiBufferSource
+import com.cobblemon.mod.common.client.render.legacy.MultiBufferSource
 import com.mojang.blaze3d.vertex.PoseStack
 import net.minecraft.world.item.ItemDisplayContext
 import net.minecraft.world.item.ItemStack

@@ -165,7 +165,6 @@ static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: 
 
 static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
   No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:28:38 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:180:16 Unresolved reference 'toFlatList' on receiver of type 'MutableComponent'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:209:103 Unresolved reference 'MultiBufferSource.BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:248:23 None of the following candidates is applicable:
@@ -201,8 +200,6 @@ fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:316:39 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:324:30 Unresolved reference 'endBatch'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:334:54 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:338:31 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/MoLangFunctions.kt:494:11 Return type mismatch: expected 'Any', actual 'MoValue?'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/GeneralMoLangFunctions.kt:119:60 Argument type mismatch: actual type is 'CommandSourceStack?', but 'CommandSourceStack' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/PlayerMoLangFunctions.kt:142:28 No value passed for parameter 'prediction'.
@@ -531,9 +528,8 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PartyOverlay.kt:87:35 Unresolved reference 'hideGui' on receiver of type 'Options'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PartyOverlay.kt:129:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
 fun extractRenderState(deltaTracker: DeltaTracker, shouldRenderLevel: Boolean, resourcesLoaded: Boolean): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:11:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:61:30 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:101:30 Unresolved reference 'MultiBufferSource'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:61:48 Unresolved reference 'BufferSource'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:101:48 Unresolved reference 'BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:107:91 Unresolved reference 'MultiBufferSource.BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/PokemonGuiUtils.kt:167:23 None of the following candidates is applicable:
 
@@ -1073,8 +1069,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:67:32 Unresolved reference 'DepthStencilState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:68:10 Unresolved reference 'build'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:72:72 Unresolved reference 'BLOCK_SNIPPET'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/RenderHelper.kt:34:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/RenderHelper.kt:272:13 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/RenderHelper.kt:289:17 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1082,22 +1076,13 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/RenderHelper.kt:294:16 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/RenderHelper.kt:318:16 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:25:46 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:215:51 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:221:24 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/VaryingRenderableResolver.kt:273:16 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/atlas/CobblemonAtlas.kt:29:38 Unresolved reference 'getWidth' on receiver of type 'TextureResources'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/atlas/CobblemonAtlas.kt:32:38 Unresolved reference 'getHeight' on receiver of type 'TextureResources'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/BerryBlockRenderer.kt:26:38 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/BerryBlockRenderer.kt:51:57 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/BerryBlockRenderer.kt:54:107 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/BerryBlockRenderer.kt:62:38 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/BerryBlockRenderer.kt:91:26 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/BerryBlockRenderer.kt:98:40 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/CampfireBlockEntityRenderer.kt:23:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/CampfireBlockEntityRenderer.kt:49:28 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/CampfireBlockEntityRenderer.kt:68:19 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1105,8 +1090,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/CampfireBlockEntityRenderer.kt:83:28 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/CampfireBlockEntityRenderer.kt:123:28 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/CampfireBlockEntityRenderer.kt:144:23 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1121,8 +1104,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DiscShelfBlockEntityRenderer.kt:22:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DiscShelfBlockEntityRenderer.kt:56:17 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DiscShelfBlockEntityRenderer.kt:71:27 Unresolved reference 'getLightCoords'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DiscShelfBlockEntityRenderer.kt:76:19 None of the following candidates is applicable:
 
@@ -1131,10 +1112,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DiscShelfBlockEntityRenderer.kt:139:21 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DiscShelfBlockEntityRenderer.kt:149:47 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DisplayCaseRenderer.kt:22:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DisplayCaseRenderer.kt:42:26 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DisplayCaseRenderer.kt:78:18 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1150,8 +1127,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/DisplayCaseRenderer.kt:161:27 Unresolved reference 'BedItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/FossilAnalyzerRenderer.kt:18:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/FossilAnalyzerRenderer.kt:33:26 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/FossilAnalyzerRenderer.kt:58:22 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1173,9 +1148,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/GildedChestBlockRenderer.kt:18:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/GildedChestBlockRenderer.kt:34:26 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/GildedChestBlockRenderer.kt:48:46 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/GildedChestBlockRenderer.kt:57:18 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1197,10 +1169,7 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:30:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:84:23 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:105:68 No value passed for parameter 'outlineColor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:117:23 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:143:41 Unresolved reference 'getLightCoords'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HabitatBlockRenderer.kt:149:19 None of the following candidates is applicable:
 
@@ -1216,8 +1185,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HealingMachineRenderer.kt:17:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HealingMachineRenderer.kt:39:100 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/HealingMachineRenderer.kt:51:19 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1225,8 +1192,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/LecternBlockEntityRenderer.kt:22:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/LecternBlockEntityRenderer.kt:36:117 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/LecternBlockEntityRenderer.kt:45:23 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1241,8 +1206,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/PokeSnackBlockEntityRenderer.kt:24:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/PokeSnackBlockEntityRenderer.kt:33:116 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/PokeSnackBlockEntityRenderer.kt:46:19 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1250,15 +1213,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/PokeSnackBlockEntityRenderer.kt:55:93 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/PokeSnackBlockEntityRenderer.kt:76:94 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/PokeSnackBlockEntityRenderer.kt:78:35 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/RestorationTankRenderer.kt:29:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/RestorationTankRenderer.kt:47:26 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/RestorationTankRenderer.kt:65:44 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/RestorationTankRenderer.kt:83:49 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/RestorationTankRenderer.kt:99:26 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/RestorationTankRenderer.kt:147:54 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/block/RestorationTankRenderer.kt:159:26 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1355,8 +1309,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/PokeBaitItemColorProvider.kt:23:32 Unresolved reference 'textureDiffuseColor' on receiver of type 'DyeColor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/PokeBaitItemColorProvider.kt:24:34 Unresolved reference 'textureDiffuseColor' on receiver of type 'DyeColor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/color/PokeBaitItemColorProvider.kt:25:33 Unresolved reference 'textureDiffuseColor' on receiver of type 'DyeColor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:28:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:44:168 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:103:21 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1378,7 +1330,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:123:53 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:168:21 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1387,10 +1338,7 @@ fun mulPose(matrix: Matrix4fc): Unit:
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:191:46 Unresolved reference 'getAttackAnim' on receiver of type 'Player'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:222:54 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/entity/PokeBobberEntityRenderer.kt:224:62 Cannot access 'field gameRenderState: GameRenderState': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/generic/GenericBedrockRenderer.kt:21:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/generic/GenericBedrockRenderer.kt:30:118 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/generic/GenericBedrockRenderer.kt:44:19 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1398,20 +1346,18 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/generic/GenericBedrockRenderer.kt:45:37 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:11:35 Unresolved reference 'GpuBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:23:38 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:119:18 Return type of 'fun pipeline(): RenderPipeline' is not a subtype of the return type of the overridden member 'fun pipeline(): GuiPipeline' defined in 'net.minecraft.client.renderer.state.gui.GuiElementRenderState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:150:30 Return type of 'fun pipeline(): RenderPipeline' is not a subtype of the return type of the overridden member 'fun pipeline(): GuiPipeline' defined in 'net.minecraft.client.renderer.state.gui.GuiElementRenderState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:150:63 Unresolved reference 'GUI'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:167:48 Unresolved reference 'GUI_TEXTURED'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:173:56 Function invocation 'textureView()' expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:173:85 Function invocation 'sampler()' expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:194:27 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:213:85 Unresolved reference 'MultiBufferSource'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:194:45 Unresolved reference 'BufferSource'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:213:103 Unresolved reference 'BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:238:1 Class 'CobblemonModelPipRenderer' is not abstract and does not implement abstract base class member:
 fun renderToTexture(renderState: T, poseStack: PoseStack, submitNodeCollector: SubmitNodeCollector): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:238:47 Unresolved reference 'MultiBufferSource'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:238:65 Unresolved reference 'BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:238:130 Too many arguments for 'constructor<T : PictureInPictureRenderState>(): PictureInPictureRenderer<T>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:241:5 'prepare' overrides nothing. Potential signatures for overriding:
 fun prepare(renderState: CobblemonModelPipState, guiRenderState: GuiRenderState, featureRenderDispatcher: FeatureRenderDispatcher, guiScale: Int): Unit
@@ -1435,14 +1381,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:274:147 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:33:96 No value passed for parameter 'repeat'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/GuiInputCompat.kt:34:98 No value passed for parameter 'repeat'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonBuiltinItemRenderer.kt:11:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonBuiltinItemRenderer.kt:25:98 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonModelPredicateRegistry.kt:47:40 Unresolved reference 'ID_MAPPER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonModelPredicateRegistry.kt:71:35 Unresolved reference 'ID_MAPPER'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/CobblemonSpecialModelRenderers.kt:34:31 Unresolved reference 'ID_MAPPER'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/HeldItemRenderer.kt:26:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/HeldItemRenderer.kt:51:17 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/HeldItemRenderer.kt:65:17 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/HeldItemRenderer.kt:88:27 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1472,8 +1413,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:21:34 Unresolved reference 'VertexMultiConsumer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:23:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:38:107 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:64:18 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1482,13 +1421,8 @@ fun mulPose(matrix: Matrix4fc): Unit:
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:71:17 Unresolved reference 'VertexMultiConsumer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:72:37 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:72:59 Unresolved reference 'entityGlint'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:73:37 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/item/PokemonItemRenderer.kt:76:33 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/CobblemonRenderLayers.kt:24:29 Argument type mismatch: actual type is 'RenderPipeline', but 'Function<OitStage?, RenderPipeline?>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PlayerRecallBallRenderer.kt:18:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PlayerRecallBallRenderer.kt:32:17 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PlayerRecallBallRenderer.kt:48:21 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1511,20 +1445,9 @@ fun mulPose(matrix: Matrix4fc): Unit:
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PlayerRecallBallRenderer.kt:62:47 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PokemonOnShoulderRenderer.kt:40:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PokemonOnShoulderRenderer.kt:71:17 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PokemonOnShoulderRenderer.kt:146:17 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PokemonOnShoulderRenderer.kt:210:41 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/layer/PokemonOnShoulderRenderer.kt:316:26 Null cannot be a value of a non-null type 'PokemonOnShoulderRenderer.ShoulderData'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/DeferredBufferSource.kt:13:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/DeferredBufferSource.kt:26:76 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/DeferredBufferSource.kt:42:1 Class 'RecordingVertexConsumer' is not abstract and does not implement abstract member:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/DeferredBufferSource.kt:41:1 Class 'RecordingVertexConsumer' is not abstract and does not implement abstract member:
 fun setUv3(u: Float, v: Float): VertexConsumer
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyBlockEntityRenderer.kt:12:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyBlockEntityRenderer.kt:33:93 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:17:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:91:101 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:104:101 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:114:19 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1534,9 +1457,6 @@ fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:121:14 Unresolved reference 'drawInBatch' on receiver of type 'Font'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:123:18 Unresolved reference 'drawInBatch' on receiver of type 'Font'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:150:55 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:170:105 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:239:41 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:257:25 Unresolved reference 'entityTranslucentCullItemTarget'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:276:23 None of the following candidates is applicable:
 
@@ -1596,19 +1516,12 @@ fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:301:85 Unresolved reference 'getAttackAnim'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyEntityRenderer.kt:335:26 Unresolved reference 'renderNames'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:13:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:40:23 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:50:138 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:53:81 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:59:37 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:63:67 Cannot access 'field featureRenderDispatcher: FeatureRenderDispatcher': it is private in 'net.minecraft.client.renderer.GameRenderer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:64:31 Unresolved reference 'submitNodeStorage' on receiver of type 'FeatureRenderDispatcher'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyItemRendering.kt:65:24 Unresolved reference 'renderAllFeatures' on receiver of type 'FeatureRenderDispatcher'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyModelCompat.kt:53:49 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyModelCompat.kt:70:39 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyModelCompat.kt:80:108 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyPlayerRenderLayer.kt:14:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/legacy/LegacyPlayerRenderLayer.kt:57:17 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/LocatorAccess.kt:79:25 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1644,14 +1557,9 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:55:38 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:62:46 Unresolved reference 'DynamicTexture'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:178:25 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:252:17 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:262:33 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:436:31 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:439:52 Unresolved reference 'register' on receiver of type 'TextureManager'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:489:41 Unresolved reference 'getBuffer' on receiver of type 'Any'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:524:76 Unresolved reference 'ENTITY_TRANSLUCENT_CULL'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:526:58 Unresolved reference 'ENTITY_CUTOUT_CULL'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:529:41 Argument type mismatch: actual type is 'RenderPipeline', but 'Function<OitStage?, RenderPipeline?>' was expected.
@@ -1672,10 +1580,6 @@ fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/bedrock/animation/BedrockAnimation.kt:301:109 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/bedrock/animation/BedrockAnimation.kt:302:109 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/npc/NPCRenderer.kt:22:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/npc/NPCRenderer.kt:44:17 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/player/FirstPersonRecallBallRenderer.kt:14:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/player/FirstPersonRecallBallRenderer.kt:17:46 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/player/FirstPersonRecallBallRenderer.kt:25:19 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1711,11 +1615,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/player/RecallArmAnimationTracker.kt:19:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/player/RecallArmAnimationTracker.kt:60:68 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/player/RecallArmAnimationTracker.kt:69:31 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokeball/PokeBallRenderer.kt:22:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokeball/PokeBallRenderer.kt:36:117 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokeball/PokeBallRenderer.kt:47:19 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1723,19 +1622,8 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokeball/PokeBallRenderer.kt:49:37 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:24:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:82:19 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:103:58 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:126:37 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:186:19 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:190:33 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:255:19 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/AlphaEyeRenderer.kt:259:55 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:57:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:113:17 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:196:17 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:233:17 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:285:20 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1750,7 +1638,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:326:116 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:388:21 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1758,7 +1645,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:433:26 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:449:22 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1770,7 +1656,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:468:23 Unresolved reference 'drawInBatch' on receiver of type 'Font'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:474:27 Unresolved reference 'drawInBatch' on receiver of type 'Font'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:475:27 Unresolved reference 'drawInBatch' on receiver of type 'Font'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:495:15 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:510:29 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1785,8 +1670,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:522:27 Unresolved reference 'getBuffer'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:536:19 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:542:21 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -1794,7 +1677,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/pokemon/PokemonRenderer.kt:545:27 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/sound/BattleMusicController.kt:27:49 Unresolved reference 'EMPTY'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/command/GiveTmCommand.kt:78:24 None of the following candidates is applicable:
 
@@ -2504,6 +2386,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 50s
+BUILD FAILED in 51s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1

@@ -8,7 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui
 
-import net.minecraft.client.renderer.MultiBufferSource
+import com.cobblemon.mod.common.client.render.legacy.MultiBufferSource
 import com.mojang.blaze3d.vertex.PoseStack
 import com.cobblemon.mod.common.api.gui.renderSprite
 import com.cobblemon.mod.common.api.pokemon.PokemonSpecies
