@@ -1,8 +1,6 @@
 {
   "type": "cobblemon:apricorn_tree",
-  "config": {
-    "state": {
-      "Name": "cobblemon:blue_apricorn"
-    }
+  "state": {
+    "Name": "cobblemon:blue_apricorn"
   }
 }

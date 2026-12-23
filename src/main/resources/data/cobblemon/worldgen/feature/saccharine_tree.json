@@ -1,8 +1,6 @@
 {
   "type": "cobblemon:saccharine_tree",
-  "config": {
-    "state": {
-      "Name": "cobblemon:saccharine_sapling"
-    }
+  "state": {
+    "Name": "cobblemon:saccharine_sapling"
   }
 }

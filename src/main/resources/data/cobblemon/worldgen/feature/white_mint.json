@@ -1,11 +1,9 @@
 {
   "type": "cobblemon:mint",
-  "config": {
-    "state": {
-      "Name": "cobblemon:white_mint",
-      "Properties": {
-        "is_wild": "true"
-      }
+  "state": {
+    "Name": "cobblemon:white_mint",
+    "Properties": {
+      "is_wild": "true"
     }
   }
 }
