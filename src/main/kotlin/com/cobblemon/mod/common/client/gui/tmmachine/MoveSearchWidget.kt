@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.tmmachine
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
 import com.cobblemon.mod.common.api.text.bold
@@ -69,7 +70,7 @@ class MoveSearchWidget(
         val mouseY = event.y()
         val button = event.button()
         if (iconHovered(mouseX.toInt(), mouseY.toInt())) {
-            Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(CobblemonSounds.GUI_CLICK, 1.0F, 0.25F))
+            Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 0.25F))
             // Simulate clicking on text area if icon is clicked
             if (!isFocused) return super.mouseClicked(MouseButtonEvent(x + (width / 2.0), y + (height / 2.0), event.buttonInfo()), doubleClick)
         }

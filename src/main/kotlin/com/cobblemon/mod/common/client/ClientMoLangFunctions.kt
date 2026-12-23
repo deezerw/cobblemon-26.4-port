@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client
 
+import net.minecraft.core.Holder
 import com.bedrockk.molang.runtime.MoLangRuntime
 import com.bedrockk.molang.runtime.MoParams
 import com.bedrockk.molang.runtime.struct.ArrayStruct
@@ -50,7 +51,7 @@ object ClientMoLangFunctions {
             if (soundEvent != null) {
                 val volume = if (params.contains(1)) params.getDouble(1).toFloat() else 1F
                 val pitch = if (params.contains(2)) params.getDouble(2).toFloat() else 1F
-                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(soundEvent, pitch, volume))
+                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), pitch, volume))
             }
         },
         "is_time" to Function { params ->

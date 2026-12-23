@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.tmmachine
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonItems
 import com.cobblemon.mod.common.CobblemonNetwork
@@ -1276,7 +1277,7 @@ class TMMachineScreen(containerMenu: TMMachineMenu, val inventory: Inventory, ti
     override fun extractLabels(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int) {}
 
     fun playSound(soundEvent: SoundEvent) {
-        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(soundEvent, 1.0F))
+        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F))
     }
 
     override fun hasClickedOutside(

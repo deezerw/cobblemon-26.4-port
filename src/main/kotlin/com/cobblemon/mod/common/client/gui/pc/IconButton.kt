@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.pc
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
 import com.cobblemon.mod.common.client.gui.CobblemonRenderable
@@ -60,6 +61,6 @@ class IconButton(
     }
 
     override fun playDownSound(soundManager: SoundManager) {
-        soundManager.play(SimpleSoundInstance.forUI(CobblemonSounds.PC_CLICK, 1.0F))
+        soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.PC_CLICK), 1.0F))
     }
 }

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.tmmachine
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonSounds
 import net.minecraft.util.ARGB
@@ -221,7 +222,7 @@ class MovesScrollingWidget(val pX: Int, val pY: Int, tmList: SettableObservable<
             // Prevent clicking through scroll bar
             if (!disabled && (mouseX < posX + (108))) {
                 setTM(tm, true)
-                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(CobblemonSounds.GUI_CLICK, 1.0F))
+                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F))
             }
             return super.mouseClicked(event, doubleClick)
         }

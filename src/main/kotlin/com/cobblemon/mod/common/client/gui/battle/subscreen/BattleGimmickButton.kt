@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.battle.subscreen
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.api.data.ShowdownIdentifiable
 import com.cobblemon.mod.common.api.gui.blitk
 import com.cobblemon.mod.common.api.moves.MoveTemplate
@@ -58,7 +59,7 @@ abstract class BattleGimmickButton(gimmick: ShowdownMoveset.Gimmick, val x: Floa
 
     abstract val tiles: List<BattleMoveSelection.MoveTile>
     var toggled = false
-    private val sfx = SimpleSoundInstance.forUI(SoundEvents.ANVIL_LAND, 1.0F)
+    private val sfx = SimpleSoundInstance.forUI(Holder.direct(SoundEvents.ANVIL_LAND), 1.0F)
     private val texture = gimmick.id
 
     fun render(matrices: Matrix3x2fStack, mouseX: Int, mouseY: Int, delta: Float) {

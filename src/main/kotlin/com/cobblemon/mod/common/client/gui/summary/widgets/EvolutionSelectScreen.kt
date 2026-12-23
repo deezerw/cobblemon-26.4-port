@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.summary.widgets
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.client.onPress
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
@@ -93,7 +94,7 @@ class EvolutionSelectScreen(
         )
 
         fun playSound(soundEvent: SoundEvent) {
-            Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(soundEvent, 1.0F))
+            Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F))
         }
 
         override fun getNarration() = evolution.species.translatedName

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.pokedex.widgets
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
@@ -903,7 +904,7 @@ class MovesLearnsetWidget(val pX: Int, val pY: Int) : SoundlessWidget(
                 val canClick = mouseX < (lastX + (HALF_OVERLAY_WIDTH - 3))
                 if (canClick) {
                     onSelect(entry)
-                    Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(CobblemonSounds.POKEDEX_CLICK_SHORT, 1.0F))
+                    Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.POKEDEX_CLICK_SHORT), 1.0F))
                 }
                 return true
             }

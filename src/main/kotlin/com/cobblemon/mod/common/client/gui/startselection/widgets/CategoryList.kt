@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.startselection.widgets
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
 import com.cobblemon.mod.common.api.text.bold
@@ -218,7 +219,7 @@ class CategoryList(
             val hoveredButton = getButtonHovered(x, entryY, mouseX, mouseY)
             if (hoveredButton != -1) {
                 starterSelectionScreen.selectPokemon(category, hoveredButton)
-                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(CobblemonSounds.GUI_CLICK, 1.0F))
+                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F))
                 return true
             }
             return false

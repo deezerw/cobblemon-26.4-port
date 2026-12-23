@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.tmmachine
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.util.clamp
 import com.cobblemon.mod.common.CobblemonSounds
 import net.minecraft.util.ARGB
@@ -157,7 +158,7 @@ class TypesScrollingWidget(val pX: Int, val pY: Int, val setType: (ElementalType
                 disable = disabled && !disabledExclusions.contains(type)
                 if (!disable) {
                     setType.invoke(type)
-                    Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(CobblemonSounds.GUI_CLICK, 1.0F))
+                    Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F))
                 }
             }
 

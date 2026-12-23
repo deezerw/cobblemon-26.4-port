@@ -1,5 +1,6 @@
 package ludichat.cobbreeding.gui
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonSounds.PC_CLICK
 import ludichat.cobbreeding.CustomProperties
@@ -57,6 +58,6 @@ class PastureBreedingButton(
     }
 
     override fun playDownSound(soundManager: SoundManager) {
-        soundManager.play(SimpleSoundInstance.forUI(PC_CLICK, 1.0f))
+        soundManager.play(SimpleSoundInstance.forUI(Holder.direct(PC_CLICK), 1.0f))
     }
 }

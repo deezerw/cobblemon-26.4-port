@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.pc
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.client.render.gui.hasShiftDown
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
@@ -145,7 +146,7 @@ class WallpapersScrollingWidget(
                 pcGui.pc.boxes[storageWidget.box].wallpaper = appliedWallpaper
                 pcGui.unseenWallpapers.remove(wallpaper)
                 isNew = false
-                minecraft.soundManager.play(SimpleSoundInstance.forUI(CobblemonSounds.PC_CLICK, 1.0F))
+                minecraft.soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.PC_CLICK), 1.0F))
                 return true
             }
             return false

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.interact.moveselect
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonNetwork
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.callback.MoveSelectDTO
@@ -140,6 +141,6 @@ class MoveSelectGUI(
     override fun extractMenuBackground(context: GuiGraphicsExtractor) {}
 
     fun playSound(soundEvent: SoundEvent) {
-        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(soundEvent, 1.0F))
+        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F))
     }
 }

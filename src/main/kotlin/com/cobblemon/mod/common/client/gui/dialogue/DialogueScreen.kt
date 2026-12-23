@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.dialogue
 
+import net.minecraft.core.Holder
 import com.bedrockk.molang.runtime.MoLangRuntime
 import com.bedrockk.molang.runtime.MoParams
 import com.bedrockk.molang.runtime.value.DoubleValue
@@ -323,7 +324,7 @@ class DialogueScreen(var dialogueDTO: DialogueDTO) : Screen("gui.dialogue".asTra
 
             val volume = Random.nextBetween(gibber.minVolume, gibber.maxVolume)
             val gibberSound = gibberSounds[gibberChar.hashCode() % gibberSounds.size]
-            minecraft?.soundManager?.play(SimpleSoundInstance.forUI(gibberSound, gibberPitch, volume))
+            minecraft?.soundManager?.play(SimpleSoundInstance.forUI(Holder.direct(gibberSound), gibberPitch, volume))
         }
     }
 }

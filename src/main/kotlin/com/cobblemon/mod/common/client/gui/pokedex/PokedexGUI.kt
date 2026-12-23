@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.pokedex
 
+import net.minecraft.core.Holder
 import com.bedrockk.molang.runtime.MoLangRuntime
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonSounds
@@ -848,6 +849,6 @@ class PokedexGUI private constructor(
     }
 
     fun playSound(soundEvent: SoundEvent) {
-        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(soundEvent, 1.0F))
+        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F))
     }
 }

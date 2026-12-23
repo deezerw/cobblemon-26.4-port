@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.trade
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonNetwork
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
@@ -555,7 +556,7 @@ class TradeGUI(
     }
 
     private fun playSound(soundEvent: SoundEvent): SoundInstance {
-        val soundInstance = SimpleSoundInstance.forUI(soundEvent, 1.0F)
+        val soundInstance = SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F)
         Minecraft.getInstance().soundManager.play(soundInstance)
         return soundInstance
     }

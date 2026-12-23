@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui
 
+import net.minecraft.core.Holder
 import com.cobblemon.mod.common.CobblemonSounds
 import net.minecraft.client.Minecraft
 import net.minecraft.client.resources.sounds.SimpleSoundInstance
@@ -228,7 +229,7 @@ object PartyOverlayDataControl {
     //SOUNDS
     private fun playSound(soundEvent: SoundEvent): SoundInstance? {
         if (!PartyOverlay.canRender()) return null
-        val soundInstance = SimpleSoundInstance.forUI(soundEvent, 1F, 1F)
+        val soundInstance = SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1F, 1F)
         Minecraft.getInstance().soundManager.play(soundInstance)
         return soundInstance
     }
