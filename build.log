@@ -6,15 +6,18 @@ Fabric Loom: 1.19.7
 
 > Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :generateBuildDetails UP-TO-DATE
-> Task :compileKotlin UP-TO-DATE
-> Task :compileJava
 > Task :processResources UP-TO-DATE
-> Task :writeGitInfo
-> Task :classes
+> Task :writeGitInfo UP-TO-DATE
 > Task :processIncludeJars UP-TO-DATE
 > Task :sourcesJar
 > Task :validateAccessWidener UP-TO-DATE
 > Task :check
+
+> Task :compileKotlin
+w: The argument '-Xjvm-default' is deprecated since Kotlin 2.2.0. It will be removed in one of the future releases. Use `-jvm-default` instead.
+
+> Task :compileJava UP-TO-DATE
+> Task :classes UP-TO-DATE
 > Task :jar
 > Task :assemble
 > Task :build
@@ -27,7 +30,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 42s
-9 actionable tasks: 4 executed, 5 up-to-date
+BUILD SUCCESSFUL in 46s
+9 actionable tasks: 3 executed, 6 up-to-date
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.1/userguide/configuration_cache_enabling.html
 EXIT 0

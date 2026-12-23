@@ -17,11 +17,13 @@ import net.minecraft.commands.CommandSourceStack
 
 /**
  * Wraps a check in a requirement that 26.x's command tree accepts. Plain lambdas are rejected by the server.
+ * Runs [check] for a [CommandSourceStack]. Parsing a function file passes a parse context with no source, so it is allowed
+ * there and the check runs again when the command executes.
  * shortcut: uses Fabric's impl [FabricPermissionCommandCheck] because the public PermissionPredicates.custom takes a constant fallback,
  * and CommandSourceStack is not a PermissionContextOwner in 26.4. Revisit if Fabric exposes a predicate fallback.
  */
 fun commandRequirement(check: (CommandSourceStack) -> Boolean): Predicate<CommandSourceStack> {
-    val test = { candidate: Any? -> candidate is CommandSourceStack && check(candidate) }
+    val test = { candidate: Any? -> candidate !is CommandSourceStack || check(candidate) }
     return FabricPermissionCommandCheck(Predicate { test(it) }, Predicate { test(it) })
 }
 
