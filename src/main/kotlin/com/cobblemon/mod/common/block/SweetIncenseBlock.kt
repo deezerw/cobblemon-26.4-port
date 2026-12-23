@@ -80,7 +80,7 @@ class SweetIncenseBlock(properties: Properties) : BaseEntityBlock(properties), S
         }
     }
 
-    override fun codec(): MapCodec<out SweetIncenseBlock> {
+    fun codec(): MapCodec<out SweetIncenseBlock> {
         return CODEC
     }
 

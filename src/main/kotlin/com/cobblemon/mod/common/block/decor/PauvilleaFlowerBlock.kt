@@ -67,7 +67,7 @@ class PauvilleaFlowerBlock(properties: Properties) : DirectionalBlock(properties
         return blockState.isCollisionShapeFullBlock(level, pos) or blockState.canOcclude()
     }
 
-    override fun codec(): MapCodec<PauvilleaFlowerBlock> = CODEC
+    fun codec(): MapCodec<PauvilleaFlowerBlock> = CODEC
 
     override fun getShape(state: BlockState, blockGetter: BlockGetter, pos: BlockPos, collisionContext: CollisionContext): VoxelShape {
         return when (state.getValue(FACING)) {

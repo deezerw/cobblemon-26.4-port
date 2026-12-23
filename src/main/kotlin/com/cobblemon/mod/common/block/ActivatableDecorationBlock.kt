@@ -78,7 +78,7 @@ class ActivatableDecorationBlock(settings: Properties, val type: ActivatableDeco
         )
     }
 
-    override fun codec(): MapCodec<ActivatableDecorationBlock> = CODEC
+    fun codec(): MapCodec<ActivatableDecorationBlock> = CODEC
 
     override fun createBlockStateDefinition(builder: StateDefinition.Builder<Block, BlockState>) {
         builder.add(HORIZONTAL_FACING, ACTIVE, WATERLOGGED)

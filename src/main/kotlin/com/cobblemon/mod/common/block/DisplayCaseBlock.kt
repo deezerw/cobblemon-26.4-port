@@ -123,7 +123,7 @@ class DisplayCaseBlock(settings: Properties) : BaseEntityBlock(settings), Legacy
 
     override fun hasAnalogOutputSignal(state: BlockState): Boolean = true
 
-    override fun codec(): MapCodec<out BaseEntityBlock> {
+    fun codec(): MapCodec<out BaseEntityBlock> {
         return CODEC
     }
 

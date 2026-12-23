@@ -40,7 +40,7 @@ class DiscShelfBlock(properties: Properties) : BaseEntityBlock(properties), Lega
         registerDefaultState(stateDefinition.any().setValue(FACING, Direction.NORTH))
     }
 
-    override fun codec() = CODEC
+    fun codec() = CODEC
 
     override fun newBlockEntity(pos: BlockPos, state: BlockState): BlockEntity {
         return DiscShelfBlockEntity(pos, state)

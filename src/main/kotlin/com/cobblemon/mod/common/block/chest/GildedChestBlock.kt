@@ -263,7 +263,7 @@ class GildedChestBlock(settings: Properties, val type: Type = Type.RED) : BaseEn
         return false
     }
 
-    override fun codec(): MapCodec<out BaseEntityBlock> {
+    fun codec(): MapCodec<out BaseEntityBlock> {
         return CODEC
     }
 

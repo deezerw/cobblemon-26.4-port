@@ -1309,9 +1309,9 @@ object CobblemonBlocks : PlatformRegistry<Registry<Block>, ResourceKey<Registry<
      * particles.
      */
     class PlainLeavesBlock(properties: BlockBehaviour.Properties) : LeavesBlock(0F, properties) {
-        override fun codec(): com.mojang.serialization.MapCodec<out LeavesBlock> = CODEC
+        fun codec(): com.mojang.serialization.MapCodec<out LeavesBlock> = CODEC
 
-        override fun spawnFallingLeavesParticle(level: net.minecraft.world.level.Level, pos: net.minecraft.core.BlockPos, random: net.minecraft.util.RandomSource) {}
+        fun spawnFallingLeavesParticle(level: net.minecraft.world.level.Level, pos: net.minecraft.core.BlockPos, random: net.minecraft.util.RandomSource) {}
 
         companion object {
             val CODEC: com.mojang.serialization.MapCodec<PlainLeavesBlock> = simpleCodec(::PlainLeavesBlock)

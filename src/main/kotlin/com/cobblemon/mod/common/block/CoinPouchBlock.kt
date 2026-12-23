@@ -66,7 +66,7 @@ class CoinPouchBlock(settings: Properties, val small: Boolean) : HorizontalDirec
         return null
     }
 
-    override fun codec(): MapCodec<out HorizontalDirectionalBlock> {
+    fun codec(): MapCodec<out HorizontalDirectionalBlock> {
         return CODEC
     }
 

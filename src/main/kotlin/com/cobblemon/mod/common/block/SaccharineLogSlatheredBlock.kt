@@ -70,7 +70,7 @@ class SaccharineLogSlatheredBlock(properties: Properties) : HorizontalDirectiona
         )
     }
 
-    override fun codec() = CODEC
+    fun codec() = CODEC
 
     override fun useItemOn(stack: ItemStack, state: BlockState, level: Level, pos: BlockPos, player: Player, hand: InteractionHand, hitResult: BlockHitResult): InteractionResult {
         val itemStack = player.getItemInHand(hand)

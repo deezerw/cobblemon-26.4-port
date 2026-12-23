@@ -102,8 +102,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/C
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:207:30 Argument type mismatch: actual type is '(BlockState?, BlockGetter?, BlockPos?) -> Boolean', but '(BlockState, BlockGetter, BlockPos, AABB) -> Boolean' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:218:90 Unresolved reference 'OAK'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1311:81 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1312:9 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1314:9 'spawnFallingLeavesParticle' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonCallbacks.kt:62:44 Argument type mismatch: actual type is 'Predicate<Identifier>', but 'ResourceManager.Selector' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonCallbacks.kt:63:50 Argument type mismatch: actual type is 'Predicate<Identifier>', but 'ResourceManager.Selector' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:14:31 Unresolved reference 'synchronization'.
@@ -139,7 +137,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:16:53 Conflicting import: imported name 'EntityPredicate' is ambiguous.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:24:71 Initializer type mismatch: expected 'Registry<MapCodec<out EntitySubPredicate>>', actual 'Registry<Codec<out EntitySubPredicate>>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:26:87 Initializer type mismatch: expected 'ResourceKey<Registry<MapCodec<out EntitySubPredicate>>>', actual 'ResourceKey<Registry<Codec<out EntitySubPredicate>>>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/FishingBobberPredicate.kt:22:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:28 No value passed for parameter 'y'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:28 No value passed for parameter 'z'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:37 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
@@ -497,7 +494,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/text/Text.kt:49:28 Unresolved reference 'isColor' on receiver of type 'ChatFormatting'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:56:92 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:57:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<ActivatableDecorationBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:81:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:87:131 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:56:1 Class 'ApricornBlock' is not abstract and does not implement abstract members:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
@@ -509,10 +505,8 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:131:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:213:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:218:79 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornBlock.kt:219:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<ApricornBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornSaplingBlock.kt:20:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornSaplingBlock.kt:25:86 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ApricornSaplingBlock.kt:26:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<ApricornSaplingBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:39:33 Unresolved reference 'ShovelItem'.
@@ -530,60 +524,47 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:217:47 Argument type mismatch: actual type is 'Player', but 'BlockPos' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:217:55 Argument type mismatch: actual type is 'BlockPos', but 'BlockState' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:217:60 Too many arguments for 'fun spawnDestroyParticles(level: Level, pos: BlockPos, state: BlockState): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:241:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:286:76 Cannot infer type for type parameter 'T2'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BerryBlock.kt:288:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<BerryBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BigRootBlock.kt:25:1 Class 'BigRootBlock' is not abstract and does not implement abstract members:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BigRootBlock.kt:32:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BugwortBlock.kt:76:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BugwortBlock.kt:78:5 'isBonemealSuccess' overrides nothing. Potential signatures for overriding:
 fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/BugwortBlock.kt:80:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/CoinPouchBlock.kt:69:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/CoinPouchBlock.kt:95:77 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/CoinPouchBlock.kt:101:80 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/CoinPouchBlock.kt:102:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CoinPouchBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/DecorativeItemBlock.kt:66:85 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/DecorativeItemBlock.kt:67:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<DecorativeItemBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/DecorativeItemBlock.kt:112:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/DecorativeItemBlock.kt:118:131 Too many arguments for 'fun getSource(): FluidState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/DiscShelfBlock.kt:43:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/DisplayCaseBlock.kt:126:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/EjectButtonBlock.kt:74:77 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/EnergyRootBlock.kt:25:1 Class 'EnergyRootBlock' is not abstract and does not implement abstract members:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/EnergyRootBlock.kt:33:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/FossilAnalyzerBlock.kt:47:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/GalaricaWreathBlock.kt:28:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/GalaricaWreathBlock.kt:28:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<GalaricaWreathBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/HealingMachineBlock.kt:112:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/HeartyGrainsBlock.kt:74:5 'codec' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/GalaricaWreathBlock.kt:44:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/HeartyGrainsBlock.kt:140:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/HeartyGrainsBlock.kt:149:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/LecternBlock.kt:95:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MagnetBlock.kt:29:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MagnetBlock.kt:29:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<MagnetBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MagnetBlock.kt:45:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MedicinalLeekBlock.kt:58:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MedicinalLeekBlock.kt:78:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MintBlock.kt:85:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MintBlock.kt:134:75 Cannot infer type for type parameter 'T2'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MintBlock.kt:136:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<MintBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/MonitorBlock.kt:61:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:45:1 Class 'NutBushBlock' is not abstract and does not implement abstract members:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:47:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:75:66 Unresolved reference 'FOX'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:75:100 Unresolved reference 'BEE'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/NutBushBlock.kt:119:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
@@ -594,12 +575,12 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:29:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:29:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<OrbBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PCBlock.kt:239:5 'codec' overrides nothing.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/OrbBlock.kt:45:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PCBlock.kt:314:36 Too many arguments for 'fun getSource(): FluidState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PastureBlock.kt:186:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PastureBlock.kt:354:36 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PlaqueBlock.kt:28:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PlaqueBlock.kt:28:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<PlaqueBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PlaqueBlock.kt:48:5 'codec' in 'SixFaceRotationalBlock' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:73:40 Unresolved reference 'WHITE_CANDLE'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:74:48 Unresolved reference 'ORANGE_CANDLE'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:75:49 Unresolved reference 'MAGENTA_CANDLE'.
@@ -616,10 +597,8 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:86:47 Unresolved reference 'GREEN_CANDLE'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:87:45 Unresolved reference 'RED_CANDLE'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:88:47 Unresolved reference 'BLACK_CANDLE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:138:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:138:87 Cannot infer type for type parameter 'T1'. Specify it explicitly.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:138:78 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/PokeSnackBlock.kt:139:9 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<PokeSnackBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RestorationTankBlock.kt:257:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RingTargetBlock.kt:60:77 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RingTargetBlock.kt:101:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/RingTargetBlock.kt:102:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<RingTargetBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
@@ -634,8 +613,6 @@ fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, 
 fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:59:63 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:60:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:62:5 'spawnFallingLeavesParticle' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:20 Interface 'interface DispenseBehavior : Any' does not have constructors.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:39 Cannot infer type for value parameter 'source'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLeafBlock.kt:74:47 Cannot infer type for value parameter 'stack'. Specify it explicitly.
@@ -684,23 +661,18 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:49:54 Unresolved reference 'state'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:49:60 Cannot infer type for type parameter 'V'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:54:78 Unresolved reference 'is'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SaccharineLogSlatheredBlock.kt:73:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SixFaceRotationalBlock.kt:36:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SixFaceRotationalBlock.kt:43:77 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/StackableItemBlock.kt:67:84 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/StackableItemBlock.kt:68:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<StackableItemBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/StackableItemBlock.kt:168:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/StackableItemBlock.kt:174:131 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SweetIncenseBlock.kt:73:18 Cannot infer type for type parameter 'T2'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SweetIncenseBlock.kt:75:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<SweetIncenseBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SweetIncenseBlock.kt:76:34 Cannot infer type for type parameter 'T2'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/SweetIncenseBlock.kt:83:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TumblestoneBlock.kt:44:82 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TumblestoneBlock.kt:44:82 Cannot infer type for type parameter 'T5'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TumblestoneBlock.kt:45:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<TumblestoneBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any, T3 : Any, T4 : Any, T5 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TumblestoneBlock.kt:49:19 Unresolved reference 'CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TumblestoneBlock.kt:49:61 Unresolved reference 'nextStage' on receiver of type 'RecordCodecBuilder.Instance<TumblestoneBlock>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TumblestoneBlock.kt:85:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TumblestoneBlock.kt:91:36 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TypeGemClusterBlock.kt:54:22 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TypeGemClusterBlock.kt:54:22 Cannot infer type for type parameter 'T2'. Specify it explicitly.
@@ -709,21 +681,18 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TypeGemClusterBlock.kt:56:65 Unresolved reference 'nextStage'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TypeGemClusterBlock.kt:58:33 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TypeGemClusterBlock.kt:58:43 Cannot infer type for type parameter 'T2'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/TypeGemClusterBlock.kt:249:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/VivichokeBlock.kt:39:5 'codec' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedDirectionalBlock.kt:42:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedDirectionalBlock.kt:66:131 Too many arguments for 'fun getSource(): FluidState'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedDirectionalShapeBlock.kt:54:5 'codec' in 'WallAttachedDirectionalBlock' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedDirectionalShapeBlock.kt:55:18 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedDirectionalShapeBlock.kt:56:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WallAttachedDirectionalShapeBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any, T3 : Any, T4 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedDirectionalShapeBlock.kt:60:29 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedStackableItemBlock.kt:46:96 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedStackableItemBlock.kt:47:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WallAttachedStackableItemBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/WallAttachedStackableItemBlock.kt:75:5 'codec' in 'WallAttachedDirectionalBlock' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:67:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:68:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CampfireBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfireBlock.kt:231:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:39:82 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:39:88 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<CampfirePotBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:112:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CampfirePotBlock.kt:128:77 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CookingPotMenu.kt:89:21 No value passed for parameter 'section'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/campfirepot/CookingPotMenu.kt:99:21 No value passed for parameter 'section'.
@@ -733,7 +702,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/chest/GildedChestBlock.kt:72:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/chest/GildedChestBlock.kt:73:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<GildedChestBlock>, uninferred T1 (of fun <T1 : Any, T2 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/chest/GildedChestBlock.kt:118:36 Too many arguments for 'fun getSource(): FluidState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/chest/GildedChestBlock.kt:266:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/LobailaFlowerBlock.kt:37:77 Too many arguments for 'fun getSource(): FluidState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/MistleafFlowerBlock.kt:60:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
@@ -741,7 +709,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun isBonemealSuccess(level: Level, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:70:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:85:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:85:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<PauvilleaFlowerBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/PauvilleaFlowerBlock.kt:95:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
@@ -755,7 +722,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:43:82 Cannot infer type for type parameter 'T2'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:45:13 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<TerrainSeedBlock>, uninferred T2 (of fun <T1 : Any, T2 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:68:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:118:5 'isValidBonemealTarget' overrides nothing. Potential signatures for overriding:
 fun isValidBonemealTarget(level: LevelReader, pos: BlockPos, state: BlockState, source: BonemealSource): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:127:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
@@ -766,12 +732,10 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/TerrainSeedBlock.kt:257:36 Argument type mismatch: actual type is 'Player', but 'ServerPlayer' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerHeadBlock.kt:36:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerHeadBlock.kt:36:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WistensuFlowerHeadBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerHeadBlock.kt:40:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerHeadBlock.kt:91:5 'performBonemeal' overrides nothing. Potential signatures for overriding:
 fun performBonemeal(level: ServerLevel, random: RandomSource, pos: BlockPos, state: BlockState, source: BonemealSource): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerVineBlock.kt:35:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerVineBlock.kt:35:22 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<WistensuFlowerVineBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/decor/WistensuFlowerVineBlock.kt:39:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/dispenser/ChainedDispenseItemBehavior.kt:16:1 Class 'ChainedDispenseItemBehavior' is not abstract and does not implement abstract members:
 fun execute(source: BlockSource, dispensed: ItemStack): DispenseBehavior.DispenseResult
 fun codec(): MapCodec<out DispenseBehavior>
@@ -841,7 +805,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:108:22 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:109:28 Unresolved reference 'CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:109:71 Unresolved reference 'properties'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:193:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineMenu.kt:88:30 No value passed for parameter 'section'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineMenu.kt:92:26 No value passed for parameter 'section'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineMenu.kt:100:30 No value passed for parameter 'section'.

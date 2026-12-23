@@ -236,7 +236,7 @@ class PCBlock(properties: Properties): BaseEntityBlock(properties), LegacyOnRemo
         return super.playerWillDestroy(world, pos, state, player)
     }
 
-    override fun codec() = CODEC
+    fun codec() = CODEC
 
     @Deprecated("Deprecated in Java")
     override fun isPathfindable(

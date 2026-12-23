@@ -135,7 +135,7 @@ class PokeSnackBlock(settings: Properties, val isLure: Boolean): BaseEntityBlock
         )
     }
 
-    override fun codec(): MapCodec<PokeSnackBlock> = RecordCodecBuilder.mapCodec { it.group(
+    fun codec(): MapCodec<PokeSnackBlock> = RecordCodecBuilder.mapCodec { it.group(
         propertiesCodec(),
         PrimitiveCodec.BOOL.fieldOf("isLure").forGetter { it.isLure }
     ).apply(it, ::PokeSnackBlock) }

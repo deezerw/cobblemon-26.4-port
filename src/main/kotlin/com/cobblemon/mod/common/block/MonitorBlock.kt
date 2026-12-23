@@ -58,7 +58,7 @@ class MonitorBlock(settings: Properties) : MultiblockBlock(settings) {
         )
     }
 
-    override fun codec(): MapCodec<out BaseEntityBlock> {
+    fun codec(): MapCodec<out BaseEntityBlock> {
         return CODEC
     }
 

@@ -183,7 +183,7 @@ class PastureBlock(settings: Properties): BaseEntityBlock(settings), LegacyOnRem
 
     private fun isBase(state: BlockState): Boolean = state.hasProperty(PART) && state.getValue(PART) == PasturePart.BOTTOM
 
-    override fun codec(): MapCodec<out BaseEntityBlock> {
+    fun codec(): MapCodec<out BaseEntityBlock> {
         return CODEC
     }
 

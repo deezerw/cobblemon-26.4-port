@@ -44,7 +44,7 @@ class FossilAnalyzerBlock(settings: Properties) : MultiblockBlock(settings), Wor
         return FossilAnalyzerBlockEntity(pos, state, FossilMultiblockBuilder(pos))
     }
 
-    override fun codec(): MapCodec<out BaseEntityBlock> {
+    fun codec(): MapCodec<out BaseEntityBlock> {
         return CODEC
     }
 

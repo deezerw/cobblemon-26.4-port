@@ -17,7 +17,7 @@ import net.minecraft.world.level.block.SaplingBlock
 
 class ApricornSaplingBlock(properties : Properties, val apricorn: Apricorn) : SaplingBlock(ApricornTreeGrower(apricorn), properties) {
 
-    override fun codec(): MapCodec<out SaplingBlock> {
+    fun codec(): MapCodec<out SaplingBlock> {
         return CODEC
     }
 

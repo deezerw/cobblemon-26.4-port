@@ -75,7 +75,7 @@ class MedicinalLeekBlock(settings: Properties) : CropBlock(settings) {
         return floor.`is`(CobblemonBlockTags.MEDICINAL_LEEK_PLANTABLE) && fluidState.amount == 8 && fluidState.`is`(FluidTags.WATER)
     }
 
-    override fun codec(): MapCodec<out CropBlock> {
+    fun codec(): MapCodec<out CropBlock> {
         return CODEC
     }
 

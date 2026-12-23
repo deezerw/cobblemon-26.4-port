@@ -109,7 +109,7 @@ class DecorativeItemBlock(settings: Properties, val type: DecorativeItemBlockTyp
             .setValue(WATERLOGGED, false))
     }
 
-    override fun codec(): MapCodec<DecorativeItemBlock> = CODEC
+    fun codec(): MapCodec<DecorativeItemBlock> = CODEC
 
     override fun createBlockStateDefinition(builder: StateDefinition.Builder<Block, BlockState>) {
         builder.add(HORIZONTAL_FACING, WATERLOGGED)

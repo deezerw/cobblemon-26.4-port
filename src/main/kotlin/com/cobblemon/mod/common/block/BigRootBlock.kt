@@ -29,7 +29,7 @@ class BigRootBlock(settings: Properties) : RootBlock(settings) {
 
     override fun shearedDrop(): ItemStack = Items.STRING.defaultInstance
 
-    override fun codec(): MapCodec<out Block> {
+    fun codec(): MapCodec<out Block> {
         return CODEC
     }
 

@@ -109,7 +109,7 @@ class HealingMachineBlock(settings: Properties) : BaseEntityBlock(settings), Leg
         return this.defaultBlockState().setValue(HorizontalDirectionalBlock.FACING, blockPlaceContext.horizontalDirection)
     }
 
-    override fun codec(): MapCodec<out BaseEntityBlock> {
+    fun codec(): MapCodec<out BaseEntityBlock> {
         return CODEC
     }
 

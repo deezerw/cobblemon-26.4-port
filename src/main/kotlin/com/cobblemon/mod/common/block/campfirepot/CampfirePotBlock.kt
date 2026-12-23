@@ -109,7 +109,7 @@ class CampfirePotBlock(settings: Properties) : HorizontalDirectionalBlock(settin
         return null
     }
 
-    override fun codec(): MapCodec<out HorizontalDirectionalBlock> = CODEC
+    fun codec(): MapCodec<out HorizontalDirectionalBlock> = CODEC
 
     override fun updateShape(state: BlockState, world: LevelReader, scheduledTickAccess: ScheduledTickAccess, pos: BlockPos, direction: Direction, neighborPos: BlockPos, neighborState: BlockState, random: RandomSource): BlockState {
         if (state.getValue(WATERLOGGED)) {

@@ -36,7 +36,7 @@ class WistensuFlowerVineBlock(properties: Properties) : GrowingPlantBodyBlock(pr
         }
         val SHAPE: VoxelShape = box(1.0, 0.0, 1.0, 15.0, 16.0, 15.0)
     }
-    override fun codec(): MapCodec<WistensuFlowerVineBlock> = CODEC
+    fun codec(): MapCodec<WistensuFlowerVineBlock> = CODEC
 
     override fun getHeadBlock(): GrowingPlantHeadBlock {
         return CobblemonBlocks.WISTENSU

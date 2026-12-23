@@ -33,7 +33,7 @@ open class SixFaceRotationalBlock(properties : Properties) : FaceAttachedHorizon
         val CODEC = simpleCodec(::SixFaceRotationalBlock)
     }
 
-    override fun codec(): MapCodec<out SixFaceRotationalBlock> = CODEC
+    fun codec(): MapCodec<out SixFaceRotationalBlock> = CODEC
 
     override fun createBlockStateDefinition(builder: StateDefinition.Builder<Block, BlockState>) {
         builder.add(FACING, FACE, WATERLOGGED)

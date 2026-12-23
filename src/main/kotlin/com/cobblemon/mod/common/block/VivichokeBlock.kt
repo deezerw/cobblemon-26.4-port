@@ -36,7 +36,7 @@ class VivichokeBlock(settings: Properties) : CropBlock(settings) {
 
     override fun getBaseSeedId(): ItemLike = CobblemonItems.VIVICHOKE_SEEDS
 
-    override fun codec(): MapCodec<out CropBlock> {
+    fun codec(): MapCodec<out CropBlock> {
         return CODEC
     }
 

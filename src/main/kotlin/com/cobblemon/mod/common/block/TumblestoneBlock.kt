@@ -82,7 +82,7 @@ class TumblestoneBlock(
 
     override fun isRandomlyTicking(state: BlockState): Boolean = stage < MAX_STAGE
 
-    override fun codec(): MapCodec<out DirectionalBlock> {
+    fun codec(): MapCodec<out DirectionalBlock> {
         return CODEC
     }
 

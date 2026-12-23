@@ -82,7 +82,7 @@ class MintBlock(private val mintType: MintType, settings: Properties) : CropBloc
         world.setBlock(pos, state.setValue(AGE, newAge), UPDATE_CLIENTS)
     }
 
-    override fun codec(): MapCodec<out CropBlock> {
+    fun codec(): MapCodec<out CropBlock> {
         return CODEC
     }
 

@@ -92,7 +92,7 @@ class LecternBlock(properties: Properties): BaseEntityBlock(properties) {
         )
     }
 
-    override fun codec() = CODEC
+    fun codec() = CODEC
 
     override fun <T : BlockEntity> getTicker(world: Level, blockState: BlockState, BlockWithEntityType: BlockEntityType<T>) = createTickerHelper(BlockWithEntityType, CobblemonBlockEntities.LECTERN, ViewerCountBlockEntity.TICKER::tick)
 

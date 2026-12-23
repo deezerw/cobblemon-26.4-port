@@ -30,7 +30,7 @@ class EnergyRootBlock(settings: Properties) : RootBlock(settings) {
 
     override fun shearedDrop(): ItemStack = CobblemonItems.ENERGY_ROOT.defaultInstance
 
-    override fun codec(): MapCodec<out Block> {
+    fun codec(): MapCodec<out Block> {
         return CODEC
     }
 

@@ -238,7 +238,7 @@ class BerryBlock(private val berryIdentifier: Identifier, settings: Properties) 
                 || state.getValue(IS_ROOTED)
     }
 
-    override fun codec(): MapCodec<out BaseEntityBlock> {
+    fun codec(): MapCodec<out BaseEntityBlock> {
         return CODEC
     }
 

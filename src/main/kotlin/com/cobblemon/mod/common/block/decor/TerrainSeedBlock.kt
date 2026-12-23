@@ -65,7 +65,7 @@ class TerrainSeedBlock(private val terrainSeedType: TerrainSeedType, settings: P
         )
     }
 
-    override fun codec(): MapCodec<out CropBlock> {
+    fun codec(): MapCodec<out CropBlock> {
         return CODEC
     }
 

@@ -44,7 +44,7 @@ import net.minecraft.world.phys.shapes.VoxelShape
 
 class NutBushBlock(properties: Properties) : VegetationBlock(properties), BonemealableBlock {
 
-    override fun codec(): MapCodec<NutBushBlock> = CODEC
+    fun codec(): MapCodec<NutBushBlock> = CODEC
 
     override fun getCloneItemStack(level: LevelReader, pos: BlockPos, state: BlockState, includeData: Boolean): ItemStack {
         return ItemStack(CobblemonItems.GALARICA_NUTS)

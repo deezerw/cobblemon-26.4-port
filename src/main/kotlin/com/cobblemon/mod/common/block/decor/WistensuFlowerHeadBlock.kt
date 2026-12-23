@@ -37,7 +37,7 @@ class WistensuFlowerHeadBlock(properties: Properties) : GrowingPlantHeadBlock(pr
         }
         val SHAPE: VoxelShape = box(1.0, 2.0, 1.0, 15.0, 16.0, 15.0)
     }
-    override fun codec(): MapCodec<WistensuFlowerHeadBlock> = CODEC
+    fun codec(): MapCodec<WistensuFlowerHeadBlock> = CODEC
 
     override fun getBlocksToGrowWhenBonemealed(random: RandomSource): Int {
         var d = 1.0

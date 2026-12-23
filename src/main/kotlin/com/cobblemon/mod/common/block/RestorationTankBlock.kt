@@ -254,7 +254,7 @@ class RestorationTankBlock(settings: Properties) : MultiblockBlock(settings), Wo
         return false
     }
 
-    override fun codec(): MapCodec<out BaseEntityBlock> {
+    fun codec(): MapCodec<out BaseEntityBlock> {
         return CODEC
     }
 

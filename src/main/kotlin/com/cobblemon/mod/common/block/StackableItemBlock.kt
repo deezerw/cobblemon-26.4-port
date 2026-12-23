@@ -165,7 +165,7 @@ class StackableItemBlock(settings: Properties, val type: StackableItemBlockType)
             .setValue(WATERLOGGED, false))
     }
 
-    override fun codec(): MapCodec<StackableItemBlock> = CODEC
+    fun codec(): MapCodec<StackableItemBlock> = CODEC
 
     override fun createBlockStateDefinition(builder: StateDefinition.Builder<Block, BlockState>) {
         builder.add(HORIZONTAL_FACING, AMOUNT, WATERLOGGED)

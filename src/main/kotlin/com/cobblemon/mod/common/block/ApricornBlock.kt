@@ -210,7 +210,7 @@ class ApricornBlock(settings: Properties, val apricorn: Apricorn) : HorizontalDi
         return true
     }
 
-    override fun codec(): MapCodec<out HorizontalDirectionalBlock> {
+    fun codec(): MapCodec<out HorizontalDirectionalBlock> {
         return CODEC
     }
 

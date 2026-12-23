@@ -71,7 +71,7 @@ class HeartyGrainsBlock(settings: Properties) : CropBlock(settings), SimpleWater
         )
     }
 
-    override fun codec(): MapCodec<out CropBlock> = CODEC
+    fun codec(): MapCodec<out CropBlock> = CODEC
 
     init {
         this.registerDefaultState(

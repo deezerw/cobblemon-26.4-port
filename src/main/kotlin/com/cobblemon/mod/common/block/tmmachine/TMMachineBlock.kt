@@ -190,7 +190,7 @@ class TMMachineBlock(properties: Properties) : BaseEntityBlock(properties), Lega
         builder.add(FACING, WATERLOGGED, EMPTY, ACTIVE, OPEN, DISPENSED)
     }
 
-    override fun codec(): MapCodec<TMMachineBlock> = CODEC
+    fun codec(): MapCodec<TMMachineBlock> = CODEC
 
     override fun getRenderShape(state: BlockState): RenderShape = RenderShape.MODEL
 

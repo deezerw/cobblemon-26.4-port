@@ -246,7 +246,7 @@ class TypeGemClusterBlock(
     override fun useShapeForLightOcclusion(state: BlockState): Boolean = false
 
 
-    override fun codec(): MapCodec<out DirectionalBlock> = CODEC
+    fun codec(): MapCodec<out DirectionalBlock> = CODEC
 
     override fun createBlockStateDefinition(builder: StateDefinition.Builder<Block, BlockState>) {
         super.createBlockStateDefinition(builder)
