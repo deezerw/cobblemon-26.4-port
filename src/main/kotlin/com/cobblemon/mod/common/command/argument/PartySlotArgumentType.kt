@@ -47,7 +47,7 @@ class PartySlotArgumentType : ArgumentType<Int> {
         private val EXAMPLES = (MIN..MAX).map { it.toString() }
         private val INVALID_SLOT = DynamicCommandExceptionType { slot -> commandLang("general.invalid-party-slot", slot).red() }
 
-        fun partySlot() = PartySlotArgumentType()
+        fun partySlot() = BrigadierArgumentBridge(PartySlotArgumentType()).toBrigadier()
 
         fun <S> getPokemon(context: CommandContext<S>, name: String): Pokemon {
             val slot = context.getArgument(name, Int::class.java)

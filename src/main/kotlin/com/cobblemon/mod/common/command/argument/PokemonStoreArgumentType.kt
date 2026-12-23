@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import net.minecraft.commands.arguments.SerializableArgument
 import com.cobblemon.mod.common.pokemon.Pokemon
 import com.cobblemon.mod.common.util.party
 import com.cobblemon.mod.common.util.pc
@@ -18,8 +19,11 @@ import net.minecraft.server.level.ServerPlayer
 import net.minecraft.util.StringRepresentable
 
 class PokemonStoreArgumentType : StringRepresentableArgument<StoreType>(StoreType.CODEC, StoreType::values) {
+    @Suppress("UNCHECKED_CAST")
+    override fun type() = CobblemonArgumentTypes.typeFor(PokemonStoreArgumentType::class) as SerializableArgument.Type<out StringRepresentableArgument<StoreType>>
+
     companion object {
-        fun pokemonStore() = PokemonStoreArgumentType()
+        fun pokemonStore() = PokemonStoreArgumentType().toBrigadier()
         fun pokemonStoreFrom(context: CommandContext<CommandSourceStack>, id: String): StoreType = context.getArgument(id, StoreType::class.java)
     }
 }

@@ -39,10 +39,11 @@ class ModelPartArgumentType(): ArgumentType<String> {
     }
 
     companion object {
-        fun modelPart() = ModelPartArgumentType()
+        fun modelPart() = BrigadierArgumentBridge(ModelPartArgumentType()).toBrigadier()
 
         fun <S: Any> getModel(context: CommandContext<S> ): PosableModel? {
-            if (context.source is SharedSuggestionProvider) {
+            // shortcut: 1.21.1 tested for the client suggestion source, which 26.x no longer has; a non-server source means client suggestions.
+            if (context.source !is net.minecraft.commands.CommandSourceStack) {
                 val targetEntity = (Minecraft.getInstance().hitResult as? EntityHitResult)
                     ?.takeIf { it.type == Type.ENTITY }
                     ?.entity

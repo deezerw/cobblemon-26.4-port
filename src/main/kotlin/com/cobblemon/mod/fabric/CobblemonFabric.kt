@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.fabric
 
+import com.cobblemon.mod.common.command.argument.CobblemonArgumentTypes
+import net.minecraft.commands.arguments.SerializableArgument
 import net.minecraft.core.HolderGetter
 import net.fabricmc.fabric.api.`object`.builder.v1.entity.FabricEntityDataRegistry
 import net.fabricmc.fabric.api.recipe.v1.sync.RecipeSynchronization
@@ -46,7 +48,6 @@ import com.mojang.brigadier.arguments.ArgumentType
 import net.fabricmc.api.EnvType
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications
 import net.fabricmc.fabric.api.biome.v1.BiomeSelectionContext
-import net.fabricmc.fabric.api.command.v2.ArgumentTypeRegistry
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback
 import net.fabricmc.fabric.api.entity.event.v1.EntitySleepEvents
 import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents
@@ -339,8 +340,8 @@ object CobblemonFabric : CobblemonImplementation {
         BiomeModifications.addFeature(predicate, step, feature)
     }
 
-    override fun <A : ArgumentType<*>, T : ArgumentTypeInfo.Template<A>> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ArgumentTypeInfo<A, T>) {
-        ArgumentTypeRegistry.registerArgumentType(identifier, argumentClass.java, serializer)
+    override fun registerCommandArgument(identifier: Identifier, argumentClass: KClass<*>, factory: () -> Any) {
+        Registry.register(SerializableArgument.BrigadierWrapper.COMMAND_ARGUMENT_TYPE, identifier, CobblemonArgumentTypes.createType(argumentClass, factory))
     }
 
     override fun registerBooleanGameRule(name: String, category: GameRuleCategory, defaultValue: Boolean): GameRule<Boolean> =

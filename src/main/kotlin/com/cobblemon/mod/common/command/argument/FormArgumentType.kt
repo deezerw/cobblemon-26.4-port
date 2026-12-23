@@ -68,6 +68,6 @@ class FormArgumentType : ArgumentType<FormData> {
     }
 
     companion object {
-        fun form() = FormArgumentType()
+        fun form() = BrigadierArgumentBridge(FormArgumentType()).toBrigadier()
     }
 }

@@ -37,7 +37,7 @@ class TransformTypeArgumentType: ArgumentType<TransformTypeArgumentType.Companio
             SCALE
         }
 
-        fun transformType() = TransformTypeArgumentType()
+        fun transformType() = BrigadierArgumentBridge(TransformTypeArgumentType()).toBrigadier()
 
         fun getTransform(context: CommandContext<CommandSourceStack>, name: String): TransformType {
             return context.getArgument(name, TransformType::class.java )

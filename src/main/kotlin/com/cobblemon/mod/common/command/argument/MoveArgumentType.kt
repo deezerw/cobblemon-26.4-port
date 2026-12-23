@@ -39,7 +39,7 @@ class MoveArgumentType: ArgumentType<MoveTemplate> {
         val EXAMPLES: List<String> = listOf("tackle")
         val INVALID_MOVE: MutableComponent = Component.translatable("cobblemon.command.pokespawn.invalid-move")
 
-        fun move() = MoveArgumentType()
+        fun move() = BrigadierArgumentBridge(MoveArgumentType()).toBrigadier()
 
         fun <S> getMove(context: CommandContext<S>, name: String): MoveTemplate {
             return context.getArgument(name, MoveTemplate::class.java)

@@ -27,7 +27,7 @@ class PokemonPropertiesArgumentType: ArgumentType<PokemonProperties> {
         val EXAMPLES: List<String> = listOf("eevee")
         private val ASSIGNER = "="
 
-        fun properties() = PokemonPropertiesArgumentType()
+        fun properties() = BrigadierArgumentBridge(PokemonPropertiesArgumentType()).toBrigadier()
 
         fun <S> getPokemonProperties(context: CommandContext<S>, name: String): PokemonProperties {
             // Functions are parsed while data loads, before species are registered, so parse again when the command runs.

@@ -28,7 +28,7 @@ class DialogueArgumentType : ArgumentType<Identifier> {
         val EXAMPLES: List<String> = listOf("cobblemon:example")
         val INVALID_DIALOGUE = "cobblemon.command.dialogue.invalid-dialogue".asTranslated()
 
-        fun dialogue() = DialogueArgumentType()
+        fun dialogue() = BrigadierArgumentBridge(DialogueArgumentType()).toBrigadier()
 
         fun <S> getDialogue(context: CommandContext<S>, name: String): Identifier {
             return context.getArgument(name, Identifier::class.java)

@@ -46,7 +46,7 @@ class MarkArgumentType: ArgumentType<Mark> {
         val EXAMPLES: List<String> = listOf("cobblemon:ribbon_event")
         val INVALID_MARK: MutableComponent = Component.translatable("cobblemon.command.mark.invalid")
 
-        fun mark() = MarkArgumentType()
+        fun mark() = BrigadierArgumentBridge(MarkArgumentType()).toBrigadier()
 
         fun <S> getMark(context: CommandContext<S>, name: String): Mark {
             return context.getArgument(name, Mark::class.java)

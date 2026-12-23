@@ -27,7 +27,7 @@ class NPCClassArgumentType : ArgumentType<NPCClass> {
         val EXAMPLES: List<String> = listOf("cobblemon:example")
         val INVALID_NPC_CLASS = commandLang("error.nonpc")
 
-        fun npcClass() = NPCClassArgumentType()
+        fun npcClass() = BrigadierArgumentBridge(NPCClassArgumentType()).toBrigadier()
 
         fun <S> getNPCClass(context: CommandContext<S>, name: String): NPCClass {
             return context.getArgument(name, NPCClass::class.java)

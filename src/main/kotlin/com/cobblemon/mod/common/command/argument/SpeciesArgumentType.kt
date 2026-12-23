@@ -29,7 +29,7 @@ class SpeciesArgumentType : ArgumentType<Species> {
         val EXAMPLES: List<String> = listOf("eevee")
         val INVALID_POKEMON = Component.translatable("cobblemon.command.pokespawn.invalid-pokemon")
 
-        fun species() = SpeciesArgumentType()
+        fun species() = BrigadierArgumentBridge(SpeciesArgumentType()).toBrigadier()
 
         fun <S> getPokemon(context: CommandContext<S>, name: String): Species {
             return context.getArgument(name, Species::class.java)

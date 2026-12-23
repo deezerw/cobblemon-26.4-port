@@ -8,67 +8,6 @@ Fabric Loom: 1.19.7
 > Task :generateBuildDetails UP-TO-DATE
 > Task :compileKotlin
 w: The argument '-Xjvm-default' is deprecated since Kotlin 2.2.0. It will be removed in one of the future releases. Use `-jvm-default` instead.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:139:31 Unresolved reference 'synchronization'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:598:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:598:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:598:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:598:111 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:599:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:599:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:599:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:599:132 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:600:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:600:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:600:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:600:120 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:601:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:601:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:601:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:601:105 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:602:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:602:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:602:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:602:116 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:603:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:603:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:603:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:603:122 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:604:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:604:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:604:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:604:113 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:605:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:605:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:605:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:605:105 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:606:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:606:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:606:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:606:103 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:607:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:607:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:607:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:607:114 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:608:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:608:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:608:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:608:130 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:609:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:609:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:609:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:609:105 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:610:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:610:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:610:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:610:124 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:611:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:611:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:611:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:611:116 Unresolved reference 'SingletonArgumentInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:612:29 Cannot infer type for type parameter 'A'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:612:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:612:29 Inapplicable candidate(s): fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:612:101 Unresolved reference 'SingletonArgumentInfo'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'canOpenByWindCharge'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'canButtonBeActivatedByArrows'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70:35 No value passed for parameter 'pressurePlateSensitivity'.
@@ -104,9 +43,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/C
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:1311:81 Argument type mismatch: actual type is 'Float', but 'Optional<AmbientLeavesBlockSoundPlayer>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonCallbacks.kt:62:44 Argument type mismatch: actual type is 'Predicate<Identifier>', but 'ResourceManager.Selector' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonCallbacks.kt:63:50 Argument type mismatch: actual type is 'Predicate<Identifier>', but 'ResourceManager.Selector' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:15:31 Unresolved reference 'synchronization'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:148:35 Unresolved reference 'ArgumentTypeInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonImplementation.kt:148:151 Unresolved reference 'ArgumentTypeInfo'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:65:33 Unresolved reference 'SignItem'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:292:30 Cannot infer type for type parameter 'E'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:292:56 Unresolved reference 'SignItem'.
@@ -659,11 +595,7 @@ fun drop(all: Boolean): Unit:
   Too many arguments for 'fun drop(all: Boolean): Unit'.
   Argument type mismatch: actual type is 'ItemStack', but 'Boolean' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/command/HeldItemCommand.kt:37:60 Too many arguments for 'static fun item(): ArgumentType<ItemInput>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/command/TestStoreCommand.kt:35:19 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/command/TestStoreCommand.kt:35:35 Argument type mismatch: actual type is 'PokemonStoreArgumentType', but 'ArgumentType<uninferred T (of fun <T : Any> argument)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/command/argument/ModelPartArgumentType.kt:45:35 Unresolved reference 'SharedSuggestionProvider'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/command/argument/PokemonStoreArgumentType.kt:20:1 Class 'PokemonStoreArgumentType' is not abstract and does not implement abstract base class member:
-fun type(): SerializableArgument.Type<out StringRepresentableArgument<T>>
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/command/argument/ModelPartArgumentType.kt:45:58 Unresolved reference 'SharedSuggestionProvider'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/datafixer/CobblemonSchemas.kt:64:36 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of fun <T> wrapCodec)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/datafixer/CobblemonSchemas.kt:64:77 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of fun <T> wrapCodec)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/datafixer/CobblemonSchemas.kt:122:75 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'R (of class CobblemonDataFixerCodec<R>)'.
@@ -1045,22 +977,15 @@ fun processBlock(level: LevelReader, targetPosition: BlockPos, referencePos: Blo
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:59:22 No value passed for parameter 'random'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:59:51 Argument type mismatch: actual type is 'RandomSource', but 'BlockPos' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:72:5 'getType' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:18:27 No type arguments expected for 'interface Feature : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:20:52 Unresolved reference 'world'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:21:41 Unresolved reference 'CompostableRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:49:43 Unresolved reference 'ArgumentTypeRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:62:41 Unresolved reference 'StrippableBlockRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:65:31 Unresolved reference 'synchronization'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:90:1 Object 'CobblemonFabric' is not abstract and does not implement abstract member:
-fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:285:50 Unresolved reference 'StrippableBlockRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:301:58 Unresolved reference 'PoiHelper'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:342:5 'registerCommandArgument' overrides nothing. Potential signatures for overriding:
-fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ??? (Unresolved qualified name: ArgumentTypeInfo)): Unit
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:342:44 Unresolved reference 'ArgumentTypeInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:342:160 Unresolved reference 'ArgumentTypeInfo'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:343:9 Unresolved reference 'ArgumentTypeRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:357:22 None of the following candidates is applicable:
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:18:36 No type arguments expected for 'interface Feature : Any'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:22:52 Unresolved reference 'world'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:23:41 Unresolved reference 'CompostableRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:63:41 Unresolved reference 'StrippableBlockRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:66:31 Unresolved reference 'synchronization'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:286:50 Unresolved reference 'StrippableBlockRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:302:58 Unresolved reference 'PoiHelper'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:344:65 Unresolved reference 'COMMAND_ARGUMENT_TYPE'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:358:22 None of the following candidates is applicable:
 
 static fun <T : Any> register(registry: Registry<in T>, name: String, value: T): T:
   Argument type mismatch: actual type is 'Identifier', but 'String' was expected.
@@ -1083,7 +1008,7 @@ static fun <V : Any, T : V> register(registry: Registry<V>, key: ResourceKey<V>,
 static fun <V : Any, T : V> register(registry: WritableRegistry<V>, key: ResourceKey<V>, value: T): T:
   Argument type mismatch: actual type is 'Registry<Codec<out EntitySubPredicate>>', but 'WritableRegistry<uninferred V (of fun <V : Any, T : V> register)>' was expected.
   Argument type mismatch: actual type is 'Identifier', but 'ResourceKey<uninferred V (of fun <V : Any, T : V> register)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:375:9 Unresolved reference 'CompostableRegistry'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:376:9 Unresolved reference 'CompostableRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:51:52 Unresolved reference 'BlockEntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:52:52 Unresolved reference 'EntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:137:67 Cannot access 'field mainCamera: Camera': it is private in 'net.minecraft.client.renderer.GameRenderer'.
@@ -1194,10 +1119,10 @@ FAILURE: Build failed with an exception.
 * What went wrong:
 Execution failed for task ':compileKotlin' (registered by plugin 'org.jetbrains.kotlin.jvm').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: UNRESOLVED_IMPORT
+   > Kotlin compiler: NO_VALUE_FOR_PARAMETER
        Kotlin compiler error
-         Unresolved reference 'synchronization'.
-         Location: /home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/Cobblemon.kt:139
+         No value passed for parameter 'canOpenByWindCharge'.
+         Location: /home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonBlocks.kt:70
 
 * Try:
 > Run with --stacktrace option to get the stack trace.
@@ -1211,6 +1136,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 51s
+BUILD FAILED in 52s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1

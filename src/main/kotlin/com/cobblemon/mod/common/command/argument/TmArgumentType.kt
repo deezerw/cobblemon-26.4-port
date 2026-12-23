@@ -50,7 +50,7 @@ class TmArgumentType : ArgumentType<TechnicalMachine> {
     companion object {
         val INVALID_TM: MutableComponent = commandLang("technicalmachine.invalid-tm")
 
-        fun tm() = TmArgumentType()
+        fun tm() = BrigadierArgumentBridge(TmArgumentType()).toBrigadier()
 
         fun <S> getTm(context: CommandContext<S>, name: String): TechnicalMachine {
             return context.getArgument(name, TechnicalMachine::class.java)

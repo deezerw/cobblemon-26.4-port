@@ -12,7 +12,6 @@ import net.minecraft.core.HolderGetter
 import com.cobblemon.mod.common.api.net.NetworkPacket
 import com.mojang.brigadier.arguments.ArgumentType
 import kotlin.reflect.KClass
-import net.minecraft.commands.synchronization.ArgumentTypeInfo
 import net.minecraft.core.HolderLookup
 import net.minecraft.resources.ResourceKey
 import net.minecraft.resources.Identifier
@@ -145,7 +144,7 @@ interface CobblemonImplementation {
      * @param argumentClass
      * @param serializer
      */
-    fun <A : ArgumentType<*>, T : ArgumentTypeInfo.Template<A>> registerCommandArgument(identifier: Identifier, argumentClass: KClass<A>, serializer: ArgumentTypeInfo<A, T>)
+    fun registerCommandArgument(identifier: Identifier, argumentClass: KClass<*>, factory: () -> Any)
 
     /**
      * Registers a boolean game rule in the Cobblemon namespace.

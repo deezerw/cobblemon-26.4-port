@@ -25,7 +25,7 @@ class SpawnBucketArgumentType: ArgumentType<String> {
         val EXAMPLES: List<String> = listOf(Cobblemon.bestSpawner.config.worldBuckets.keys.first())
         val INVALID_BUCKET = lang("command.checkspawns.invalid-bucket")
 
-        fun spawnBucket() = SpawnBucketArgumentType()
+        fun spawnBucket() = BrigadierArgumentBridge(SpawnBucketArgumentType()).toBrigadier()
 
         fun <S> getSpawnBucket(context: CommandContext<S>, name: String): String {
             return context.getArgument(name, String::class.java)

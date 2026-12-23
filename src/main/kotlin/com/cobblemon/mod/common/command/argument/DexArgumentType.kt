@@ -40,7 +40,7 @@ class DexArgumentType : ArgumentType<PokedexDef> {
     }
 
     companion object {
-        fun dex() = DexArgumentType()
+        fun dex() = BrigadierArgumentBridge(DexArgumentType()).toBrigadier()
     }
 
 }

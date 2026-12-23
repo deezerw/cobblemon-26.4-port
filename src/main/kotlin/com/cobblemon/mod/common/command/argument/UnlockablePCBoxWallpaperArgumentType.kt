@@ -28,7 +28,7 @@ class UnlockablePCBoxWallpaperArgumentType : ArgumentType<Identifier> {
         val EXAMPLES: List<String> = listOf("cobblemon:charcadet")
         val INVALID_WALLPAPER = "cobblemon.command.unlockablepcboxwallpaper.invalid-wallpaper".asTranslated()
 
-        fun wallpaper() = UnlockablePCBoxWallpaperArgumentType()
+        fun wallpaper() = BrigadierArgumentBridge(UnlockablePCBoxWallpaperArgumentType()).toBrigadier()
 
         fun <S> getUnlockablePCBoxWallpaper(context: CommandContext<S>, name: String): Identifier {
             return context.getArgument(name, Identifier::class.java)
