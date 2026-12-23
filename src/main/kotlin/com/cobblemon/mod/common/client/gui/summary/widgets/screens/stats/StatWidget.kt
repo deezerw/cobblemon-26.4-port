@@ -240,7 +240,7 @@ class StatWidget(
     override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
         extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
+    open fun extractWidgetRenderState(context: GuiGraphicsExtractor, pMouseX: Int, pMouseY: Int, pPartialTicks: Float) {
         val renderOtherStats = statOptions.get(statTabIndex) == OTHER
         val renderPentagonStats = statOptions.get(statTabIndex) == RIDE
         val matrices = context.pose()

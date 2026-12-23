@@ -241,8 +241,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/CobblemonConfigScreen.kt:115:37 Argument type mismatch: actual type is 'Screen?', but 'Screen' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/CobblemonConfigVariableList.kt:85:37 Unresolved reference 'IS_RUNNING_IN_IDE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigButtonVariable.kt:46:5 'extractContent' in 'CobblemonConfigVariable' is final and cannot be overridden.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:59:5 'extractContent' in 'CobblemonConfigVariable' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:40 Unresolved reference 'color' on receiver of type 'ChatFormatting'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:47 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/config/variable/CobblemonConfigEditBoxVariable.kt:110:47 Cannot infer type for type parameter 'R'. Specify it explicitly.
@@ -268,22 +266,14 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:238:9 Unresolved reference 'addRenderableOnly'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:242:9 Unresolved reference 'addRenderableOnly'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/DialogueScreen.kt:243:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueBox.kt:138:5 'extractWidgetRenderState' in 'DialogueBox' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:25:18 Unresolved reference 'glfw'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:105:64 Unresolved reference 'GLFW'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/dialogue/widgets/DialogueTextInputWidget.kt:105:98 Unresolved reference 'GLFW'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/npc/NPCEditorScreen.kt:52:9 Unresolved reference 'addRenderableOnly'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/GrabbedStorageSlot.kt:27:5 'extractContents' in 'StorageSlot' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:90:58 Function invocation 'isHoveredOrFocused()' expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:176:13 Function invocation 'isHoveredOrFocused()' expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/StorageSlot.kt:228:5 'isHoveredOrFocused' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pc/WallpapersScrollingWidget.kt:67:5 'extractWidgetRenderState' in 'WallpapersScrollingWidget' is final and cannot be overridden.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/DropsScrollingWidget.kt:91:5 'extractWidgetRenderState' in 'DropsScrollingWidget' is final and cannot be overridden.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokedex/widgets/InfoTextScrollWidget.kt:51:5 'extractWidgetRenderState' in 'InfoTextScrollWidget' is final and cannot be overridden.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/pokenav/PokeNavFillerButton.kt:33:5 'extractContents' in 'PokeNavImageButton' is final and cannot be overridden.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/EvolutionSelectScreen.kt:70:5 'extractWidgetRenderState' in 'EvolutionSelectScreen' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/summary/widgets/screens/stats/StatWidget.kt:39:34 Unresolved reference 'Tesselator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/MovesScrollingWidget.kt:88:5 'extractWidgetRenderState' in 'MovesScrollingWidget' is final and cannot be overridden.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:460:17 'val' cannot be reassigned.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:474:17 'val' cannot be reassigned.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TMMachineScreen.kt:1284:5 'extractLabels' overrides nothing. Potential signatures for overriding:

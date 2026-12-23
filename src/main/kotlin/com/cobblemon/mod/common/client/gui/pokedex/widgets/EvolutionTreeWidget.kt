@@ -124,7 +124,7 @@ class EvolutionTreeWidget(
     override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
         extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractWidgetRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
+    open fun extractWidgetRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
         drawScaledText(
             context = guiGraphics,
             font = CobblemonResources.DEFAULT_LARGE,

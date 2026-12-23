@@ -52,7 +52,7 @@ class MoveSlotButton(
     override fun extractContents(graphics: GuiGraphicsExtractor) =
         extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, pPartialTicks: Float) {
+    open fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, pPartialTicks: Float) {
         move?.let {
             isHovered = isMouseOver(mouseX.toDouble(), mouseY.toDouble()) && enabled
             val rgb = it.elementalType.hue.toRGB()

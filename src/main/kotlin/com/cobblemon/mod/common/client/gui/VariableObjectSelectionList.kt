@@ -73,7 +73,7 @@ open class VariableObjectSelectionList(x: Int, y: Int, width: Int, height: Int):
     override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
         extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractWidgetRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
+    open fun extractWidgetRenderState(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {
         var stackHeight = -scrollAmount.toInt()
         guiGraphics.enableScissor(x, y, x + width, y + height)
         children.forEachIndexed { index, entry ->

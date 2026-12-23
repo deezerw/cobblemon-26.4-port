@@ -65,7 +65,7 @@ class MarkingsWidget(
     override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
         extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
+    open fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         children.forEach { (it as MarkingButton).renderButton(context, mouseX, mouseY, partialTicks) }
     }
 }

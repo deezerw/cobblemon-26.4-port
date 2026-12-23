@@ -33,7 +33,7 @@ class BoxNameWidget(
     override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
         extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    open fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         val label = getBox().name?: defaultBoxLabel()
         val input = applyTextCursor(value, label).bold()
         val textWidth = Minecraft.getInstance().font.width((if (isFocused) value.text() else label).bold().font(CobblemonResources.DEFAULT_LARGE))

@@ -56,7 +56,7 @@ class MarkingButton(
     override fun extractContents(graphics: GuiGraphicsExtractor) =
         extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
+    open fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         extractDefaultSprite(context)
         extractDefaultLabel(context.textRendererForWidget(this, GuiGraphicsExtractor.HoveredTextEffects.NONE))
     }

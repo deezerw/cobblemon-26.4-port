@@ -40,7 +40,7 @@ class ArrowButton(
     override fun extractContents(graphics: GuiGraphicsExtractor) =
         extractContents(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    open fun extractContents(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         isHovered = mouseX >= x && mouseY >= y && mouseX < x + width && mouseY < y + height
         if (isHovered) {
             blitk(

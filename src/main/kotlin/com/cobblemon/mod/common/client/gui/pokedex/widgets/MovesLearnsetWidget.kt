@@ -212,7 +212,7 @@ class MovesLearnsetWidget(val pX: Int, val pY: Int) : SoundlessWidget(
     override fun extractWidgetRenderState(graphics: GuiGraphicsExtractor) =
         extractWidgetRenderState(graphics, graphics.mouseX(), graphics.mouseY(), graphics.partialTicks())
 
-    fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
+    open fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         val matrices = context.pose()
 
         blitk(
@@ -815,7 +815,7 @@ class MovesLearnsetWidget(val pX: Int, val pY: Int) : SoundlessWidget(
             override fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean) =
             extractContent(graphics, graphics.mouseX(), graphics.mouseY(), hovered, graphics.partialTicks())
 
-        fun extractContent(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, hovered: Boolean, tickDelta: Float) {
+        open fun extractContent(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, hovered: Boolean, tickDelta: Float) {
                 // Entry geometry is no longer passed in (1.21.9); these match the old arguments.
                 val y = getContentY()
                 val x = getX()
@@ -983,7 +983,7 @@ class MovesLearnsetWidget(val pX: Int, val pY: Int) : SoundlessWidget(
             override fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean) =
             extractContent(graphics, graphics.mouseX(), graphics.mouseY(), hovered, graphics.partialTicks())
 
-        fun extractContent(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, hovered: Boolean, tickDelta: Float) {
+        open fun extractContent(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, hovered: Boolean, tickDelta: Float) {
                 // Entry geometry is no longer passed in (1.21.9); these match the old arguments.
                 val y = getContentY()
                 val x = getX()

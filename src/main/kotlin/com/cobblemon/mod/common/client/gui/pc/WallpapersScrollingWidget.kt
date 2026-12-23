@@ -113,7 +113,7 @@ class WallpapersScrollingWidget(
         override fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean) =
             extractContent(graphics, graphics.mouseX(), graphics.mouseY(), hovered, graphics.partialTicks())
 
-        fun extractContent(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, hovering: Boolean, partialTick: Float) {
+        open fun extractContent(guiGraphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, hovering: Boolean, partialTick: Float) {
             // Entry geometry is no longer passed in (1.21.9); these match the old arguments.
             val top = getContentY()
             val left = getX()
