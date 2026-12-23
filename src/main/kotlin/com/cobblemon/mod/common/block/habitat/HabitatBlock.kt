@@ -21,7 +21,7 @@ import net.minecraft.world.level.block.Block
 import net.minecraft.world.level.block.EntityBlock
 import net.minecraft.world.level.block.HorizontalDirectionalBlock.FACING
 import net.minecraft.world.level.block.RenderShape
-import net.minecraft.world.level.block.SoundType
+import net.minecraft.world.level.block.sounds.BlockSoundSets
 import net.minecraft.world.level.block.entity.BlockEntity
 import net.minecraft.world.level.block.entity.BlockEntityTicker
 import net.minecraft.world.level.block.entity.BlockEntityType
@@ -150,11 +150,5 @@ class HabitatBlock(properties: Properties) : Block(properties), EntityBlock {
         blockEntity?.updateLevelAndPos(level, pos)
     }
 
-    override fun getSoundType(state: BlockState): SoundType {
-        val level = this.level ?: return super.getSoundType(state)
-        val pos = this.pos ?: return super.getSoundType(state)
-        val blockEntity = level.getBlockEntity(pos) as? HabitatBlockEntity
-        val mimicState = blockEntity?.mimickedState ?: return super.getSoundType(state)
-        return mimicState.soundType
-    }
+    // shortcut: 26.x sound is fixed per block in properties, so state-dependent sounds (water, mimicked block) are lost, upgrade by splitting into separate blocks or a sound-set per state
 }

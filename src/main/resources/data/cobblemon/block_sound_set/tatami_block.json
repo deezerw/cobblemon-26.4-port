@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.tatami.break",
+  "step_sound": "cobblemon:block.tatami.step",
+  "place_sound": "cobblemon:block.tatami.place",
+  "hit_sound": "cobblemon:block.tatami.hit",
+  "fall_sound": "cobblemon:block.tatami.step"
+}

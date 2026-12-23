@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.medicinal_leek.break",
+  "step_sound": "minecraft:block.grass.step",
+  "place_sound": "cobblemon:block.medicinal_leek.plant",
+  "hit_sound": "minecraft:block.grass.hit",
+  "fall_sound": "minecraft:block.grass.fall"
+}

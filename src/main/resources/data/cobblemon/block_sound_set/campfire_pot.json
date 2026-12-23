@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.campfire_pot.break",
+  "step_sound": "cobblemon:block.campfire_pot.step",
+  "place_sound": "cobblemon:block.campfire_pot.place",
+  "hit_sound": "cobblemon:block.campfire_pot.hit",
+  "fall_sound": "cobblemon:block.campfire_pot.step"
+}

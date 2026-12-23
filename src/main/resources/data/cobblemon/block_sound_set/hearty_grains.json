@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.hearty_grains.break",
+  "step_sound": "cobblemon:block.hearty_grain_bale.step",
+  "place_sound": "cobblemon:block.hearty_grains.place",
+  "hit_sound": "cobblemon:block.hearty_grain_bale.hit",
+  "fall_sound": "cobblemon:block.hearty_grain_bale.step"
+}

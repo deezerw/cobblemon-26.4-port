@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.display_case.break",
+  "step_sound": "cobblemon:block.display_case.step",
+  "place_sound": "cobblemon:block.display_case.place",
+  "hit_sound": "cobblemon:block.display_case.hit",
+  "fall_sound": "cobblemon:block.display_case.step"
+}

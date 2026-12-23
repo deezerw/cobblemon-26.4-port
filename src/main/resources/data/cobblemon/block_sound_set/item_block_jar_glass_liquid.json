@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.item_block.jar_glass_liquid.break",
+  "step_sound": "cobblemon:block.item_block.jar_glass_liquid.step",
+  "place_sound": "cobblemon:block.item_block.jar_glass_liquid.place",
+  "hit_sound": "cobblemon:block.item_block.jar_glass_liquid.step",
+  "fall_sound": "cobblemon:block.item_block.jar_glass_liquid.step"
+}

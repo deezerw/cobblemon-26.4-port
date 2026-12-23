@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.gilded_chest.break",
+  "step_sound": "cobblemon:block.gilded_chest.step",
+  "place_sound": "cobblemon:block.gilded_chest.place",
+  "hit_sound": "cobblemon:block.gilded_chest.hit",
+  "fall_sound": "cobblemon:block.gilded_chest.step"
+}

@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.relic_coin_pouch.break",
+  "step_sound": "cobblemon:block.relic_coin_sack.step",
+  "place_sound": "cobblemon:block.relic_coin_pouch.place",
+  "hit_sound": "cobblemon:block.relic_coin_sack.hit",
+  "fall_sound": "cobblemon:block.relic_coin_sack.step"
+}

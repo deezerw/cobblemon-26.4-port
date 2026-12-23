@@ -16,7 +16,7 @@ import net.minecraft.core.registries.Registries
 import net.minecraft.resources.ResourceKey
 import net.minecraft.sounds.SoundEvent
 import net.minecraft.sounds.SoundEvents
-import net.minecraft.world.level.block.SoundType
+import net.minecraft.world.level.block.sounds.BlockSoundSets
 
 object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Registry<SoundEvent>>, SoundEvent>() {
 
@@ -335,21 +335,9 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     val GILDED_CHEST_PLACE = this.create("block.gilded_chest.place")
 
     @JvmField
-    val RELIC_COIN_SACK_SOUNDS = SoundType(1f, 1.1f,
-        RELIC_COIN_SACK_BREAK,
-        RELIC_COIN_SACK_STEP,
-        RELIC_COIN_SACK_PLACE,
-        RELIC_COIN_SACK_HIT,
-        RELIC_COIN_SACK_STEP
-    )
+    val RELIC_COIN_SACK_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "relic_coin_sack"))
     @JvmField
-    val RELIC_COIN_POUCH_SOUNDS = SoundType(1f, 1.1f,
-        RELIC_COIN_POUCH_BREAK,
-        RELIC_COIN_SACK_STEP,
-        RELIC_COIN_POUCH_PLACE,
-        RELIC_COIN_SACK_HIT,
-        RELIC_COIN_SACK_STEP
-    )
+    val RELIC_COIN_POUCH_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "relic_coin_pouch"))
 
     @JvmField
     val RIDE_LOOP_LEATHER_MONO = create("ride.loop.leather.mono")
@@ -407,22 +395,10 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     // Note to self or whoever's peeking, block sounds have to be at 1.1f pitch
     // For some reason, the game pitches them down and compensating for it here returns them to normal
     @JvmField
-    val TUMBLESTONE_SOUNDS = SoundType(1f, 1.1f,
-        TUMBLESTONE_BREAK,
-        TUMBLESTONE_STEP,
-        TUMBLESTONE_PLACE,
-        TUMBLESTONE_HIT,
-        TUMBLESTONE_STEP
-    )
+    val TUMBLESTONE_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "tumblestone"))
 
     @JvmField
-    val TUMBLESTONE_BLOCK_SOUNDS = SoundType(1f, 1.1f,
-        TUMBLESTONE_BLOCK_BREAK,
-        TUMBLESTONE_STEP,
-        TUMBLESTONE_PLACE,
-        TUMBLESTONE_HIT,
-        TUMBLESTONE_STEP
-    )
+    val TUMBLESTONE_BLOCK_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "tumblestone_block"))
 
     @JvmField
     val TYPE_GEM_BLOCK_BREAK = this.create("block.type_gem_block.break")
@@ -436,148 +412,52 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     val TYPE_GEM_BLOCK_STEP = this.create("block.type_gem_block.step")
 
     @JvmField
-    val TYPE_GEM_CLUSTER_SOUNDS = SoundType(1f, 1.1f,
-        TYPE_GEM_CLUSTER_BREAK,
-        TYPE_GEM_BLOCK_STEP,
-        TYPE_GEM_BLOCK_PLACE,
-        TYPE_GEM_BLOCK_HIT,
-        TYPE_GEM_BLOCK_STEP
-    )
+    val TYPE_GEM_CLUSTER_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "type_gem_cluster"))
 
     @JvmField
-    val TYPE_GEM_BLOCK_SOUNDS = SoundType(1f, 1.1f,
-        TYPE_GEM_BLOCK_BREAK,
-        TYPE_GEM_BLOCK_STEP,
-        TYPE_GEM_BLOCK_PLACE,
-        TYPE_GEM_BLOCK_HIT,
-        TYPE_GEM_BLOCK_STEP
-    )
+    val TYPE_GEM_BLOCK_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "type_gem_block"))
 
     @JvmField
-    val EVOLUTION_STONE_BLOCK_SOUNDS = SoundType(1f, 1.1f,
-        EVOLUTION_STONE_BLOCK_BREAK,
-        EVOLUTION_STONE_BLOCK_STEP,
-        EVOLUTION_STONE_BLOCK_PLACE,
-        EVOLUTION_STONE_BLOCK_HIT,
-        EVOLUTION_STONE_BLOCK_STEP
-    )
+    val EVOLUTION_STONE_BLOCK_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "evolution_stone_block"))
 
     @JvmField
-    val TATAMI_BLOCK_SOUNDS = SoundType(1f, 1.1f,
-        TATAMI_BLOCK_BREAK,
-        TATAMI_BLOCK_STEP,
-        TATAMI_BLOCK_PLACE,
-        TATAMI_BLOCK_HIT,
-        TATAMI_BLOCK_STEP
-    )
+    val TATAMI_BLOCK_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "tatami_block"))
 
     @JvmField
-    val TATAMI_MAT_SOUNDS = SoundType(1f, 1.1f,
-        TATAMI_MAT_BREAK,
-        TATAMI_BLOCK_STEP,
-        TATAMI_MAT_PLACE,
-        TATAMI_BLOCK_HIT,
-        TATAMI_BLOCK_STEP
-    )
+    val TATAMI_MAT_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "tatami_mat"))
 
     @JvmField
-    val BERRY_BUSH_SOUNDS = SoundType(0.8f, 1.1f,
-        BERRY_BUSH_BREAK,
-        SoundEvents.GRASS_STEP,
-        BERRY_BUSH_PLACE,
-        SoundEvents.GRASS_HIT,
-        SoundEvents.GRASS_STEP
-    )
+    val BERRY_BUSH_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "berry_bush"))
 
     @JvmField
-    val BIG_ROOT_SOUNDS = SoundType(0.8f, 1.1f,
-        BIG_ROOT_BREAK,
-        SoundEvents.ROOTS_STEP,
-        ENERGY_ROOT_PLACE,
-        SoundEvents.ROOTS_HIT,
-        SoundEvents.ROOTS_FALL
-    )
+    val BIG_ROOT_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "big_root"))
 
     @JvmField
-    val ENERGY_ROOT_SOUNDS = SoundType(0.8f, 1.1f,
-        BIG_ROOT_BREAK,
-        SoundEvents.ROOTS_STEP,
-        ENERGY_ROOT_PLACE,
-        SoundEvents.ROOTS_HIT,
-        SoundEvents.ROOTS_FALL
-    )
+    val ENERGY_ROOT_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "energy_root"))
 
     @JvmField
-    val MEDICINAL_LEEK_SOUNDS = SoundType(1f, 1.1f,
-        MEDICINAL_LEEK_BREAK,
-        SoundEvents.GRASS_STEP,
-        MEDICINAL_LEEK_PLACE,
-        SoundEvents.GRASS_HIT,
-        SoundEvents.GRASS_FALL
-    )
+    val MEDICINAL_LEEK_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "medicinal_leek"))
 
     @JvmField
-    val VIVICHOKE_SOUNDS = SoundType(0.6f, 1.1f,
-        VIVICHOKE_BREAK,
-        SoundEvents.GRASS_STEP,
-        VIVICHOKE_PLACE,
-        SoundEvents.GRASS_HIT,
-        SoundEvents.GRASS_FALL
-    )
+    val VIVICHOKE_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "vivichoke"))
 
     @JvmField
-    val HEARTY_GRAIN_BALE_SOUNDS = SoundType(0.6f, 1.1f,
-        HEARTY_GRAIN_BALE_BREAK,
-        HEARTY_GRAIN_BALE_STEP,
-        HEARTY_GRAIN_BALE_PLACE,
-        HEARTY_GRAIN_BALE_HIT,
-        HEARTY_GRAIN_BALE_STEP
-    )
+    val HEARTY_GRAIN_BALE_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "hearty_grain_bale"))
 
     @JvmField
-    val HEARTY_GRAINS_SOUNDS = SoundType(0.6f, 1.1f,
-        HEARTY_GRAINS_BREAK,
-        HEARTY_GRAIN_BALE_STEP,
-        HEARTY_GRAINS_PLACE,
-        HEARTY_GRAIN_BALE_HIT,
-        HEARTY_GRAIN_BALE_STEP
-    )
+    val HEARTY_GRAINS_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "hearty_grains"))
 
     @JvmField
-    val HEARTY_GRAINS_WATER_SOUNDS = SoundType(0.6f, 1.1f,
-        HEARTY_GRAINS_BREAK_WATER,
-        SoundEvents.GRASS_STEP,
-        HEARTY_GRAINS_PLACE_WATER,
-        SoundEvents.GRASS_HIT,
-        SoundEvents.GRASS_FALL
-    )
+    val HEARTY_GRAINS_WATER_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "hearty_grains_water"))
 
     @JvmField
-    val MINT_SOUNDS = SoundType(0.6f, 1.1f,
-        MINT_BREAK,
-        SoundEvents.GRASS_STEP,
-        MINT_PLACE,
-        SoundEvents.GRASS_HIT,
-        SoundEvents.GRASS_FALL
-    )
+    val MINT_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "mint"))
 
     @JvmField
-    val REVIVAL_HERB_SOUNDS = SoundType(0.6f, 1.1f,
-        REVIVAL_HERB_BREAK,
-        SoundEvents.GRASS_STEP,
-        REVIVAL_HERB_PLACE,
-        SoundEvents.GRASS_HIT,
-        SoundEvents.GRASS_FALL
-    )
+    val REVIVAL_HERB_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "revival_herb"))
 
     @JvmField
-    val GILDED_CHEST_SOUNDS = SoundType(1f, 1.1f,
-        GILDED_CHEST_BREAK,
-        GILDED_CHEST_STEP,
-        GILDED_CHEST_PLACE,
-        GILDED_CHEST_HIT,
-        GILDED_CHEST_STEP
-    )
+    val GILDED_CHEST_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "gilded_chest"))
 
     @JvmField
     val DISPLAY_CASE_ADD_ITEM = this.create("block.display_case.add_item")
@@ -592,13 +472,7 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     @JvmField
     val DISPLAY_CASE_STEP = this.create("block.display_case.step")
     @JvmField
-    val DISPLAY_CASE_SOUNDS = SoundType(1f, 1f,
-        DISPLAY_CASE_BREAK,
-        DISPLAY_CASE_STEP,
-        DISPLAY_CASE_PLACE,
-        DISPLAY_CASE_HIT,
-        DISPLAY_CASE_STEP
-    )
+    val DISPLAY_CASE_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "display_case"))
 
     @JvmField
     val CAMPFIRE_POT_SET = this.create("block.campfire_pot.set")
@@ -626,39 +500,21 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     val CAMPFIRE_POT_STEP = this.create("block.campfire_pot.step")
 
     @JvmField
-    val CAMPFIRE_POT_SOUNDS = SoundType(1f, 1.1f,
-        CAMPFIRE_POT_BREAK,
-        CAMPFIRE_POT_STEP,
-        CAMPFIRE_POT_PLACE,
-        CAMPFIRE_POT_HIT,
-        CAMPFIRE_POT_STEP
-    )
+    val CAMPFIRE_POT_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "campfire_pot"))
 
     @JvmField
     val ITEM_BLOCK_PAPER_SMALL_PLACE = this.create("block.item_block.paper_small.place")
     @JvmField
     val ITEM_BLOCK_PAPER_SMALL_BREAK = this.create("block.item_block.paper_small.break")
     @JvmField
-    val ITEM_BLOCK_PAPER_SMALL_SOUNDS = SoundType(1f, 1.1f,
-        ITEM_BLOCK_PAPER_SMALL_BREAK,
-        SoundEvents.WOOL_STEP,
-        ITEM_BLOCK_PAPER_SMALL_PLACE,
-        SoundEvents.WOOL_HIT,
-        SoundEvents.WOOL_FALL
-    )
+    val ITEM_BLOCK_PAPER_SMALL_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "item_block_paper_small"))
 
     @JvmField
     val ITEM_BLOCK_PAPER_LARGE_PLACE = this.create("block.item_block.paper_large.place")
     @JvmField
     val ITEM_BLOCK_PAPER_LARGE_BREAK = this.create("block.item_block.paper_large.break")
     @JvmField
-    val ITEM_BLOCK_PAPER_LARGE_SOUNDS = SoundType(1f, 1.1f,
-        ITEM_BLOCK_PAPER_LARGE_BREAK,
-        SoundEvents.WOOL_STEP,
-        ITEM_BLOCK_PAPER_LARGE_PLACE,
-        SoundEvents.WOOL_HIT,
-        SoundEvents.WOOL_FALL
-    )
+    val ITEM_BLOCK_PAPER_LARGE_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "item_block_paper_large"))
 
     @JvmField
     val ITEM_BLOCK_POWDER_PLACE = this.create("block.item_block.powder.place")
@@ -667,13 +523,7 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     @JvmField
     val ITEM_BLOCK_POWDER_STEP = this.create("block.item_block.powder.step")
     @JvmField
-    val ITEM_BLOCK_POWDER_SOUNDS = SoundType(1f, 1.1f,
-        ITEM_BLOCK_POWDER_BREAK,
-        ITEM_BLOCK_POWDER_STEP,
-        ITEM_BLOCK_POWDER_PLACE,
-        ITEM_BLOCK_POWDER_STEP,
-        ITEM_BLOCK_POWDER_STEP
-    )
+    val ITEM_BLOCK_POWDER_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "item_block_powder"))
 
     @JvmField
     val ITEM_BLOCK_BOTTLE_LIQUID_PLACE = this.create("block.item_block.bottle_liquid.place")
@@ -682,13 +532,7 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     @JvmField
     val ITEM_BLOCK_BOTTLE_LIQUID_STEP = this.create("block.item_block.bottle_liquid.step")
     @JvmField
-    val ITEM_BLOCK_BOTTLE_LIQUID_SOUNDS = SoundType(1f, 1.1f,
-        ITEM_BLOCK_BOTTLE_LIQUID_BREAK,
-        ITEM_BLOCK_BOTTLE_LIQUID_STEP,
-        ITEM_BLOCK_BOTTLE_LIQUID_PLACE,
-        ITEM_BLOCK_BOTTLE_LIQUID_PLACE,
-        ITEM_BLOCK_BOTTLE_LIQUID_PLACE
-    )
+    val ITEM_BLOCK_BOTTLE_LIQUID_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "item_block_bottle_liquid"))
 
     @JvmField
     val ITEM_BLOCK_BOTTLE_PILLS_PLACE = this.create("block.item_block.bottle_pills.place")
@@ -697,13 +541,7 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     @JvmField
     val ITEM_BLOCK_BOTTLE_PILLS_STEP = this.create("block.item_block.bottle_pills.step")
     @JvmField
-    val ITEM_BLOCK_BOTTLE_PILLS_SOUNDS = SoundType(1f, 1.1f,
-        ITEM_BLOCK_BOTTLE_PILLS_BREAK,
-        ITEM_BLOCK_BOTTLE_PILLS_STEP,
-        ITEM_BLOCK_BOTTLE_PILLS_PLACE,
-        ITEM_BLOCK_BOTTLE_PILLS_PLACE,
-        ITEM_BLOCK_BOTTLE_PILLS_PLACE
-    )
+    val ITEM_BLOCK_BOTTLE_PILLS_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "item_block_bottle_pills"))
 
     @JvmField
     val ITEM_BLOCK_DICE_PLACE = this.create("block.item_block.dice.place")
@@ -712,13 +550,7 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     @JvmField
     val ITEM_BLOCK_DICE_STEP = this.create("block.item_block.dice.step")
     @JvmField
-    val ITEM_BLOCK_DICE_SOUNDS = SoundType(1f, 1.1f,
-        ITEM_BLOCK_DICE_BREAK,
-        ITEM_BLOCK_DICE_STEP,
-        ITEM_BLOCK_DICE_PLACE,
-        ITEM_BLOCK_DICE_STEP,
-        ITEM_BLOCK_DICE_STEP
-    )
+    val ITEM_BLOCK_DICE_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "item_block_dice"))
 
     @JvmField
     val ITEM_BLOCK_METAL_CAN_PLACE = this.create("block.item_block.metal_can.place")
@@ -727,13 +559,7 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     @JvmField
     val ITEM_BLOCK_METAL_CAN_STEP = this.create("block.item_block.metal_can.step")
     @JvmField
-    val ITEM_BLOCK_METAL_CAN_SOUNDS = SoundType(1f, 1.1f,
-        ITEM_BLOCK_METAL_CAN_BREAK,
-        ITEM_BLOCK_METAL_CAN_STEP,
-        ITEM_BLOCK_METAL_CAN_PLACE,
-        ITEM_BLOCK_METAL_CAN_STEP,
-        ITEM_BLOCK_METAL_CAN_STEP
-    )
+    val ITEM_BLOCK_METAL_CAN_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "item_block_metal_can"))
 
     @JvmField
     val ITEM_BLOCK_JAR_GLASS_LIQUID_PLACE = this.create("block.item_block.jar_glass_liquid.place")
@@ -742,13 +568,7 @@ object CobblemonSounds : PlatformRegistry<Registry<SoundEvent>, ResourceKey<Regi
     @JvmField
     val ITEM_BLOCK_JAR_GLASS_LIQUID_STEP = this.create("block.item_block.jar_glass_liquid.step")
     @JvmField
-    val ITEM_BLOCK_JAR_GLASS_LIQUID_SOUNDS = SoundType(1f, 1.1f,
-        ITEM_BLOCK_JAR_GLASS_LIQUID_BREAK,
-        ITEM_BLOCK_JAR_GLASS_LIQUID_STEP,
-        ITEM_BLOCK_JAR_GLASS_LIQUID_PLACE,
-        ITEM_BLOCK_JAR_GLASS_LIQUID_STEP,
-        ITEM_BLOCK_JAR_GLASS_LIQUID_STEP
-    )
+    val ITEM_BLOCK_JAR_GLASS_LIQUID_SOUNDS = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET, net.minecraft.resources.Identifier.fromNamespaceAndPath("cobblemon", "item_block_jar_glass_liquid"))
 
     private fun create(name: String): SoundEvent = this.create(name, SoundEvent.createVariableRangeEvent(cobblemonResource(name)))
 }

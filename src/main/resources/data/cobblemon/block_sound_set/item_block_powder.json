@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.item_block.powder.break",
+  "step_sound": "cobblemon:block.item_block.powder.step",
+  "place_sound": "cobblemon:block.item_block.powder.place",
+  "hit_sound": "cobblemon:block.item_block.powder.step",
+  "fall_sound": "cobblemon:block.item_block.powder.step"
+}

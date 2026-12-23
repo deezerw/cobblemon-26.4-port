@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.evolution_stone_block.break",
+  "step_sound": "cobblemon:block.evolution_stone_block.step",
+  "place_sound": "cobblemon:block.evolution_stone_block.place",
+  "hit_sound": "cobblemon:block.evolution_stone_block.hit",
+  "fall_sound": "cobblemon:block.evolution_stone_block.step"
+}

@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.type_gem_block.break",
+  "step_sound": "cobblemon:block.type_gem_block.step",
+  "place_sound": "cobblemon:block.type_gem_block.place",
+  "hit_sound": "cobblemon:block.type_gem_block.hit",
+  "fall_sound": "cobblemon:block.type_gem_block.step"
+}

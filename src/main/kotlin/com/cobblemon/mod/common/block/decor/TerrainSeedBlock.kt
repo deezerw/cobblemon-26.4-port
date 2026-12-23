@@ -199,9 +199,7 @@ class TerrainSeedBlock(private val terrainSeedType: TerrainSeedType, settings: P
     private fun isLower(state: BlockState): Boolean =
         state.`is`(this.terrainSeedType.getCropBlock()) && state.getValue(HALF) == DoubleBlockHalf.LOWER
 
-    override fun getSoundType(state: BlockState): SoundType {
-        return CobblemonSounds.HEARTY_GRAINS_SOUNDS
-    }
+    // shortcut: 26.x sound is fixed per block in properties, so state-dependent sounds (water, mimicked block) are lost, upgrade by splitting into separate blocks or a sound-set per state
 
     @Suppress("unused")
     enum class TerrainSeedType : StringRepresentable {

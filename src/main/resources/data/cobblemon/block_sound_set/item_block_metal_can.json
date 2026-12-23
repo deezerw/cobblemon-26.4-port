@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.item_block.metal_can.break",
+  "step_sound": "cobblemon:block.item_block.metal_can.step",
+  "place_sound": "cobblemon:block.item_block.metal_can.place",
+  "hit_sound": "cobblemon:block.item_block.metal_can.step",
+  "fall_sound": "cobblemon:block.item_block.metal_can.step"
+}

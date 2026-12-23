@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.item_block.bottle_liquid.break",
+  "step_sound": "cobblemon:block.item_block.bottle_liquid.step",
+  "place_sound": "cobblemon:block.item_block.bottle_liquid.place",
+  "hit_sound": "cobblemon:block.item_block.bottle_liquid.place",
+  "fall_sound": "cobblemon:block.item_block.bottle_liquid.place"
+}

@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.hearty_grains.break_water",
+  "step_sound": "minecraft:block.grass.step",
+  "place_sound": "cobblemon:block.hearty_grains.place_water",
+  "hit_sound": "minecraft:block.grass.hit",
+  "fall_sound": "minecraft:block.grass.fall"
+}

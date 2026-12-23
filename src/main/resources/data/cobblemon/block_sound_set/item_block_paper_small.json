@@ -1,0 +1,7 @@
+{
+  "break_sound": "cobblemon:block.item_block.paper_small.break",
+  "step_sound": "minecraft:block.wool.step",
+  "place_sound": "cobblemon:block.item_block.paper_small.place",
+  "hit_sound": "minecraft:block.wool.hit",
+  "fall_sound": "minecraft:block.wool.fall"
+}
