@@ -19,7 +19,7 @@
       "values": [
         "adorn"
       ],
-      "type": "fabric:all_mods_loaded"
+      "condition": "fabric:all_mods_loaded"
     }
   ],
   "neoforge:conditions": [

@@ -4,7 +4,7 @@
       "values": [
         "botanypots"
       ],
-      "type": "fabric:all_mods_loaded"
+      "condition": "fabric:all_mods_loaded"
     }
   ],
   "neoforge:conditions": [
