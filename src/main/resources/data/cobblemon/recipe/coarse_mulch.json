@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "mulches",
+  "ingredients": [
+    "minecraft:coarse_dirt",
+    "cobblemon:mulch_base"
+  ],
+  "result": {
+    "id": "cobblemon:coarse_mulch"
+  }
+}

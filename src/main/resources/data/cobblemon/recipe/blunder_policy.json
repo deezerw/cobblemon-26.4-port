@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PGP",
+    "SRF",
+    "PIP"
+  ],
+  "key": {
+    "R": "minecraft:rabbit_foot",
+    "S": "minecraft:sugar",
+    "I": "minecraft:ink_sac",
+    "F": "#c:feathers",
+    "P": "minecraft:paper",
+    "G": "#c:dusts/glowstone"
+  },
+  "result": {
+    "id": "cobblemon:blunder_policy"
+  }
+}

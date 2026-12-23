@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TS",
+    "MH",
+    "B "
+  ],
+  "key": {
+    "T": "minecraft:iron_trapdoor",
+    "S": "#c:strings",
+    "M": "#c:fertilizers",
+    "H": "minecraft:rabbit_hide",
+    "B": "#c:buckets/empty"
+  },
+  "result": {
+    "id": "cobblemon:terrain_extender"
+  }
+}

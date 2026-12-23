@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "pokedex",
+  "pattern": [
+    "IAC",
+    "ISI",
+    "IAC"
+  ],
+  "key": {
+    "S": "#cobblemon:pokedex_screen",
+    "C": "#c:ingots/copper",
+    "I": "#c:ingots/iron",
+    "A": "cobblemon:black_apricorn"
+  },
+  "result": {
+    "id": "cobblemon:pokedex_black"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "plaque",
+  "pattern": [
+    "CC",
+    "ID",
+    "II"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "C": "#c:chains",
+    "D": "#c:dyes/brown"
+  },
+  "result": {
+    "id": "cobblemon:brown_plaque"
+  }
+}

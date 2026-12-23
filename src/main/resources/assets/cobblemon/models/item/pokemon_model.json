@@ -1,0 +1,6 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "cobblemon:item/poke_balls/cherish_ball"
+  }
+}

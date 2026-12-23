@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.cobblemon.mod.fabric.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.8",
+  "plugin": "com.cobblemon.mod.fabric.mixin.MixinConfigPlugin",
+  "client": [
+    "FabricCameraMixin",
+    "GuiMixin",
+    "FabricSoundEngineMixin"
+  ],
+  "mixins": [
+    "EntityMixin",
+    "FabricBrewingStandMenuMixin",
+    "PlayerMixin",
+    "ServerEntityMixin"
+  ]
+}

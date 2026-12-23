@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "evo_stone_blocks",
+  "key": {
+    "#": "cobblemon:sun_stone"
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "cobblemon:sun_stone_block"
+  }
+}

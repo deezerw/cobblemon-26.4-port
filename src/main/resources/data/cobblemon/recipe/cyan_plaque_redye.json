@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "plaque_redye",
+  "ingredients": [
+    "#cobblemon:plaques",
+    "#c:dyes/cyan"
+  ],
+  "result": {
+    "id": "cobblemon:cyan_plaque"
+  }
+}

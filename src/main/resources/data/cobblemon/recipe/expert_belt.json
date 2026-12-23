@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P  ",
+    " B ",
+    "  P"
+  ],
+  "key": {
+    "P": "minecraft:blaze_powder",
+    "B": "cobblemon:black_belt"
+  },
+  "result": {
+    "id": "cobblemon:expert_belt"
+  }
+}

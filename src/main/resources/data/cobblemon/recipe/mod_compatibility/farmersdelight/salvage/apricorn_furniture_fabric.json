@@ -1,0 +1,48 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "farmersdelight"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    [
+      "cobblemon:apricorn_door",
+      "cobblemon:apricorn_trapdoor",
+      "cobblemon:apricorn_sign",
+      "cobblemon:apricorn_hanging_sign",
+      "cobblemon:apricorn_fence",
+      "cobblemon:apricorn_fence_gate",
+      "cobblemon:apricorn_pressure_plate",
+      "cobblemon:apricorn_button",
+      "cobblemon:apricorn_boat"
+    ]
+  ],
+  "result": [
+    {
+      "chance": 0.75,
+      "item": {
+        "count": 1,
+        "id": "cobblemon:apricorn_planks"
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_dig"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

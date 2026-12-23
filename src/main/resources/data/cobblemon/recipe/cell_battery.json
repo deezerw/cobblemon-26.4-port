@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I",
+    " R",
+    " C"
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "R": {
+      "fabric:type": "fabric:any",
+      "ingredients": [
+        "#c:dusts/redstone",
+        "cobblemon:electric_gem"
+      ]
+    },
+    "I": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "cobblemon:cell_battery"
+  }
+}

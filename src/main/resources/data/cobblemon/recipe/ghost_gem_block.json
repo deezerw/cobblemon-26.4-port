@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "type_gem_blocks",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "cobblemon:ghost_gem"
+  },
+  "result": {
+    "id": "cobblemon:ghost_gem_block",
+    "count": 1
+  }
+}
