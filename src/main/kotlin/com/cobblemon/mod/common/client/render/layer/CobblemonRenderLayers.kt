@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.client.render.layer
 
-import com.cobblemon.mod.common.client.render.CobblemonRenderPipelines
 import com.cobblemon.mod.common.util.cobblemonResource
 import java.util.function.BiFunction
 import java.util.function.Function

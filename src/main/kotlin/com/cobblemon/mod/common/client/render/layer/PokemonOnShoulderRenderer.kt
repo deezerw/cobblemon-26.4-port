@@ -304,7 +304,7 @@ class PokemonOnShoulderRenderer(renderLayerParent: RenderLayerParent<AvatarRende
             if (!shoulderNbt.contains(DataKeys.SHOULDER_SPECIES)) {
                 return Pokemon.CLIENT_CODEC.decode(NbtOps.INSTANCE, shoulderNbt.getCompoundOrEmpty(DataKeys.POKEMON))
                     .map { it.first }
-                    .mapOrElse({
+                    .mapOrElse<ShoulderData?>({
                         ShoulderData(
                             pokemonUUID,
                             it.species,

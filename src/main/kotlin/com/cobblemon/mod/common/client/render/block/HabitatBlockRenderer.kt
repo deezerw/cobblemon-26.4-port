@@ -102,7 +102,7 @@ class HabitatBlockRenderer(ctx: BlockEntityRendererProvider.Context) : LegacyBlo
             movingBlock.lightEngine = level.lightEngine
         }
 
-        poseStack.pushPose(, 0)
+        poseStack.pushPose()
         (bufferSource as DeferredBufferSource).submitNodeCollector.submitMovingBlock(poseStack, movingBlock)
         poseStack.popPose()
 

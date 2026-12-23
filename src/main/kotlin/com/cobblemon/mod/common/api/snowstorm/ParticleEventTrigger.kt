@@ -74,7 +74,7 @@ class EventTriggerTimeline(var map: MutableMap<Double, MutableList<String>>): En
     }
 
     override fun encode(buffer: RegistryFriendlyByteBuf) {
-        buffer.writeMap(map, { pb, k -> pb.writeDouble(k) }, { pb: FriendlyByteBuf, v: MutableList<String> -> pb.writeCollection(v) { _: FriendlyByteBuf, s: String -> pb.writeString(s) } })
+        buffer.writeMap(map, { pb, k -> pb.writeDouble(k) }, { pb, v -> FriendlyByteBuf(pb).let { fb -> fb.writeCollection(v) { _, s -> fb.writeString(s) } } })
     }
 
     override fun decode(buffer: RegistryFriendlyByteBuf) {

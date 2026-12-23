@@ -56,7 +56,6 @@ import com.cobblemon.mod.common.client.render.legacy.MultiBufferSource
 import net.minecraft.client.Minecraft
 import net.minecraft.client.renderer.pipeline.RenderPipelines
 import net.minecraft.client.renderer.rendertype.RenderSetup
-import com.cobblemon.mod.common.client.render.CobblemonRenderPipelines
 import com.cobblemon.mod.common.util.cobblemonResource
 import net.minecraft.client.renderer.rendertype.RenderType
 import com.cobblemon.mod.common.client.render.texture.DynamicTexture

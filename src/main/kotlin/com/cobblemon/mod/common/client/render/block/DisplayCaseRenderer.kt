@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.block
 
+import net.minecraft.tags.ItemTags
 import com.cobblemon.mod.common.client.render.legacy.LegacyItemRendering
 import com.cobblemon.mod.common.CobblemonBlocks
 import com.cobblemon.mod.common.CobblemonItems
@@ -158,7 +159,7 @@ class DisplayCaseRenderer(ctx: BlockEntityRendererProvider.Context) : LegacyBloc
 
         private fun getPositioningType(stack: ItemStack, world: Level) = when {
             mobHeads.contains(stack.item) -> PositioningType.MOB_HEAD
-            stack.item is BedItem -> PositioningType.BED
+            stack.`is`(ItemTags.BEDS) -> PositioningType.BED
             stack.item is BannerItem -> PositioningType.BANNER
             stack.`is`(CobblemonItemTags.POKE_BALLS) -> PositioningType.POKE_BALL
             stack.`is`(CobblemonItemTags.PLAQUES) -> PositioningType.ITEM_MODEL

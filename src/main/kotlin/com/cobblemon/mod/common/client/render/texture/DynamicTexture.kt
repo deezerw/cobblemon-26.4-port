@@ -24,7 +24,7 @@ import net.minecraft.server.packs.resources.ResourceManager
 
 /**
  * A runtime image. 26.x has no register-an-image call, so [register] gives the texture manager a provider that serves
- * the image under the identifier. shortcut: the image is copied per upload, so the texture manager may close its copy.
+ * the image under the identifier. shortcut: the texture manager is given the same image, so it must not close it.
  */
 class DynamicTexture(val name: Supplier<String>, val image: NativeImage) {
     companion object {
@@ -41,7 +41,7 @@ class DynamicTexture(val name: Supplier<String>, val image: NativeImage) {
     private object Provider : TextureProvider<TextureContents, TextureResources> {
         override fun prepareState(resourceManager: ResourceManager, id: Identifier): TextureContents {
             val texture = textures[id] ?: throw IOException("No dynamic texture registered as $id")
-            return TextureContents(texture.image.copy(), TextureMetadataSection(TextureMetadataSection.DEFAULT_BLUR, TextureMetadataSection.DEFAULT_CLAMP, MipmapStrategy.AUTO, TextureMetadataSection.DEFAULT_ALPHA_CUTOFF_BIAS))
+            return TextureContents(texture.image, TextureMetadataSection(TextureMetadataSection.DEFAULT_BLUR, TextureMetadataSection.DEFAULT_CLAMP, MipmapStrategy.AUTO, TextureMetadataSection.DEFAULT_ALPHA_CUTOFF_BIAS))
         }
 
         override fun missingState(): TextureContents = TextureContents.createMissing()

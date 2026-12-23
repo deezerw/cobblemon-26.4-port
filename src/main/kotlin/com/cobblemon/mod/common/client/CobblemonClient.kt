@@ -158,7 +158,6 @@ object CobblemonClient {
             BerryModelRepository.patchModels()
         }
         this.registerTooltipManagers()
-        this.registerMenuScreens()
 
         PlatformEvents.CLIENT_ITEM_TOOLTIP.subscribe { event ->
             val stack = event.stack
