@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.world.level.redstone.Orientation
 import com.cobblemon.mod.common.CobblemonBlocks
 import com.mojang.serialization.MapCodec

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.general
 
+import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
 import net.minecraft.world.item.context.BlockPlaceContext

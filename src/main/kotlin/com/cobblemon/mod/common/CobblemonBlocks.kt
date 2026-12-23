@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common
 
+import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.world.level.block.sounds.BlockSoundSets
 import net.minecraft.world.level.block.LeavesBlock
 import net.minecraft.world.level.block.ButtonBlock

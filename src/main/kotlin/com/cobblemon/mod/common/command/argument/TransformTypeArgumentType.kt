@@ -8,13 +8,13 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.mojang.brigadier.StringReader
 import com.mojang.brigadier.arguments.ArgumentType
 import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.CommandSyntaxException
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
 import net.minecraft.commands.CommandSourceStack
-import net.minecraft.commands.SharedSuggestionProvider
 
 class TransformTypeArgumentType: ArgumentType<TransformTypeArgumentType.Companion.TransformType>
 {
@@ -28,7 +28,7 @@ class TransformTypeArgumentType: ArgumentType<TransformTypeArgumentType.Companio
 
     override fun getExamples() = EXAMPLES
 
-    override fun <S : Any> listSuggestions(context: CommandContext<S>, builder: SuggestionsBuilder) = SharedSuggestionProvider.suggest(EXAMPLES, builder)
+    override fun <S : Any> listSuggestions(context: CommandContext<S>, builder: SuggestionsBuilder) = suggestStrings(EXAMPLES, builder)
 
     companion object {
         enum class TransformType {

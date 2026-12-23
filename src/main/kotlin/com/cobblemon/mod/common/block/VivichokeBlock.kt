@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import com.cobblemon.mod.common.util.simpleCodec
 import com.cobblemon.mod.common.CobblemonItems
 import com.mojang.serialization.MapCodec
 import net.minecraft.core.BlockPos

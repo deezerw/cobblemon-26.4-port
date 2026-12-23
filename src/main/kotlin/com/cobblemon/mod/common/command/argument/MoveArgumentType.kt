@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.api.moves.MoveTemplate
 import com.cobblemon.mod.common.api.moves.Moves
 import com.mojang.brigadier.StringReader
@@ -16,7 +17,6 @@ import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
-import net.minecraft.commands.SharedSuggestionProvider
 import net.minecraft.network.chat.Component
 import net.minecraft.network.chat.MutableComponent
 import java.util.concurrent.CompletableFuture
@@ -29,7 +29,7 @@ class MoveArgumentType: ArgumentType<MoveTemplate> {
         context: CommandContext<S>,
         builder: SuggestionsBuilder
     ): CompletableFuture<Suggestions> {
-        return SharedSuggestionProvider.suggest(Moves.names(), builder)
+        return suggestStrings(Moves.names(), builder)
     }
 
     override fun getExamples() = EXAMPLES

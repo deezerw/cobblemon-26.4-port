@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.npc.NPCClass
 import com.cobblemon.mod.common.api.npc.NPCClasses
@@ -20,7 +21,6 @@ import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
 import java.util.concurrent.CompletableFuture
-import net.minecraft.commands.SharedSuggestionProvider
 
 class NPCClassArgumentType : ArgumentType<NPCClass> {
     companion object {
@@ -46,7 +46,7 @@ class NPCClassArgumentType : ArgumentType<NPCClass> {
         context: CommandContext<S>,
         builder: SuggestionsBuilder
     ): CompletableFuture<Suggestions> {
-        return SharedSuggestionProvider.suggest(NPCClasses.classes.map { if (it.id.namespace == Cobblemon.MODID) it.id.path else it.id.toString() }, builder)
+        return suggestStrings(NPCClasses.classes.map { if (it.id.namespace == Cobblemon.MODID) it.id.path else it.id.toString() }, builder)
     }
 
     override fun getExamples() = EXAMPLES

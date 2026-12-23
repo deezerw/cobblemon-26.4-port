@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.pokemon.PokemonSpecies
 import com.cobblemon.mod.common.pokemon.Species
@@ -18,7 +19,6 @@ import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
-import net.minecraft.commands.SharedSuggestionProvider
 import net.minecraft.network.chat.Component
 import java.util.concurrent.CompletableFuture
 
@@ -46,7 +46,7 @@ class SpeciesArgumentType : ArgumentType<Species> {
         builder: SuggestionsBuilder
     ): CompletableFuture<Suggestions> {
         // Just a neat shortcut for our own Pokémon since that will be the most common setup no need to overcomplicate
-        return SharedSuggestionProvider.suggest(PokemonSpecies.species.map { if (it.resourceIdentifier.namespace == Cobblemon.MODID) it.resourceIdentifier.path else it.resourceIdentifier.toString() }, builder)
+        return suggestStrings(PokemonSpecies.species.map { if (it.resourceIdentifier.namespace == Cobblemon.MODID) it.resourceIdentifier.path else it.resourceIdentifier.toString() }, builder)
     }
 
     override fun getExamples() = EXAMPLES

@@ -30,3 +30,10 @@ fun suggestStrings(candidates: Iterable<String>, builder: com.mojang.brigadier.s
     candidates.filter { it.lowercase().startsWith(typed) }.forEach { builder.suggest(it) }
     return builder.buildFuture()
 }
+
+/** Block codec helpers were removed in 26.x. shortcut: codecs rebuild blocks with default properties, so a datapack cannot set them; Cobblemon blocks are registered in code, so this is only hit if something loads them by codec, upgrade to a real codec if that changes. */
+fun propertiesCodec(): com.mojang.serialization.MapCodec<net.minecraft.world.level.block.state.BlockBehaviour.Properties> =
+    com.mojang.serialization.MapCodec.unit { net.minecraft.world.level.block.state.BlockBehaviour.Properties.of() }
+
+fun <T : net.minecraft.world.level.block.Block> simpleCodec(factory: (net.minecraft.world.level.block.state.BlockBehaviour.Properties) -> T): com.mojang.serialization.MapCodec<T> =
+    com.mojang.serialization.MapCodec.unit { factory(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()) }

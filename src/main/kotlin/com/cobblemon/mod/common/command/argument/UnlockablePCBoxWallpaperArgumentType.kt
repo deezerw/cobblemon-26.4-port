@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonUnlockableWallpapers
 import com.cobblemon.mod.common.util.asIdentifierDefaultingNamespace
@@ -19,7 +20,6 @@ import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
 import java.util.concurrent.CompletableFuture
-import net.minecraft.commands.SharedSuggestionProvider
 import net.minecraft.resources.Identifier
 
 class UnlockablePCBoxWallpaperArgumentType : ArgumentType<Identifier> {
@@ -47,7 +47,7 @@ class UnlockablePCBoxWallpaperArgumentType : ArgumentType<Identifier> {
         context: CommandContext<S>,
         builder: SuggestionsBuilder
     ): CompletableFuture<Suggestions> {
-        return SharedSuggestionProvider.suggest(CobblemonUnlockableWallpapers.unlockableWallpapers.keys.map { if (it.namespace == Cobblemon.MODID) it.path else it.toString() }, builder)
+        return suggestStrings(CobblemonUnlockableWallpapers.unlockableWallpapers.keys.map { if (it.namespace == Cobblemon.MODID) it.path else it.toString() }, builder)
     }
 
     override fun getExamples() = EXAMPLES

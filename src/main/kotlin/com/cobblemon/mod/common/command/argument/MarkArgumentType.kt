@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.api.mark.Mark
 import com.cobblemon.mod.common.api.mark.Marks
 import com.cobblemon.mod.common.util.asIdentifierDefaultingNamespace
@@ -17,7 +18,6 @@ import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
-import net.minecraft.commands.SharedSuggestionProvider
 import net.minecraft.network.chat.Component
 import net.minecraft.network.chat.MutableComponent
 import java.util.concurrent.CompletableFuture
@@ -36,7 +36,7 @@ class MarkArgumentType: ArgumentType<Mark> {
         context: CommandContext<S>,
         builder: SuggestionsBuilder
     ): CompletableFuture<Suggestions> {
-        return SharedSuggestionProvider.suggest(Marks.identifiers(), builder)
+        return suggestStrings(Marks.identifiers(), builder)
     }
 
     override fun getExamples() = EXAMPLES

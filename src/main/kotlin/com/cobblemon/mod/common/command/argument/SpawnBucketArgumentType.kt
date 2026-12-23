@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.util.lang
 import com.mojang.brigadier.StringReader
@@ -17,7 +18,6 @@ import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
 import java.util.concurrent.CompletableFuture
-import net.minecraft.commands.SharedSuggestionProvider
 
 class SpawnBucketArgumentType: ArgumentType<String> {
 
@@ -42,7 +42,7 @@ class SpawnBucketArgumentType: ArgumentType<String> {
         context: CommandContext<S>,
         builder: SuggestionsBuilder
     ): CompletableFuture<Suggestions> {
-        return SharedSuggestionProvider.suggest(Cobblemon.bestSpawner.config.worldBuckets.keys, builder)
+        return suggestStrings(Cobblemon.bestSpawner.config.worldBuckets.keys, builder)
     }
 
     override fun getExamples() = EXAMPLES

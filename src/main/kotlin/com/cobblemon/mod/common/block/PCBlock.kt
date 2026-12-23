@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import com.cobblemon.mod.common.util.simpleCodec
 import com.cobblemon.mod.common.util.blockUpdated
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.ScheduledTickAccess

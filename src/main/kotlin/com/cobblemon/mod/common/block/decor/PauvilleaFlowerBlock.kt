@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block.decor
 
+import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.ScheduledTickAccess
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.RecordCodecBuilder

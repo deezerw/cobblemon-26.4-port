@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import com.cobblemon.mod.common.util.propertiesCodec
 import com.cobblemon.mod.common.CobblemonBlocks
 import net.minecraft.util.ARGB
 import com.cobblemon.mod.common.block.entity.PokeSnackBlockEntity

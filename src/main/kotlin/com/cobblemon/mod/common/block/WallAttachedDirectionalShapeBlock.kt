@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import com.cobblemon.mod.common.util.propertiesCodec
 import com.cobblemon.mod.common.util.rotateShape
 import com.mojang.serialization.Codec
 import com.mojang.serialization.MapCodec

@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.text.red
 import com.cobblemon.mod.common.pokemon.Pokemon
@@ -20,7 +21,6 @@ import com.mojang.brigadier.exceptions.DynamicCommandExceptionType
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
 import net.minecraft.commands.CommandSourceStack
-import net.minecraft.commands.SharedSuggestionProvider
 import net.minecraft.server.level.ServerPlayer
 import java.util.concurrent.CompletableFuture
 
@@ -36,7 +36,7 @@ class PartySlotArgumentType : ArgumentType<Int> {
     }
 
     override fun <S : Any> listSuggestions(context: CommandContext<S>, builder: SuggestionsBuilder): CompletableFuture<Suggestions> =
-        SharedSuggestionProvider.suggest(EXAMPLES, builder)
+        suggestStrings(EXAMPLES, builder)
 
     override fun getExamples() = EXAMPLES
 

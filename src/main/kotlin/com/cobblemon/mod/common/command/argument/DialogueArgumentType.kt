@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.dialogue.Dialogues
 import com.cobblemon.mod.common.util.asIdentifierDefaultingNamespace
@@ -18,7 +19,6 @@ import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
-import net.minecraft.commands.SharedSuggestionProvider
 import net.minecraft.resources.Identifier
 import java.util.concurrent.CompletableFuture
 
@@ -47,7 +47,7 @@ class DialogueArgumentType : ArgumentType<Identifier> {
         context: CommandContext<S>,
         builder: SuggestionsBuilder
     ): CompletableFuture<Suggestions> {
-        return SharedSuggestionProvider.suggest(Dialogues.dialogues.keys.map { if (it.namespace == Cobblemon.MODID) it.path else it.toString() }, builder)
+        return suggestStrings(Dialogues.dialogues.keys.map { if (it.namespace == Cobblemon.MODID) it.path else it.toString() }, builder)
     }
 
     override fun getExamples() = EXAMPLES

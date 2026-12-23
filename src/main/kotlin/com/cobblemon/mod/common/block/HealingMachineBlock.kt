@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
+import com.cobblemon.mod.common.util.simpleCodec
 import java.util.function.Consumer
 import net.minecraft.world.item.component.TooltipDisplay
 import com.cobblemon.mod.common.api.block.LegacyOnRemove

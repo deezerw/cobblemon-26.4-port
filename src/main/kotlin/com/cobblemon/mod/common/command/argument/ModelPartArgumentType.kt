@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.api.text.red
 import com.cobblemon.mod.common.client.render.models.blockbench.FloatingState
 import com.cobblemon.mod.common.client.render.models.blockbench.PosableModel
@@ -21,7 +22,6 @@ import com.mojang.brigadier.suggestion.SuggestionsBuilder
 import net.minecraft.client.Minecraft
 import net.minecraft.client.model.geom.ModelPart
 import net.minecraft.commands.CommandSourceStack
-import net.minecraft.commands.SharedSuggestionProvider
 import net.minecraft.world.phys.EntityHitResult
 import net.minecraft.world.phys.HitResult.Type
 import java.util.concurrent.CompletableFuture
@@ -35,7 +35,7 @@ class ModelPartArgumentType(): ArgumentType<String> {
         context: CommandContext<S>,
         builder: SuggestionsBuilder
     ): CompletableFuture<Suggestions> {
-        return SharedSuggestionProvider.suggest(getModelParts(context).keys.toList(),builder)
+        return suggestStrings(getModelParts(context).keys.toList(),builder)
     }
 
     companion object {

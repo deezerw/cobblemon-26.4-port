@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.command.argument
 
+import com.cobblemon.mod.common.util.suggestStrings
 import com.cobblemon.mod.common.api.tms.TechnicalMachine
 import com.cobblemon.mod.common.api.tms.TechnicalMachines
 import com.cobblemon.mod.common.util.commandLang
@@ -17,7 +18,6 @@ import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.exceptions.SimpleCommandExceptionType
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
-import net.minecraft.commands.SharedSuggestionProvider
 import net.minecraft.network.chat.MutableComponent
 import net.minecraft.resources.Identifier
 import java.util.concurrent.CompletableFuture
@@ -44,7 +44,7 @@ class TmArgumentType : ArgumentType<TechnicalMachine> {
     ): CompletableFuture<Suggestions> {
         val resourceLocations = TechnicalMachines.getAllResourceLocations()
         val suggestions = resourceLocations.map { it.toString() }
-        return SharedSuggestionProvider.suggest(suggestions, builder)
+        return suggestStrings(suggestions, builder)
     }
 
     companion object {
