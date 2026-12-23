@@ -12,14 +12,13 @@ import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.block.SaccharineLeafBlock
 import com.cobblemon.mod.common.block.SaccharineLogBlock
 import com.cobblemon.mod.common.block.SaccharineLogSlatheredBlock
-import com.cobblemon.mod.common.mixin.accessor.DispenserBlockAccessor
 import net.minecraft.core.dispenser.DispenseBehavior
 import net.minecraft.world.item.Item
 import net.minecraft.world.item.Items
 import net.minecraft.world.level.block.DispenserBlock
 
 object DispenserBehaviorRegistry {
-    private val behaviors = mutableMapOf<Item, DispenseBehavior>()
+    private val providers = mutableMapOf<Item, MutableList<DispenseBehavior>>()
 
     fun register(items: List<Item>, behaviorProvider: (Item) -> DispenseBehavior) {
         register(behaviorProvider, items = items)
@@ -27,39 +26,20 @@ object DispenserBehaviorRegistry {
 
     fun register(vararg behaviorProviders: (Item) -> DispenseBehavior, items: List<Item>) {
         for (item in items) {
-            val providedBehaviors = behaviorProviders.map { provider -> provider(item) }
-
-            val existingLocal = behaviors[item]
-            if (existingLocal is ChainedDispenseItemBehavior) {
-                providedBehaviors.forEach { existingLocal.add(it) }
-                continue
-            }
-
-            val currentRegistered = getCurrentRegisteredBehavior(item)
-            if (currentRegistered is ChainedDispenseItemBehavior) {
-                behaviors[item] = currentRegistered
-                providedBehaviors.forEach { currentRegistered.add(it) }
-                continue
-            }
-
-            val base = currentRegistered ?: dispenseBehavior { _, stack -> stack }
-            val chained = ChainedDispenseItemBehavior(base)
-            providedBehaviors.forEach { chained.add(it) }
-
-            behaviors[item] = chained
-            // shortcut: 26.x has no registerBehavior; write the vanilla dispenser map directly
-            (DispenserBlockAccessor.getItemBehaviors() as MutableMap<Item, DispenseBehavior>)[item] = chained
+            providers.getOrPut(item) { mutableListOf() }.addAll(behaviorProviders.map { provider -> provider(item) })
         }
     }
 
-    private fun getCurrentRegisteredBehavior(item: Item): DispenseBehavior? {
-        return try {
-            val map = DispenserBlockAccessor.getItemBehaviors()
-            map[item]
-        } catch (t: Throwable) {
-            Cobblemon.LOGGER.error("Failed to read existing dispenser behaviors via mixin accessor", t)
-            null
-        }
+    /**
+     * The behaviours a dispenser uses for [item]. Items Cobblemon registered for get their behaviours chained on top of
+     * the vanilla one; the rest keep the vanilla list. Called from the DispenserBlock getDispenseMethods mixin, because
+     * 26.x keeps dispense behaviours on the item rather than in a map this code could write to.
+     */
+    fun behaviorsFor(item: Item, vanilla: List<DispenseBehavior>): List<DispenseBehavior> {
+        val extras = providers[item] ?: return vanilla
+        val chained = ChainedDispenseItemBehavior(vanilla.firstOrNull() ?: dispenseBehavior { _, stack -> stack })
+        extras.forEach { chained.add(it) }
+        return listOf(chained)
     }
 
     fun registerDispenserBehaviors() {

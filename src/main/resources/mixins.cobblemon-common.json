@@ -97,7 +97,6 @@
     "accessor.BlockEntityAccessor",
     "accessor.BoatEntityAccessor",
     "accessor.ChunkMapAccessor",
-    "accessor.DispenserBlockAccessor",
     "accessor.SinglePoolElementAccessor",
     "accessor.StatusEffectInstanceAccessor",
     "accessor.TrackedEntityAccessor",
@@ -111,6 +110,7 @@
     "invoker.PressurePlateBlockInvoker",
     "invoker.StairsBlockInvoker",
     "invoker.TrapdoorBlockInvoker",
-    "pokeball.ThrownEntityMixin"
+    "pokeball.ThrownEntityMixin",
+    "DispenserBlockMixin"
   ]
 }
