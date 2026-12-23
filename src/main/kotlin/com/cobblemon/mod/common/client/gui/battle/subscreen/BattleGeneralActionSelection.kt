@@ -101,10 +101,10 @@ class BattleGeneralActionSelection(
 
     fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
         if(lastAnwseredRequest != null) {
-            backButton.extractRenderState(context, mouseX, mouseY, delta)
+            backButton.extractRenderState(context)
         }
         for (tile in tiles) {
-            tile.extractRenderState(context, mouseX, mouseY, delta)
+            tile.extractRenderState(context)
         }
     }
 

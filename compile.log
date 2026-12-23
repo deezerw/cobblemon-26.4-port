@@ -452,9 +452,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:47 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:55 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/ScrollingWidget.kt:170:64 Too many arguments for 'fun extractContent(graphics: GuiGraphicsExtractor, hovered: Boolean): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:126:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:126:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleGUI.kt:126:72 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:72:23 No value passed for parameter 'hud'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:72:23 No value passed for parameter 'guiRenderState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:127:5 'extractRenderState' overrides nothing. Potential signatures for overriding:
@@ -462,25 +459,10 @@ fun extractRenderState(deltaTracker: DeltaTracker, shouldRenderLevel: Boolean, r
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:516:95 Unresolved reference 'MultiBufferSource.BufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:530:36 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/BattleOverlay.kt:534:23 Unresolved reference 'endBatch'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:104:52 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:104:60 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:104:68 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:107:46 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:107:54 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:107:62 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleGeneralActionSelection.kt:128:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
 fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleMoveSelection.kt:195:48 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleMoveSelection.kt:195:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleMoveSelection.kt:195:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:156:52 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:156:60 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:156:68 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleSwitchPokemonSelection.kt:181:5 'narrationPriority' overrides nothing. Potential signatures for overriding:
 fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleTargetSelection.kt:362:48 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleTargetSelection.kt:362:56 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/subscreen/BattleTargetSelection.kt:362:64 Too many arguments for 'fun extractRenderState(graphics: GuiGraphicsExtractor): Unit'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleOptionTile.kt:25:1 Class 'BattleOptionTile' is not abstract and does not implement abstract member:
 fun narrationPriority(narrationTrigger: NarrationTrigger): NarratableEntry.NarrationPriority
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/battle/widgets/BattleOptionTile.kt:92:5 'narrationPriority' overrides nothing. Potential signatures for overriding:

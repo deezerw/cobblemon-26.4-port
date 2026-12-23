@@ -123,7 +123,7 @@ class BattleGUI : Screen(battleLang("gui.title")), CobblemonRenderable {
         }
 
         if (battle.spectating) {
-            specBackButton.extractRenderState(context, mouseX, mouseY, delta)
+            specBackButton.extractRenderState(context)
         }
 
         val currentSelection = getCurrentActionSelection()

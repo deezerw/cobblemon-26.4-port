@@ -192,7 +192,7 @@ class BattleMoveSelection(
         moveTiles.forEach {
             it.render(context, mouseX, mouseY, delta)
         }
-        backButton.extractRenderState(context, mouseX, mouseY, delta)
+        backButton.extractRenderState(context)
         gimmickButtons.forEach {
             it.render(context.pose(), mouseX, mouseY, delta)
         }

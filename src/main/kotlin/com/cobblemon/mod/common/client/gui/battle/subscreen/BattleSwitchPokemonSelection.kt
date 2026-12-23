@@ -153,7 +153,7 @@ class BattleSwitchPokemonSelection(
 
         tiles.forEach { it.render(context, mouseX.toDouble(), mouseY.toDouble(), delta) }
         if(!request.forceSwitch) {
-            backButton.extractRenderState(context, mouseX, mouseY, delta)
+            backButton.extractRenderState(context)
         }
     }
 

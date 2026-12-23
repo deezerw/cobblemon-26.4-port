@@ -359,7 +359,7 @@ class BattleTargetSelection(
         targetTiles.forEach {
             it.render(context, mouseX, mouseY, delta)
         }
-        backButton.extractRenderState(context, mouseX, mouseY, delta)
+        backButton.extractRenderState(context)
     }
 
     override fun mousePrimaryClicked(mouseX: Double, mouseY: Double): Boolean {
