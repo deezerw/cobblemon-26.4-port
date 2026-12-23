@@ -134,329 +134,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/C
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:292:56 Unresolved reference 'SignItem'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:349:32 Cannot infer type for type parameter 'E'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonItems.kt:349:60 Unresolved reference 'SignItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonRideSettings.kt:36:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonRideSettings.kt:50:10 Inapplicable candidate(s): fun registerTypeAdapter(p0: Type!, p1: Any!): GsonBuilder!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonRideSettings.kt:50:30 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonRideSettings.kt:50:58 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/CobblemonRideSettings.kt:50:58 Candidate 'val <T> KClass<T>.java: Class<T>' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:13:35 Unresolved reference 'CriterionTrigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:25:54 Unresolved reference 'CriterionTrigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:25:97 Unresolved reference 'CriterionTrigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:25:120 Unresolved reference 'CriterionTrigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:27:29 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:30:30 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:33:36 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:36:36 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:39:28 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:42:26 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:45:31 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:48:27 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:51:31 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:54:31 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:57:33 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:60:28 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:63:25 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:66:28 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:69:34 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:72:30 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:75:30 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:78:32 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:82:34 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:85:31 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:87:34 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:90:25 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:93:29 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:96:31 None of the following candidates is applicable:
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(name: String, entry: () -> E): E
-
-fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E:
-  Inapplicable candidate(s): fun <E : ??? (Unresolved qualified name: CriterionTrigger)<*>> create(resourceLocation: Identifier, entry: () -> E): E
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:98:18 Type of 'val registry: Registry<CriterionTrigger<*>>' is not a subtype of overridden property 'val registry: Registry<??? (Unresolved qualified name: CriterionTrigger)<*>>' defined in 'com.cobblemon.mod.common.advancement.CobblemonCriteria'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/CobblemonCriteria.kt:99:18 Type of 'val resourceKey: ResourceKey<Registry<CriterionTrigger<*>>>' is not a subtype of overridden property 'val resourceKey: ResourceKey<Registry<??? (Unresolved qualified name: CriterionTrigger)<*>>>' defined in 'com.cobblemon.mod.common.advancement.CobblemonCriteria'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/AspectCriterion.kt:14:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/AspectCriterion.kt:20:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/AspectCriterion.kt:26:76 Cannot infer type for type parameter 'T1'. Specify it explicitly.
@@ -466,43 +143,37 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/BattleCountableCriterion.kt:28:85 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/BattleCountableCriterion.kt:29:13 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:16:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:23:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:28:90 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:29:17 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:29:33 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CastPokeRodCriterionCondition.kt:31:23 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:14:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:27:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:34:83 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:35:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CatchPokemonCriterion.kt:35:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:14:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:21:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:26:97 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:27:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/CountableCriterion.kt:27:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/EvolvePokemonCriterion.kt:14:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/EvolvePokemonCriterion.kt:22:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/EvolvePokemonCriterion.kt:29:83 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/EvolvePokemonCriterion.kt:30:13 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:15:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:23:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:27:77 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:28:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:28:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:41:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:44:80 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:45:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LearnTMCriterion.kt:45:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:15:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:22:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:28:77 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:29:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/LevelUpCriterion.kt:29:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:16:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:22:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:27:80 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:28:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PartyCheckCriterion.kt:28:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTumblestoneCriterionCondition.kt:14:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTumblestoneCriterionCondition.kt:22:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTumblestoneCriterionCondition.kt:26:86 Cannot infer type for type parameter 'T1'. Specify it explicitly.
@@ -512,52 +183,34 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTypeGemCriterionCondition.kt:27:82 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PlantTypeGemCriterionCondition.kt:28:13 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:16:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:21:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:27:77 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:28:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonCriterion.kt:28:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:15:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:23:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:28:85 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:29:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/PokemonInteractCriterion.kt:29:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:16:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:23:29 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:29:92 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:30:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:30:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:30:88 Unresolved reference 'playerCtx' on receiver of type 'RecordCodecBuilder.Instance<ReelInPokemonCriterionCondition>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/ReelInPokemonCriterionCondition.kt:33:23 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:16:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:17:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:24:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:32:92 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:33:13 Unresolved reference 'EntityPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:33:29 Unresolved reference 'ADVANCEMENT_CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/RidingStatBoostCriterion.kt:33:88 Unresolved reference 'playerCtx' on receiver of type 'RecordCodecBuilder.Instance<RidingStatBoostCriterion>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:12:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:19:27 2 type arguments expected for 'class SimpleCriterionTrigger<T, C : SimpleCriterionCondition<T>> : ??? (Wrong number of type arguments)'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:23:37 Argument type mismatch: actual type is '() -> ??? (Unknown lambda return type)', but 'T (of class SimpleCriterionTrigger<T, C : SimpleCriterionCondition<T>>)' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:24:16 Unresolved reference 'matches'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:30:29 Unresolved reference 'ContextAwarePredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:31:28 Unresolved reference 'SimpleInstance'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/SimpleCriterion.kt:32:18 Return type of 'fun player(): Optional<??? (Unresolved qualified name: ContextAwarePredicate)>' is not a subtype of the return type of the overridden member 'fun player(): Optional<Holder<LootItemCondition>>' defined in 'net.minecraft.advancements.triggers.SimpleCriterionTrigger.SimpleInstance'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:16:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:23:25 Unresolved reference 'ContextAwarePredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:31:82 Cannot infer type for type parameter 'T1'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:32:13 Unresolved reference 'EntityPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:19:78 Unresolved reference 'EntitySubPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:19:134 Unresolved reference 'EntitySubPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:19:170 Unresolved reference 'EntitySubPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:24:28 Type of 'val registry: Registry<MapCodec<out ??? (Unresolved qualified name: EntitySubPredicate)>>' is not a subtype of overridden property 'val registry: Registry<MapCodec<out ??? (Unresolved qualified name: EntitySubPredicate)>>' defined in 'com.cobblemon.mod.common.advancement.predicate.CobblemonEntitySubPredicates'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:24:50 Unresolved reference 'EntitySubPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:24:71 Initializer type mismatch: expected 'Registry<MapCodec<out ??? (Unresolved qualified name: EntitySubPredicate)>>', actual 'Registry<Codec<out EntitySubPredicate>>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:26:31 Type of 'val resourceKey: ResourceKey<Registry<MapCodec<out ??? (Unresolved qualified name: EntitySubPredicate)>>>' is not a subtype of overridden property 'val resourceKey: ResourceKey<Registry<MapCodec<out ??? (Unresolved qualified name: EntitySubPredicate)>>>' defined in 'com.cobblemon.mod.common.advancement.predicate.CobblemonEntitySubPredicates'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:26:65 Unresolved reference 'EntitySubPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:26:87 Initializer type mismatch: expected 'ResourceKey<Registry<MapCodec<out ??? (Unresolved qualified name: EntitySubPredicate)>>>', actual 'ResourceKey<Registry<Codec<out EntitySubPredicate>>>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/FishingBobberPredicate.kt:15:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/FishingBobberPredicate.kt:21:58 Unresolved reference 'EntitySubPredicate'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/criterion/TradePokemonCriterionCondition.kt:32:29 Unresolved reference 'ADVANCEMENT_CODEC'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:24:71 Initializer type mismatch: expected 'Registry<MapCodec<out EntitySubPredicate>>', actual 'Registry<Codec<out EntitySubPredicate>>'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/CobblemonEntitySubPredicates.kt:26:87 Initializer type mismatch: expected 'ResourceKey<Registry<MapCodec<out EntitySubPredicate>>>', actual 'ResourceKey<Registry<Codec<out EntitySubPredicate>>>'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/advancement/predicate/FishingBobberPredicate.kt:22:5 'codec' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PlaceHoneyInSaccLeavesTaskConfig.kt:97:46 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PlaceHoneyInSaccLeavesTaskConfig.kt:100:46 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/PlaceHoneyInSaccLeavesTaskConfig.kt:103:64 Unresolved reference 'bottomCenter' on receiver of type 'BlockPos'.
@@ -571,11 +224,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:64:54 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:21:51 Unresolved reference 'ConfiguredFeature'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:89:42 Unresolved reference 'ConfiguredFeature'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/berry/Berries.kt:24:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/berry/Berries.kt:51:10 Inapplicable candidate(s): fun registerTypeAdapter(p0: Type!, p1: Any!): GsonBuilder!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/berry/Berries.kt:51:30 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/berry/Berries.kt:51:58 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/berry/Berries.kt:51:58 Candidate 'val <T> KClass<T>.java: Class<T>' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/callback/PartySelectCallback.kt:151:101 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/callback/PartySelectCallback.kt:161:60 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/codec/MappedCodec.kt:19:1 Class 'MappedCodec' is not abstract and does not implement abstract members:
@@ -623,20 +271,6 @@ static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: 
 
 static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
   No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossil.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossil.kt:23:23 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossil.kt:50:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossil.kt:50:29 Candidate 'fun <T> Iterable<T>.all(predicate: (T) -> Boolean): Boolean' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossil.kt:50:35 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossil.kt:51:38 Unresolved reference 'test'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossil.kt:67:42 Cannot infer type for value parameter 'fossil'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossil.kt:67:59 Unresolved reference 'test'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossil.kt:77:38 Unresolved reference 'test'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossils.kt:24:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossils.kt:43:10 Inapplicable candidate(s): fun registerTypeAdapter(p0: Type!, p1: Any!): GsonBuilder!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossils.kt:43:30 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossils.kt:43:51 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/fossil/Fossils.kt:43:51 Candidate 'val <T> KClass<T>.java: Class<T>' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:28:38 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:180:16 Unresolved reference 'toFlatList' on receiver of type 'MutableComponent'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/gui/GuiUtils.kt:209:103 Unresolved reference 'MultiBufferSource.BufferSource'.
@@ -686,14 +320,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:49:68 Inapplicable candidate(s): fun decode(buffer: FriendlyByteBuf): PokemonInteraction
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:76:39 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteraction.kt:76:39 Candidate 'fun <T> RegistryFriendlyByteBuf.readList(reader: (FriendlyByteBuf) -> T): List<T>' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteractions.kt:28:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteractions.kt:47:14 Inapplicable candidate(s): fun registerTypeAdapter(p0: Type!, p1: Any!): GsonBuilder!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteractions.kt:47:34 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteractions.kt:47:55 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/interaction/PokemonInteractions.kt:47:55 Candidate 'val <T> KClass<T>.java: Class<T>' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/item/PokemonSelectingItem.kt:70:64 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/item/PokemonSelectingItem.kt:105:48 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/item/PokemonSelectingItem.kt:141:56 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/MoLangFunctions.kt:494:11 Return type mismatch: expected 'Any', actual 'MoValue?'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/GeneralMoLangFunctions.kt:119:60 Argument type mismatch: actual type is 'CommandSourceStack?', but 'CommandSourceStack' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/PlayerMoLangFunctions.kt:142:28 No value passed for parameter 'prediction'.
@@ -708,11 +334,6 @@ fun randomTeleport(xx: Double, yy: Double, zz: Double, showParticles: Boolean, i
   No value passed for parameter 'isInvalidPosition'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/WorldMoLangFunctions.kt:150:54 Unresolved reference 'LIGHTNING_BOLT'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/molang/function/WorldMoLangFunctions.kt:278:50 Unresolved reference 'COMMAND'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/moves/animations/ActionEffects.kt:23:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/moves/animations/ActionEffects.kt:66:10 Inapplicable candidate(s): fun registerTypeAdapter(p0: Type!, p1: Any!): GsonBuilder!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/moves/animations/ActionEffects.kt:66:30 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/moves/animations/ActionEffects.kt:66:58 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/moves/animations/ActionEffects.kt:66:58 Candidate 'val <T> KClass<T>.java: Class<T>' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/multiblock/MultiblockEntity.kt:50:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/multiblock/condition/BlockRelativeCondition.kt:12:35 Unresolved reference 'criterion'.
@@ -728,39 +349,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/FormDexRecord.kt:199:88 Too many arguments for 'fun <T> FriendlyByteBuf.readCollection(reader: (FriendlyByteBuf) -> T): List<T>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/SpeciesDexRecord.kt:175:52 Inapplicable candidate(s): static fun <E> newHashSetWithExpectedSize(expectedSize: Int): HashSet<E>
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/SpeciesDexRecord.kt:175:80 Too many arguments for 'fun <T> FriendlyByteBuf.readCollection(reader: (FriendlyByteBuf) -> T): List<T>'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:82:57 Unresolved reference 'items'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:82:69 Unresolved reference 'first' on receiver of type 'MatchGroup?'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:256:51 Unresolved reference 'items'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:257:22 Overload resolution ambiguity between candidates:
-fun <T> Array<out T>.firstOrNull(): T?
-fun ByteArray.firstOrNull(): Byte?
-fun ShortArray.firstOrNull(): Short?
-fun IntArray.firstOrNull(): Int?
-fun LongArray.firstOrNull(): Long?
-fun FloatArray.firstOrNull(): Float?
-fun DoubleArray.firstOrNull(): Double?
-fun BooleanArray.firstOrNull(): Boolean?
-fun CharArray.firstOrNull(): Char?
-fun <T> Iterable<T>.firstOrNull(): T?
-fun <T> List<T>.firstOrNull(): T?
-fun UIntArray.firstOrNull(): UInt?
-fun ULongArray.firstOrNull(): ULong?
-fun UByteArray.firstOrNull(): UByte?
-fun UShortArray.firstOrNull(): UShort?
-fun IntProgression.firstOrNull(): Int?
-fun LongProgression.firstOrNull(): Long?
-fun CharProgression.firstOrNull(): Char?
-fun UIntProgression.firstOrNull(): UInt?
-fun ULongProgression.firstOrNull(): ULong?
-fun <T> Sequence<T>.firstOrNull(): T?
-fun CharSequence.firstOrNull(): Char?
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:257:37 Unresolved reference 'value'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:258:31 Unresolved reference 'unwrapKey' on receiver of type 'Nothing'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:258:49 Cannot infer type for value parameter 'tag'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:259:22 Unresolved reference 'location'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:262:7 Unresolved reference 'orElseGet'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:327:56 Unresolved reference 'items'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:327:68 Unresolved reference 'first' on receiver of type 'MatchGroup?'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/DexEvolutionDisplay.kt:457:14 Assignment type mismatch: actual type is 'WeatheringCopperCollection<Item>', but 'Item' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/PokedexEntry.kt:94:80 Argument type mismatch: actual type is 'List<PokedexForm>', but 'MutableList<PokedexForm>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokedex/entry/PokedexEntry.kt:94:87 Argument type mismatch: actual type is 'List<PokedexCosmeticVariation>', but 'MutableList<PokedexCosmeticVariation>' was expected.
@@ -773,12 +361,6 @@ fun CharSequence.iterator(): CharIterator
 fun BufferedInputStream.iterator(): ByteIterator
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonProperties.kt:574:45 Unresolved reference 'entrySet' on receiver of type 'DataComponentPatch'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonProperties.kt:575:56 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonSpecies.kt:63:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonSpecies.kt:130:10 Inapplicable candidate(s): fun registerTypeAdapter(p0: Type!, p1: Any!): GsonBuilder!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonSpecies.kt:130:30 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonSpecies.kt:130:51 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/PokemonSpecies.kt:130:51 Candidate 'val <T> KClass<T>.java: Class<T>' is inapplicable because of a receiver type mismatch.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/pokemon/evolution/Evolution.kt:144:42 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/riding/Seat.kt:46:17 Argument type mismatch: actual type is 'Any?', but 'MutableList<SeatPoseAnimations>?' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/riding/Seat.kt:66:35 Assignment type mismatch: actual type is 'List<RidingAnimation>', but 'MutableList<RidingAnimation>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/riding/behaviour/types/air/BirdBehaviour.kt:174:43 Smart cast to 'Matrix3fc' is impossible, because 'orientation' is a mutable property that could be mutated concurrently.
@@ -914,7 +496,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:14:36 Unresolved reference 'ColorTargetState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:16:36 Unresolved reference 'DestFactor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:17:36 Unresolved reference 'SourceFactor'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:24:38 Unresolved reference 'RenderPipelines'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:41:35 Unresolved reference 'BlendFunction'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:41:49 Unresolved reference 'SourceFactor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:41:73 Unresolved reference 'DestFactor'.
@@ -929,7 +510,7 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:44:75 Unresolved reference 'DestFactor'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:59:49 Unresolved reference 'BlendFunction'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:60:26 No value passed for parameter 'shorthand'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:62:63 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:62:79 Unresolved reference 'PARTICLE_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:64:35 Unresolved reference 'ColorTargetState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMaterials.kt:70:33 Argument type mismatch: actual type is 'RenderPipeline', but 'Function<OitStage?, RenderPipeline?>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleMotion.kt:94:22 Return type of 'fun <T> encode(ops: DynamicOps<T>): DataResult<??? (Unknown type for type parameter T)>' is not a subtype of the return type of the overridden member 'fun <T> encode(ops: DynamicOps<T>): DataResult<T>' defined in 'com.cobblemon.mod.common.api.codec.CodecMapped'.
@@ -989,33 +570,15 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleViewDirection.kt:89:57 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/snowstorm/ParticleViewDirection.kt:89:69 Argument type mismatch: actual type is 'DynamicOps<T#1 (of fun <T> encode)>', but 'DynamicOps<uninferred T (of fun <T : Any> encodeStart)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/SpawnCause.kt:28:42 Unresolved reference 'PLAYER'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/detail/PokemonHerdSpawnDetail.kt:23:31 Unresolved reference 'clamp'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/detail/PokemonHerdSpawnDetail.kt:135:44 Unresolved reference 'clamp'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/position/SpawnablePosition.kt:117:29 No value passed for parameter 'sectionZ'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/position/SpawnablePosition.kt:117:48 Argument type mismatch: actual type is 'ChunkPos', but 'Int' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/position/SpawnablePosition.kt:117:74 Argument type mismatch: actual type is '(??? (Unknown lambda parameter type)) -> ??? (Unknown lambda return type)', but 'Structure' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/spawning/position/SpawnablePosition.kt:117:76 Cannot infer type for value parameter 'structure'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/party/PlayerPartyStore.kt:69:39 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/party/PlayerPartyStore.kt:69:75 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/party/PlayerPartyStore.kt:222:47 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/party/PlayerPartyStore.kt:227:47 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/party/PlayerPartyStore.kt:230:47 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/party/PlayerPartyStore.kt:237:35 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/party/PlayerPartyStore.kt:237:71 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/player/adapter/NbtBackedPlayerData.kt:42:62 Argument type mismatch: actual type is 'CompoundTag?', but 'Tag' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/player/client/ClientPokedexManager.kt:42:106 Argument type mismatch: actual type is 'Map<Identifier, SpeciesDexRecord>', but 'MutableMap<Identifier, SpeciesDexRecord>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/player/client/ClientTMMoveManager.kt:33:17 Too many arguments for 'fun <T> FriendlyByteBuf.readCollection(reader: (FriendlyByteBuf) -> T): List<T>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/storage/player/client/ClientTMMoveManager.kt:37:37 Argument type mismatch: actual type is 'List<MutableSet<Identifier>>', but 'MutableSet<Identifier>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/text/Text.kt:49:28 Unresolved reference 'isColor' on receiver of type 'ChatFormatting'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/tms/TMMoveManager.kt:135:44 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/tms/TMMoveManager.kt:137:46 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/tms/TMMoveManager.kt:139:48 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/berry/BiomeDownfallGrowthFactor.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/berry/BiomeDownfallGrowthFactor.kt:29:16 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/berry/BiomeDownfallGrowthFactor.kt:41:35 Argument type mismatch: actual type is 'Double', but 'Regex' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/berry/BiomeTemperatureGrowthFactor.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/berry/BiomeTemperatureGrowthFactor.kt:28:16 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/berry/BiomeTemperatureGrowthFactor.kt:40:35 Argument type mismatch: actual type is 'Double', but 'Regex' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:55:92 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:56:13 Unresolved reference 'propertiesCodec'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/ActivatableDecorationBlock.kt:80:5 'codec' overrides nothing.
@@ -1379,7 +942,6 @@ fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokemonPastureBlockEntity.kt:86:62 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokemonPastureBlockEntity.kt:177:82 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokemonPastureBlockEntity.kt:183:45 Unresolved reference 'center' on receiver of type 'BlockPos'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/PokemonPastureBlockEntity.kt:212:51 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/RestorationTankBlockEntity.kt:56:38 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/TMMachineBlockEntity.kt:280:58 Argument type mismatch: actual type is 'HolderGetter.Provider', but 'HolderLookup.Provider' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/entity/TMMachineBlockEntity.kt:297:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
@@ -1412,12 +974,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/habitat/HabitatBlockEntity.kt:235:5 'getUpdateTag' overrides nothing. Potential signatures for overriding:
 fun getUpdateTag(registries: HolderGetter.Provider): CompoundTag
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:22:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:23:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:162:28 Unresolved reference 'BlockPredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:166:36 Unresolved reference 'BlockPredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:171:37 Unresolved reference 'BlockPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockBuilder.kt:174:28 Unresolved reference 'StatePropertiesPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockStructure.kt:141:57 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockStructure.kt:235:82 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/multiblock/FossilMultiblockStructure.kt:241:45 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:107:22 Cannot infer type for type parameter 'T1'. Specify it explicitly.
@@ -2749,9 +2308,8 @@ static fun forUI(sound: Holder<SoundEvent>): SimpleSoundInstance:
 static fun forUI(sound: Holder<SoundEvent>, pitch: Float, volume: Float): SimpleSoundInstance:
   No value passed for parameter 'volume'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/tmmachine/TypesScrollingWidget.kt:160:89 Argument type mismatch: actual type is 'SoundEvent', but 'Holder<SoundEvent>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/toast/CobblemonToast.kt:11:38 Unresolved reference 'RenderPipelines'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/toast/CobblemonToast.kt:81:28 Unresolved reference 'RenderPipelines'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/toast/CobblemonToast.kt:85:28 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/toast/CobblemonToast.kt:81:44 Unresolved reference 'GUI_TEXTURED'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/toast/CobblemonToast.kt:85:44 Unresolved reference 'GUI_TEXTURED'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/ModelWidget.kt:26:1 Class 'ModelWidget' is not abstract and does not implement abstract base class member:
 fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/gui/trade/ModelWidget.kt:37:5 'extractWidgetRenderState' overrides nothing. Potential signatures for overriding:
@@ -2820,8 +2378,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/settings/OpenCobblemonConfigEditorHandler.kt:18:79 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/storage/pc/ClosePCHandler.kt:24:20 Unresolved reference 'screen' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/net/storage/pc/ClosePCHandler.kt:28:25 Unresolved reference 'screen' on receiver of type 'Minecraft'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/pokedex/PokedexScannerRenderer.kt:34:31 Unresolved reference 'clamp'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/pokedex/PokedexScannerRenderer.kt:311:34 Unresolved reference 'clamp'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/ClientPlayerIcon.kt:101:19 None of the following candidates is applicable:
 
 fun mulPose(matrix: Matrix4fc): Unit:
@@ -2833,24 +2389,23 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:12:36 Unresolved reference 'BlendFunction'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:13:36 Unresolved reference 'ColorTargetState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:15:36 Unresolved reference 'DepthStencilState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:16:38 Unresolved reference 'RenderPipelines'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:29:68 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:29:84 Unresolved reference 'ENTITY_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:33:10 Unresolved reference 'withSampler' on receiver of type 'RenderPipeline.Builder'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:34:31 Unresolved reference 'ColorTargetState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:34:48 Unresolved reference 'BlendFunction'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:36:32 Unresolved reference 'DepthStencilState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:41:77 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:41:93 Unresolved reference 'ENTITY_EMISSIVE_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:45:10 Unresolved reference 'withSampler' on receiver of type 'RenderPipeline.Builder'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:46:31 Unresolved reference 'ColorTargetState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:46:48 Unresolved reference 'BlendFunction'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:48:32 Unresolved reference 'DepthStencilState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:53:65 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:53:81 Unresolved reference 'ENTITY_EMISSIVE_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:57:10 Unresolved reference 'withSampler' on receiver of type 'RenderPipeline.Builder'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:59:32 Unresolved reference 'DepthStencilState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:64:62 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:64:78 Unresolved reference 'GUI_TEXTURED_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:67:32 Unresolved reference 'DepthStencilState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:68:10 Unresolved reference 'build'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:72:56 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/CobblemonRenderPipelines.kt:72:72 Unresolved reference 'BLOCK_SNIPPET'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/RenderHelper.kt:34:38 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/RenderHelper.kt:272:13 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/RenderHelper.kt:289:17 None of the following candidates is applicable:
@@ -3179,11 +2734,10 @@ fun mulPose(matrix: Transformation): Unit:
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/generic/GenericBedrockRenderer.kt:45:37 Unresolved reference 'getBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:11:35 Unresolved reference 'GpuBuffer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:23:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:24:38 Unresolved reference 'RenderPipelines'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:119:18 Return type of 'fun pipeline(): RenderPipeline' is not a subtype of the return type of the overridden member 'fun pipeline(): GuiPipeline' defined in 'net.minecraft.client.renderer.state.gui.GuiElementRenderState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:150:30 Return type of 'fun pipeline(): RenderPipeline' is not a subtype of the return type of the overridden member 'fun pipeline(): GuiPipeline' defined in 'net.minecraft.client.renderer.state.gui.GuiElementRenderState'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:150:47 Unresolved reference 'RenderPipelines'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:167:32 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:150:63 Unresolved reference 'GUI'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:167:48 Unresolved reference 'GUI_TEXTURED'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:173:56 Function invocation 'textureView()' expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:173:85 Function invocation 'sampler()' expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/gui/CobblemonGuiRendering.kt:194:27 Unresolved reference 'MultiBufferSource'.
@@ -3424,7 +2978,6 @@ fun mulPose(matrix: Matrix4fc): Unit:
 fun mulPose(matrix: Transformation): Unit:
   Argument type mismatch: actual type is 'Quaternionf', but 'Transformation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:55:38 Unresolved reference 'MultiBufferSource'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:57:38 Unresolved reference 'RenderPipelines'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:62:46 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:178:25 Unresolved reference 'MultiBufferSource'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:252:17 Unresolved reference 'MultiBufferSource'.
@@ -3432,8 +2985,8 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:436:31 Unresolved reference 'DynamicTexture'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:439:52 Unresolved reference 'register' on receiver of type 'TextureManager'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:489:41 Unresolved reference 'getBuffer' on receiver of type 'Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:524:60 Unresolved reference 'RenderPipelines'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:526:42 Unresolved reference 'RenderPipelines'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:524:76 Unresolved reference 'ENTITY_TRANSLUCENT_CULL'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:526:58 Unresolved reference 'ENTITY_CUTOUT_CULL'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:529:41 Argument type mismatch: actual type is 'RenderPipeline', but 'Function<OitStage?, RenderPipeline?>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:533:14 Unresolved reference 'bufferSize' on receiver of type 'RenderSetup.RenderSetupBuilder'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.kt:804:21 None of the following candidates is applicable:
@@ -3657,12 +3210,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/d
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/boat/CobblemonBoatEntity.kt:105:5 'checkFallDamage' overrides nothing. Potential signatures for overriding:
 fun checkFallDamage(onGround: Boolean, onState: BlockState, pos: BlockPos): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/boat/CobblemonChestBoatEntity.kt:78:51 Too many arguments for 'fun chestVehicleDestroyed(source: DamageSource, level: ServerLevel): Unit'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/fishing/PokeRodFishingBobberEntity.kt:41:35 Unresolved reference 'CriteriaTriggers'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/fishing/PokeRodFishingBobberEntity.kt:613:50 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/fishing/PokeRodFishingBobberEntity.kt:614:21 Unresolved reference 'CriteriaTriggers'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/fishing/PokeRodFishingBobberEntity.kt:614:85 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/fishing/PokeRodFishingBobberEntity.kt:635:25 Unresolved reference 'CriteriaTriggers'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/fishing/PokeRodFishingBobberEntity.kt:830:51 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokeball/EmptyPokeBallEntity.kt:191:65 Unresolved reference 'WOOD_PLACE'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:766:107 Unresolved reference 'center' on receiver of type 'BlockPos'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/PokemonEntity.kt:770:21 Unresolved reference 'not' for operator '!'.
@@ -3699,8 +3246,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/e
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/sensors/SacLeavesSensor.kt:56:33 No value passed for parameter 'y'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/sensors/SacLeavesSensor.kt:56:33 No value passed for parameter 'z'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/sensors/SacLeavesSensor.kt:56:42 Argument type mismatch: actual type is 'BlockPos!', but 'Int' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/tasks/AttackHostileMobsTask.kt:20:43 Unresolved reference 'Slime'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/tasks/AttackHostileMobsTask.kt:51:71 Unresolved reference 'Slime'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/tasks/JumpOutOfWaterTask.kt:92:120 Unresolved reference 'blocksMotion' on receiver of type 'BlockState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/tasks/PokemonMeleeTask.kt:32:32 None of the following candidates is applicable:
 
@@ -3708,27 +3253,6 @@ fun swing(hand: InteractionHand, animation: SwingAnimation): Unit
 fun swing(hand: InteractionHand, animation: SwingAnimation, sendToSwingingEntity: Boolean): Boolean:
   No value passed for parameter 'sendToSwingingEntity'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/entity/pokemon/ai/tasks/PokemonMeleeTask.kt:32:32 No value passed for parameter 'animation'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:60:41 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:63:45 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:67:51 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:72:51 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:74:42 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:84:43 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:93:37 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:106:50 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:113:50 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:137:58 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:155:46 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:163:41 Cannot infer type for type parameter 'R'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:163:74 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:170:45 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:175:46 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:179:45 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:184:46 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:201:49 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:208:42 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:214:42 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/events/AdvancementHandler.kt:218:45 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/GemItem.kt:34:80 Unresolved reference 'placeSound' on receiver of type 'ResourceKey<BlockSoundSet>'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/GlowItem.kt:22:1 Class 'GlowItem' is not abstract and does not implement abstract member:
 fun tryApplyToSign(level: Level, sign: SignBlockEntity, slot: SignTextSlot, item: ItemStack, player: Player): Boolean
@@ -3740,7 +3264,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/i
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/MedicinalLeekItem.kt:33:30 Unresolved reference 'PlaceOnWaterBlockItem'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/VivichokeItem.kt:17:33 Unresolved reference 'PlaceOnWaterBlockItem'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/VivichokeItem.kt:24:30 Unresolved reference 'PlaceOnWaterBlockItem'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/battle/BagItemConvertible.kt:61:44 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/components/BaitEffectsComponent.kt:30:86 None of the following candidates is applicable:
 
 static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: Codec<V>): StreamCodec.CodecOperation<B, T, V>:
@@ -3854,9 +3377,6 @@ fun drop(all: Boolean): Unit:
   Too many arguments for 'fun drop(all: Boolean): Unit'.
   Argument type mismatch: actual type is 'ItemStack', but 'Boolean' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/interactive/PokerodItem.kt:168:26 No value passed for parameter 'prediction'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/interactive/PokerodItem.kt:225:57 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/interactive/ReviveItem.kt:84:64 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/interactive/ReviveItem.kt:103:60 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/interactive/SinisterTeaItem.kt:44:32 Unresolved reference 'isInstantenous' on receiver of type 'MobEffect'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/item/interactive/SinisterTeaItem.kt:45:97 Unresolved reference 'applyInstantenousEffect' on receiver of type 'MobEffect'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/loot/LootInjector.kt:19:64 Unresolved reference 'UniformGenerator'.
@@ -3876,8 +3396,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/n
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:95:11 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:96:59 Argument type mismatch: actual type is 'List<uninferred ??? (Unknown type for type parameter T)>', but 'Set<String>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/DexEvolutionDisplaySyncPacket.kt:96:91 Argument type mismatch: actual type is 'List<uninferred ??? (Unknown type for type parameter T)>', but 'Set<String>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/FossilRegistrySyncPacket.kt:38:27 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/FossilRegistrySyncPacket.kt:38:27 Argument type mismatch: actual type is 'List<uninferred T (of fun <T> emptyList)>', but 'List<??? (Unresolved qualified name: ItemPredicate)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/SpawnBaitRegistrySyncPacket.kt:26:32 Unresolved reference 'encode'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/data/SpawnBaitRegistrySyncPacket.kt:31:43 Unresolved reference 'decode'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/net/messages/client/storage/party/SetPartyPokemonPacket.kt:38:62 Unresolved reference 'registryAccess' on receiver of type 'RegistryFriendlyByteBuf'.
@@ -3917,14 +3435,6 @@ static fun <T : Any, B : ByteBuf, V : Any> fromCodec(ops: DynamicOps<T>, codec: 
 
 static fun <T : Any> fromCodec(codec: Codec<T>, accounter: Supplier<NbtAccounter>): StreamCodec<ByteBuf, T>:
   No value passed for parameter 'accounter'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:155:31 Unresolved reference 'clamp'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:188:28 Unresolved reference 'clamp'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:214:28 Unresolved reference 'clamp'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:268:24 Unresolved reference 'clamp'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:285:24 Unresolved reference 'clamp'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:299:24 Unresolved reference 'clamp'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:322:32 Unresolved reference 'clamp'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:632:33 Unresolved reference 'clamp'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:842:27 No value passed for parameter 'sendToSwingingEntity'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:842:60 Argument type mismatch: actual type is 'Boolean', but 'SwingAnimation' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:1435:41 Type argument is not within its bounds: type parameter 'T#2 (of interface DynamicOps<T : Any>)' must be subtype of 'Any', but actual: 'T#1 (of fun <T> saveTo)'.
@@ -3943,52 +3453,9 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/p
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:2381:33 Argument type mismatch: actual type is 'DynamicOps<T#1 (of fun <T> loadFrom)>', but 'DynamicOps<uninferred T (of fun <T : Any> decode)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/Pokemon.kt:2381:38 Argument type mismatch: actual type is 'T (of fun <T> loadFrom)', but 'Any' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/activestate/PokemonState.kt:208:75 Unresolved reference 'CANDLE_FALL'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/adapters/CobbledRequirementAdapter.kt:23:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/adapters/CobbledRequirementAdapter.kt:80:14 Inapplicable candidate(s): fun registerTypeAdapter(p0: Type!, p1: Any!): GsonBuilder!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/adapters/CobbledRequirementAdapter.kt:80:34 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/adapters/CobbledRequirementAdapter.kt:80:55 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/adapters/CobbledRequirementAdapter.kt:80:55 Candidate 'val <T> KClass<T>.java: Class<T>' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/ai/OmniPathNodeMaker.kt:143:209 Unresolved reference 'TRAPDOOR'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:20:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:22:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:39:1 Class 'LegacyItemConditionWrapperAdapter' is not abstract and does not implement abstract member:
-fun serialize(p0: T!, p1: Type!, p2: JsonSerializationContext!): JsonElement!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:40:24 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:40:55 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:48:32 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:48:51 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:50:102 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:52:78 Unresolved reference 'build'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:58:36 Unresolved reference 'NbtPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:58:120 Unresolved reference 'first' on receiver of type 'MatchGroup?'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:61:22 Unresolved reference 'withComponents'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:61:64 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:68:5 'serialize' overrides nothing. Potential signatures for overriding:
-fun serialize(p0: ??? (Unresolved qualified name: ItemPredicate)!, p1: Type!, p2: JsonSerializationContext!): JsonElement!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:68:33 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:72:52 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:74:23 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:76:14 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:83:30 Cannot infer type for type parameter 'U'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:83:34 Cannot infer type for type parameter 'U'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:97:40 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:97:69 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:100:16 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/adapters/LegacyItemConditionWrapperAdapter.kt:100:124 Unresolved reference 'components'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/variants/ItemInteractionEvolution.kt:17:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/variants/ItemInteractionEvolution.kt:34:35 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/variants/ItemInteractionEvolution.kt:40:71 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/variants/ItemInteractionEvolution.kt:45:27 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/evolution/variants/ItemInteractionEvolution.kt:53:113 Unresolved reference 'test'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/requirements/HeldItemRequirement.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/requirements/HeldItemRequirement.kt:23:46 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/requirements/HeldItemRequirement.kt:25:26 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/requirements/HeldItemRequirement.kt:27:72 Unresolved reference 'test'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/requirements/OwnerHoldsItemRequirement.kt:14:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/requirements/OwnerHoldsItemRequirement.kt:26:52 Unresolved reference 'ItemPredicate'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/pokemon/requirements/OwnerHoldsItemRequirement.kt:44:30 Unresolved reference 'test'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/sherds/CobblemonSherds.kt:53:42 Unresolved reference 'DECORATED_POT_PATTERN'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/starter/CobbledStarterHandler.kt:79:44 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:27 No value passed for parameter 'y'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:27 No value passed for parameter 'z'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/EntityExtensions.kt:271:36 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
@@ -4024,19 +3491,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/u
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:26:38 Argument type mismatch: actual type is 'Codec<T (of class CodecBackedAdapter<T>)>', but 'Decoder<uninferred E (of fun <E : Any> withDecoder)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:38:26 Cannot infer type for type parameter 'E'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/CodecBackedAdapter.kt:38:38 Argument type mismatch: actual type is 'Codec<T (of class CodecBackedAdapter<T>)>', but 'Encoder<uninferred E (of fun <E : Any> withEncoder)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:13:35 Unresolved reference 'criterion'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:22:1 Object 'FloatNumberRangeAdapter' is not abstract and does not implement abstract member:
-fun serialize(p0: T!, p1: Type!, p2: JsonSerializationContext!): JsonElement!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:22:51 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:22:89 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:23:102 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:24:16 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:24:92 Unresolved reference 'first' on receiver of type 'MatchGroup?'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:26:5 'serialize' overrides nothing. Potential signatures for overriding:
-fun serialize(p0: ??? (Unresolved qualified name: MinMaxBounds.Doubles)!, p1: Type!, p2: JsonSerializationContext!): JsonElement!
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:26:35 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:27:16 Unresolved reference 'MinMaxBounds'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/adapters/FloatNumberRangeAdapter.kt:27:16 Return type mismatch: expected 'JsonElement', actual 'MatchGroup?'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:18:15 Type argument is not within its bounds: type parameter 'A (of interface Codec<A : Any>)' must be subtype of 'Any', but actual: 'T (of fun <T> Codec<T>.kotlinOptionalFieldOf)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:18:64 Type argument is not within its bounds: type parameter 'A (of class MapCodec<A : Any>)' must be subtype of 'Any', but actual: 'T? (of fun <T> Codec<T>.kotlinOptionalFieldOf)'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/util/codec/CodecUtils.kt:19:18 Inapplicable candidate(s): static fun <F : Any> optionalField(p0: String, p1: Codec<F>, p2: Boolean): MapCodec<Optional<F>>
@@ -4325,7 +3779,29 @@ fun <A : ArgumentType<*>, T : ??? (Unresolved qualified name: ArgumentTypeInfo)>
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:341:44 Unresolved reference 'ArgumentTypeInfo'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:341:160 Unresolved reference 'ArgumentTypeInfo'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:342:9 Unresolved reference 'ArgumentTypeRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:349:42 Unresolved reference 'CriterionTrigger'.
+e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:356:22 None of the following candidates is applicable:
+
+static fun <T : Any> register(registry: Registry<in T>, name: String, value: T): T:
+  Argument type mismatch: actual type is 'Identifier', but 'String' was expected.
+  Argument type mismatch: actual type is 'MapCodec<CapturedType(out EntitySubPredicate)>', but 'Codec<out EntitySubPredicate>' was expected.
+
+static fun <T : Any> register(registry: WritableRegistry<in T>, name: String, value: T): T:
+  Argument type mismatch: actual type is 'Registry<Codec<out EntitySubPredicate>>', but 'WritableRegistry<in uninferred T (of fun <T : Any> register)>' was expected.
+  Argument type mismatch: actual type is 'Identifier', but 'String' was expected.
+
+static fun <V : Any, T : V> register(registry: Registry<V>, location: Identifier, value: T): T:
+  Argument type mismatch: actual type is 'MapCodec<CapturedType(out EntitySubPredicate)>', but 'Codec<out EntitySubPredicate>' was expected.
+
+static fun <V : Any, T : V> register(registry: WritableRegistry<V>, location: Identifier, value: T): T:
+  Argument type mismatch: actual type is 'Registry<Codec<out EntitySubPredicate>>', but 'WritableRegistry<uninferred V (of fun <V : Any, T : V> register)>' was expected.
+
+static fun <V : Any, T : V> register(registry: Registry<V>, key: ResourceKey<V>, value: T): T:
+  Argument type mismatch: actual type is 'Identifier', but 'ResourceKey<uninferred V (of fun <V : Any, T : V> register)>' was expected.
+  Argument type mismatch: actual type is 'MapCodec<CapturedType(out EntitySubPredicate)>', but 'Codec<out EntitySubPredicate>' was expected.
+
+static fun <V : Any, T : V> register(registry: WritableRegistry<V>, key: ResourceKey<V>, value: T): T:
+  Argument type mismatch: actual type is 'Registry<Codec<out EntitySubPredicate>>', but 'WritableRegistry<uninferred V (of fun <V : Any, T : V> register)>' was expected.
+  Argument type mismatch: actual type is 'Identifier', but 'ResourceKey<uninferred V (of fun <V : Any, T : V> register)>' was expected.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:374:9 Unresolved reference 'CompostableRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:51:52 Unresolved reference 'BlockEntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:52:52 Unresolved reference 'EntityRendererRegistry'.
@@ -4334,7 +3810,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/c
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:150:94 Unresolved reference 'renderBuffers' on receiver of type 'Minecraft'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:168:9 Unresolved reference 'BlockEntityRendererRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/client/CobblemonFabricClient.kt:172:9 Unresolved reference 'EntityRendererRegistry'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:16:35 Unresolved reference 'criterion'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:22:47 Unresolved reference 'IntRange'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:31:58 Unresolved reference 'LootItemBlockStatePropertyCondition'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:32:64 Unresolved reference 'ConstantValue'.
@@ -4342,7 +3817,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/d
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:66:41 Unresolved reference 'UniformGenerator'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:73:68 Unresolved reference 'upperBound'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:96:33 Unresolved reference 'LootItemBlockStatePropertyCondition'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:99:41 Unresolved reference 'StatePropertiesPredicate'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:103:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:103:34 Candidate 'fun <T> T.apply(block: T.() -> Unit): T' is inapplicable because of a receiver type mismatch.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/data/generator/providers/TypeGemsLootTableProvider.kt:105:41 Unresolved reference 'UniformGenerator'.
@@ -4423,9 +3897,6 @@ static fun check(p0: GameProfile, p1: String, p2: Boolean): CompletableFuture<Bo
 static fun check(p0: NameAndId, p1: String, p2: Boolean): CompletableFuture<Boolean!>!:
   Argument type mismatch: actual type is 'CommandSourceStack', but 'NameAndId' was expected.
   Argument type mismatch: actual type is 'Int', but 'Boolean' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/ludichat/cobbreeding/Cobbreeding.kt:136:37 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/ludichat/cobbreeding/Cobbreeding.kt:143:51 Unresolved reference 'trigger'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/ludichat/cobbreeding/Cobbreeding.kt:147:42 Unresolved reference 'trigger'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/ludichat/cobbreeding/gui/PastureBreedingButton.kt:23:1 Class 'PastureBreedingButton' is not abstract and does not implement abstract base class member:
 fun extractWidgetRenderState(graphics: GuiGraphicsExtractor): Unit
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/ludichat/cobbreeding/gui/PastureBreedingButton.kt:46:5 'extractWidgetRenderState' overrides nothing. Potential signatures for overriding:
@@ -4476,6 +3947,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 51s
+BUILD FAILED in 50s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1

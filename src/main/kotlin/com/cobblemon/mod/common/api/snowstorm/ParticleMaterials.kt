@@ -21,7 +21,7 @@ import net.minecraft.client.Camera
 import net.minecraft.client.particle.ParticleEngine
 import net.minecraft.client.particle.ParticleGroup
 import net.minecraft.client.particle.ParticleRenderType
-import net.minecraft.client.renderer.RenderPipelines
+import net.minecraft.client.renderer.pipeline.RenderPipelines
 import net.minecraft.client.renderer.SubmitNodeCollector
 import net.minecraft.client.renderer.culling.Frustum
 import net.minecraft.client.renderer.rendertype.RenderSetup

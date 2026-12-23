@@ -31,7 +31,7 @@ import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.GuiGraphicsExtractor
 import net.minecraft.network.chat.MutableComponent
 import net.minecraft.resources.Identifier
-import net.minecraft.util.Mth.clamp
+import com.cobblemon.mod.common.util.clamp
 import org.joml.Quaternionf
 import kotlin.math.*
 import org.joml.Matrix3x2fStack

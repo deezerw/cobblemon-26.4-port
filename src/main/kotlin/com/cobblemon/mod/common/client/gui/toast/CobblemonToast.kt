@@ -8,7 +8,7 @@
 
 package com.cobblemon.mod.common.client.gui.toast
 
-import net.minecraft.client.renderer.RenderPipelines
+import net.minecraft.client.renderer.pipeline.RenderPipelines
 import com.cobblemon.mod.common.net.messages.client.toast.ToastPacket
 import com.cobblemon.mod.common.api.gui.legacyTextColour
 import net.fabricmc.api.EnvType

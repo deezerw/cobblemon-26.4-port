@@ -54,7 +54,7 @@ import net.minecraft.util.Util
 import net.minecraft.client.model.geom.ModelPart
 import net.minecraft.client.renderer.MultiBufferSource
 import net.minecraft.client.Minecraft
-import net.minecraft.client.renderer.RenderPipelines
+import net.minecraft.client.renderer.pipeline.RenderPipelines
 import net.minecraft.client.renderer.rendertype.RenderSetup
 import com.cobblemon.mod.common.client.render.CobblemonRenderPipelines
 import com.cobblemon.mod.common.util.cobblemonResource
