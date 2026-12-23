@@ -439,7 +439,7 @@ fun Player.giveOrDropItemStack(stack: ItemStack, playSound: Boolean = true) {
         }
         this.containerMenu.broadcastChanges()
     } else {
-        this.drop(stack, false)?.let { itemEntity ->
+        this.drop(stack, false, net.minecraft.util.Prediction.SERVER_ONLY)?.let { itemEntity ->
             itemEntity.setNoPickUpDelay()
             itemEntity.setTarget(this.uuid)
         }

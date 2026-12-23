@@ -205,7 +205,7 @@ class ShoulderedState() : ActivePokemonState() {
         val player = playerUUID.getPlayer() ?: return
         val nbt = if (isLeftShoulder) player.shoulderEntityLeft else player.shoulderEntityRight
         if (this.isShoulderedPokemon(nbt)) {
-            player.level().playSoundServer(player.position(), SoundEvents.CANDLE_FALL)
+            player.level().playSoundServer(player.position(), SoundEvents.CANDLE_EXTINGUISH)
             if (isLeftShoulder) {
                 player.shoulderEntityLeft = CompoundTag()
             } else {

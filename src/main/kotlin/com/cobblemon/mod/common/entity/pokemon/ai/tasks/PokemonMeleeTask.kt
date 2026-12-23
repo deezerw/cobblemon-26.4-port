@@ -29,7 +29,7 @@ object PokemonMeleeTask {
                     val livingEntity = context.get(attackTarget)
                     if (entity.isWithinMeleeAttackRange(livingEntity) && context.get(visibleMobs).contains(livingEntity)) {
                         lookTarget.set(EntityTracker(livingEntity, true))
-                        entity.swing(InteractionHand.MAIN_HAND)
+                        entity.swing(InteractionHand.MAIN_HAND, net.minecraft.world.item.component.SwingAnimation.DEFAULT, false)
                         entity.doHurtTarget(entity.level() as net.minecraft.server.level.ServerLevel, livingEntity)
                         attackCooldown.setWithExpiry(true, cooldownBetweenAttacks.toLong())
                         return@Trigger true

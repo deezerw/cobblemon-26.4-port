@@ -110,7 +110,7 @@ class SaccharineLogBlock(properties: Properties) : RotatedPillarBlock(properties
 
                 // Give glass bottle
                 val glassBottle = ItemStack(Items.GLASS_BOTTLE)
-                if (!player.addItem(glassBottle)) player.drop(glassBottle, false)
+                if (!player.addItem(glassBottle)) player.drop(glassBottle, false, net.minecraft.util.Prediction.SERVER_ONLY)
             }
         }
     }

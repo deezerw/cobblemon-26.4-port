@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.entity
 
+import net.minecraft.world.item.component.SwingAnimation
 import com.bedrockk.molang.runtime.struct.QueryStruct
 import com.bedrockk.molang.runtime.value.DoubleValue
 import com.bedrockk.molang.runtime.value.StringValue
@@ -167,7 +168,7 @@ class PokemonClientDelegate : PosableState(), PokemonSideDelegate {
                                         newOffset = newOffset.scale((distance / 10.0) * 5)
                                         soundPos = currentEntity.position().add(newOffset)
                                     }
-                                    it.swing(it.usedItemHand ?: InteractionHand.MAIN_HAND)
+                                    it.swing(it.usedItemHand ?: InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, false)
                                 }
                             }
                             val client = Minecraft.getInstance()

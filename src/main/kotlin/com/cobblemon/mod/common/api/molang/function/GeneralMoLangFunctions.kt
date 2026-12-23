@@ -116,7 +116,7 @@ object GeneralMoLangFunctions {
         functions["run_command"] = { params ->
             val command = params.getString(0)
             try {
-                server()!!.commands.performPrefixedCommand(server()!!.createCommandSourceStack(), command)
+                server()!!.commands.performPrefixedCommand(server()!!.createCommandSourceStack()!!, command)
             } catch (_: NullPointerException) {
                 DoubleValue.ZERO
             }

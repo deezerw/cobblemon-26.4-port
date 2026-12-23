@@ -140,7 +140,7 @@ class OmniPathNodeMaker : NullableNodeEvaluator() {
                 node = null
             }
             if (pathType2 != PathType.WALKABLE) {
-                if ((node == null || node.costMalus < 0.0f) && verticalDeltaLimit > 0 && (pathType2 != PathType.FENCE || canWalkOverFences()) && pathType2 != PathType.UNPASSABLE_RAIL && pathType2 != PathType.TRAPDOOR && pathType2 != PathType.POWDER_SNOW) {
+                if ((node == null || node.costMalus < 0.0f) && verticalDeltaLimit > 0 && (pathType2 != PathType.FENCE || canWalkOverFences()) && pathType2 != PathType.UNPASSABLE_RAIL && pathType2 != PathType.POWDER_SNOW) {
                     node = this.tryJumpOn(
                         x,
                         y,

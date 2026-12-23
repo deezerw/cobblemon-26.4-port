@@ -38,7 +38,7 @@ abstract class NbtBackedPlayerData<T : InstancedPlayerData>(
 
     override fun load(uuid: UUID): T {
         return loadWithFallback(uuid) {
-            val input = NbtIo.read(it.toPath())
+            val input = NbtIo.read(it.toPath())!!
             val decodeResult = codec.decode(NbtOps.INSTANCE, input)
             decodeResult.getOrThrow {
                 Cobblemon.LOGGER.error("Error decoding $subfolder for player uuid $uuid")

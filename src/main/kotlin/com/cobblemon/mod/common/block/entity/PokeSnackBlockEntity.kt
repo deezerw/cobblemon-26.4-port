@@ -313,7 +313,7 @@ open class PokeSnackBlockEntity(pos: BlockPos, state: BlockState) :
 
         if (tag.contains(DataKeys.BAIT_EFFECTS)) {
             CobblemonItemComponents.BAIT_EFFECTS.codec()
-                ?.parse(NbtOps.INSTANCE, tag.get(DataKeys.BAIT_EFFECTS))
+                ?.parse(NbtOps.INSTANCE, tag.get(DataKeys.BAIT_EFFECTS)!!)
                 ?.result()
                 ?.ifPresent { component ->
                     baitEffectsComponent = component
@@ -322,7 +322,7 @@ open class PokeSnackBlockEntity(pos: BlockPos, state: BlockState) :
 
         if (tag.contains(DataKeys.INGREDIENTS)) {
             CobblemonItemComponents.INGREDIENT.codec()
-                ?.parse(NbtOps.INSTANCE, tag.get(DataKeys.INGREDIENTS))
+                ?.parse(NbtOps.INSTANCE, tag.get(DataKeys.INGREDIENTS)!!)
                 ?.result()
                 ?.ifPresent { component ->
                     ingredientComponent = component

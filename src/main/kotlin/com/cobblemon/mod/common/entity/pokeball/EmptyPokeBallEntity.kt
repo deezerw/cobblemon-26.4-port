@@ -189,7 +189,7 @@ class EmptyPokeBallEntity : ThrowableItemProjectile, PosableEntity, WaterDragMod
             if (level().isServerSide()) {
                 super.onHitBlock(hitResult)
                 level().sendParticlesServer(ParticleTypes.CLOUD, hitResult.location, 2, hitResult.location.subtract(position()).normalize().scale(-0.1), 0.0)
-                level().playSoundServer(position(), vanillaSound("block.wood.place"), pitch = 2.5F)
+                level().playSoundServer(position(), vanillaSound("block.wood.place").value(), pitch = 2.5F)
                 discard()
                 val player = getOwner() as? ServerPlayer
                 if (player?.isCreative == false) {

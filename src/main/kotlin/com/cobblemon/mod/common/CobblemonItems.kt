@@ -292,7 +292,7 @@ object CobblemonItems : PlatformRegistry<Registry<Item>, ResourceKey<Registry<It
     @JvmField
     val APRICORN_SIGN = this.create("apricorn_sign", { StandingAndWallBlockItem(CobblemonBlocks.APRICORN_SIGN, CobblemonBlocks.APRICORN_WALL_SIGN, Direction.DOWN, Item.Properties().stacksTo(16).overrideDescription(CobblemonBlocks.APRICORN_SIGN.descriptionId)) })
     @JvmField
-    val APRICORN_HANGING_SIGN = this.create("apricorn_hanging_sign", { HangingSignItem(CobblemonBlocks.APRICORN_HANGING_SIGN, CobblemonBlocks.APRICORN_WALL_HANGING_SIGN, Direction.DOWN, Item.Properties().stacksTo(16).overrideDescription(CobblemonBlocks.APRICORN_HANGING_SIGN.descriptionId)) })
+    val APRICORN_HANGING_SIGN = this.create("apricorn_hanging_sign", { HangingSignItem(CobblemonBlocks.APRICORN_HANGING_SIGN, CobblemonBlocks.APRICORN_WALL_HANGING_SIGN, Item.Properties().stacksTo(16).overrideDescription(CobblemonBlocks.APRICORN_HANGING_SIGN.descriptionId)) })
     @JvmField
     val GILDED_CHEST = this.create("gilded_chest", { BlockItem(CobblemonBlocks.GILDED_CHEST, Item.Properties().overrideDescription(CobblemonBlocks.GILDED_CHEST.descriptionId)) })
     @JvmField
@@ -349,7 +349,7 @@ object CobblemonItems : PlatformRegistry<Registry<Item>, ResourceKey<Registry<It
     @JvmField
     val SACCHARINE_SIGN = this.create("saccharine_sign", { StandingAndWallBlockItem(CobblemonBlocks.SACCHARINE_SIGN, CobblemonBlocks.SACCHARINE_WALL_SIGN, Direction.DOWN, Item.Properties().stacksTo(16).overrideDescription(CobblemonBlocks.SACCHARINE_SIGN.descriptionId)) })
     @JvmField
-    val SACCHARINE_HANGING_SIGN = this.create("saccharine_hanging_sign", { HangingSignItem(CobblemonBlocks.SACCHARINE_HANGING_SIGN, CobblemonBlocks.SACCHARINE_WALL_HANGING_SIGN, Direction.DOWN, Item.Properties().stacksTo(16).overrideDescription(CobblemonBlocks.SACCHARINE_HANGING_SIGN.descriptionId)) })
+    val SACCHARINE_HANGING_SIGN = this.create("saccharine_hanging_sign", { HangingSignItem(CobblemonBlocks.SACCHARINE_HANGING_SIGN, CobblemonBlocks.SACCHARINE_WALL_HANGING_SIGN, Item.Properties().stacksTo(16).overrideDescription(CobblemonBlocks.SACCHARINE_HANGING_SIGN.descriptionId)) })
     @JvmField
     val SACCHARINE_SAPLING = compostableBlockItem("saccharine_sapling", CobblemonBlocks.SACCHARINE_SAPLING, 0.30f)
 

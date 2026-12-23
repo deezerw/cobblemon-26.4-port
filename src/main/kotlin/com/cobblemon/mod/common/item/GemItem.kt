@@ -31,7 +31,7 @@ class GemItem(settings: Properties, val block: Block): Item(settings) {
             if (!world.getBlockState(pos.relative(direction)).isAir) return InteractionResult.FAIL
             context.itemInHand.consume(1, context.player)
             world.setBlockAndUpdate(pos.relative(direction), block.defaultBlockState().setValue(DirectionalBlock.FACING, direction).setValue(TypeGemClusterBlock.STAGE, 1))
-            world.playSound(null, pos, CobblemonSounds.TYPE_GEM_CLUSTER_SOUNDS.placeSound, SoundSource.BLOCKS)
+            world.playSound(null, pos, vanillaSound("block.amethyst_cluster.place").value(), SoundSource.BLOCKS)
             return InteractionResult.SUCCESS
         }
 

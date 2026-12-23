@@ -165,7 +165,7 @@ class PokerodItem(val pokeRodId: Identifier, settings: Properties) : FishingRodI
                 val baitStack = getBaitStackOnRod(itemStack)
 
                 if (baitStack != ItemStack.EMPTY && offHandItem.item != baitStack.item) {
-                    user.drop(baitStack, true) // Drop the full stack
+                    user.drop(baitStack, true, net.minecraft.util.Prediction.SERVER_ONLY) // Drop the full stack
 
                     // apply single bait item from offhand
                     val singleBait = offHandItem.copy()

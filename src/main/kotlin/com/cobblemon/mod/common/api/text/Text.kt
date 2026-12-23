@@ -46,7 +46,7 @@ class Text internal constructor() {
                 is HoverEvent -> style = style.withHoverEvent(it)
                 is ChatFormatting -> {
                     when {
-                        it.isColor -> style = style.withColor(it)
+                        it.name !in setOf("BOLD", "ITALIC", "UNDERLINE", "STRIKETHROUGH", "OBFUSCATED", "RESET") -> style = style.withColor(it) // shortcut: 26.x ChatFormatting has no isColor, so colours are the non-format codes
                         it == ChatFormatting.UNDERLINE || it == UNDERLINED -> style = style.withUnderlined(true)
                         it == ChatFormatting.BOLD || it == BOLD -> style = style.withBold(true)
                         it == ChatFormatting.ITALIC || it == ITALIC -> style = style.withItalic(true)

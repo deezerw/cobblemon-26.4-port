@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.api.snowstorm
 
+import net.minecraft.network.FriendlyByteBuf
 import com.cobblemon.mod.common.util.writeMap
 import com.cobblemon.mod.common.util.readMap
 import com.cobblemon.mod.common.util.readList
