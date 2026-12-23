@@ -19,15 +19,13 @@
             "is_sneaking": false
           }
         },
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "cobblemon:pokemon"
-            }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "cobblemon:pokemon"
           }
-        ],
+        },
         "item": {
           "items": "minecraft:bucket"
         }
@@ -41,15 +39,13 @@
             "is_sneaking": false
           }
         },
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "cobblemon:pokemon"
-            }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "cobblemon:pokemon"
           }
-        ],
+        },
         "item": {
           "items": "minecraft:shears"
         }
@@ -63,15 +59,13 @@
             "is_sneaking": false
           }
         },
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "cobblemon:pokemon"
-            }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "cobblemon:pokemon"
           }
-        ],
+        },
         "item": {
           "items": "minecraft:glass_bottle"
         }
@@ -85,15 +79,13 @@
             "is_sneaking": false
           }
         },
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "cobblemon:pokemon"
-            }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "cobblemon:pokemon"
           }
-        ],
+        },
         "item": {
           "items": "minecraft:brush"
         }
@@ -107,15 +99,13 @@
             "is_sneaking": false
           }
         },
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "cobblemon:pokemon"
-            }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "cobblemon:pokemon"
           }
-        ],
+        },
         "item": {
           "items": "minecraft:bone_meal"
         }
@@ -129,15 +119,13 @@
             "is_sneaking": false
           }
         },
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "cobblemon:pokemon"
-            }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "cobblemon:pokemon"
           }
-        ],
+        },
         "item": {
           "items": "minecraft:bowl"
         }

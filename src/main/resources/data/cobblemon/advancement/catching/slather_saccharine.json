@@ -15,23 +15,24 @@
     "slather_honey": {
       "trigger": "minecraft:item_used_on_block",
       "conditions": {
-        "location": [
-          {
-            "condition": "minecraft:all_of",
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": {
+            "type": "minecraft:all_of",
             "terms": [
               {
-                "condition": "minecraft:match_tool",
+                "type": "minecraft:match_tool",
                 "predicate": {
                   "items": "minecraft:honey_bottle"
                 }
               },
               {
-                "condition": "minecraft:block_state_property",
+                "type": "minecraft:block_state_property",
                 "block": "cobblemon:saccharine_log_slathered"
               }
             ]
           }
-        ]
+        }
       }
     }
   },

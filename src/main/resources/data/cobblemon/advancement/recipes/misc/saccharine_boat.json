@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "cobblemon:saccharine_boat"
+        "recipes": "cobblemon:saccharine_boat"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

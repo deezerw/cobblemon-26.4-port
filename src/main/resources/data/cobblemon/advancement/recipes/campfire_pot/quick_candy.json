@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "cobblemon:campfire_pot/quick_candy"
+        "recipes": "cobblemon:campfire_pot/quick_candy"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
