@@ -34,7 +34,7 @@ class HeightRangeStructureProcessor(
 	val minOffset: Int,
 	val maxOffset: Int,
 	val reference: HeightReference = HeightReference.SEA_LEVEL
-) : StructureProcessor() {
+) : StructureProcessor {
 
 	fun isValidPlacement(
 		chunkGenerator: ChunkGenerator,
@@ -50,12 +50,12 @@ class HeightRangeStructureProcessor(
 		world: LevelReader,
 		pos: BlockPos,
 		pivot: BlockPos,
-		originalBlockInfo: StructureTemplate.StructureBlockInfo,
+		originalPos: BlockPos,
 		currentBlockInfo: StructureTemplate.StructureBlockInfo,
 		data: StructurePlaceSettings
 	): StructureTemplate.StructureBlockInfo = currentBlockInfo
 
-	override fun getType() = CobblemonProcessorTypes.HEIGHT_RANGE
+	override fun codec(): MapCodec<out StructureProcessor> = CobblemonProcessorTypes.HEIGHT_RANGE
 
 	enum class HeightReference(private val id: String, private val type: Heightmap.Types?) {
 		SEA_LEVEL("sea_level", null),
@@ -77,7 +77,7 @@ class HeightRangeStructureProcessor(
 			return if (this == SEA_LEVEL) {
 				chunkGenerator.seaLevel
 			} else {
-				chunkGenerator.getBaseHeight(pos.x, pos.z, type ?: Heightmap.Types.WORLD_SURFACE_WG, heightAccessor, randomState)
+				chunkGenerator.getFirstFreeHeight(pos.x, pos.z, type ?: Heightmap.Types.WORLD_SURFACE_WG, heightAccessor, randomState) // shortcut: 1.21.1 getBaseHeight, the nearest 26.x equivalent
 			}
 		}
 

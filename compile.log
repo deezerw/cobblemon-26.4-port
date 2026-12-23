@@ -46,8 +46,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/a
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:28 No value passed for parameter 'y'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:28 No value passed for parameter 'z'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/ai/config/task/SwitchToSleepOnTrainerBedTaskConfig.kt:63:37 Argument type mismatch: actual type is 'BlockPos', but 'Int' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:21:51 Unresolved reference 'ConfiguredFeature'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/apricorn/Apricorn.kt:89:42 Unresolved reference 'ConfiguredFeature'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/cooking/effects/CleanseAllEffect.kt:19:5 'isInstantenous' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/cooking/effects/CleanseAllEffect.kt:20:5 'applyInstantenousEffect' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/api/cooking/effects/CleanseNegativeEffect.kt:19:5 'isInstantenous' overrides nothing.
@@ -202,18 +200,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/b
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/general/MintLitterBlock.kt:46:63 One type argument expected for 'fun <T : Comparable<T>> setValue(property: Property<T>, value: T): BlockState'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/general/MintLitterBlock.kt:96:16 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/general/MintLitterBlock.kt:97:17 Argument type mismatch: actual type is 'MapCodec<BlockBehaviour.Properties>', but 'App<RecordCodecBuilder.Mu<MintLitterBlock>, uninferred T1 (of fun <T1 : Any> group)>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/ApricornTreeGrower.kt:16:5 Argument type mismatch: actual type is 'String', but 'WeightedList<ResourceKey<Feature>>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/ApricornTreeGrower.kt:17:5 Argument type mismatch: actual type is 'Optional<uninferred T (of fun <T : Any!> empty) & Any>', but 'WeightedList<ResourceKey<Feature>>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/ApricornTreeGrower.kt:17:14 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/ApricornTreeGrower.kt:18:5 Argument type mismatch: actual type is 'Optional<ResourceKey<??? (Unresolved qualified name: ConfiguredFeature)*>>', but 'WeightedList<ResourceKey<Feature>>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/ApricornTreeGrower.kt:19:5 Argument type mismatch: actual type is 'Optional<uninferred T (of fun <T : Any!> empty) & Any>', but 'ResourceKey<Feature>?' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/ApricornTreeGrower.kt:19:14 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:16:9 Argument type mismatch: actual type is 'String', but 'WeightedList<ResourceKey<Feature>>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:17:9 Argument type mismatch: actual type is 'Optional<uninferred T (of fun <T : Any!> empty) & Any>', but 'WeightedList<ResourceKey<Feature>>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:17:18 Cannot infer type for type parameter 'T'. Specify it explicitly.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:18:9 Argument type mismatch: actual type is 'Optional<ResourceKey<Feature>>', but 'WeightedList<ResourceKey<Feature>>' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:19:9 Argument type mismatch: actual type is 'Optional<uninferred T (of fun <T : Any!> empty) & Any>', but 'ResourceKey<Feature>?' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/grower/SaccharineTreeGrower.kt:19:18 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:108:22 Cannot infer type for type parameter 'T1'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:109:28 Unresolved reference 'CODEC'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/block/tmmachine/TMMachineBlock.kt:109:71 Unresolved reference 'properties'.
@@ -508,8 +494,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/w
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/BerryGroveFeature.kt:66:11 Unresolved reference 'value'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:226:23 Cannot infer type for type parameter 'T'. Specify it explicitly.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/SaccharineTreeFeature.kt:226:59 Unresolved reference 'BEEHIVE'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ore/CobblemonOreConfiguredFeatures.kt:14:51 Unresolved reference 'ConfiguredFeature'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/ore/CobblemonOreConfiguredFeatures.kt:44:45 Unresolved reference 'ConfiguredFeature'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:42:93 Unresolved reference 'structureManager' on receiver of type 'MinecraftServer'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/feature/structure/CobblemonFeature.kt:44:38 Unresolved reference 'getOrCreate' on receiver of type 'StructureTemplateManager'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/placementmodifier/CobblemonPlacementModifiers.kt:16:53 Unresolved reference 'PlacementModifierType'.
@@ -525,23 +509,6 @@ e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/w
 fun test(p0: T, p1: U): Boolean
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/predicate/BiomePredicate.kt:33:5 'test' overrides nothing. Potential signatures for overriding:
 fun test(p0: LevelAccessor, p1: BlockPos): Boolean
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/CobblemonProcessorTypes.kt:28:98 No type arguments expected for 'interface StructureProcessorType : Any'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/CobblemonProcessorTypes.kt:29:67 Interface 'interface StructureProcessorType : Any' does not have constructors.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/HeightRangeStructureProcessor.kt:33:1 Class 'HeightRangeStructureProcessor' is not abstract and does not implement abstract member:
-fun codec(): MapCodec<out StructureProcessor>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/HeightRangeStructureProcessor.kt:37:23 This type does not have a constructor.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/HeightRangeStructureProcessor.kt:49:2 'processBlock' overrides nothing. Potential signatures for overriding:
-fun processBlock(level: LevelReader, targetPosition: BlockPos, referencePos: BlockPos, templateRelativePos: BlockPos, processedBlockInfo: StructureTemplate.StructureBlockInfo, settings: StructurePlaceSettings): StructureTemplate.StructureBlockInfo?
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/HeightRangeStructureProcessor.kt:58:2 'getType' overrides nothing.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/HeightRangeStructureProcessor.kt:80:20 Unresolved reference 'getBaseHeight' on receiver of type 'ChunkGenerator'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:38:1 Class 'RandomizedStructureMappedBlockStatePairProcessor' is not abstract and does not implement abstract member:
-fun codec(): MapCodec<out StructureProcessor>
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:43:23 This type does not have a constructor.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:44:5 'processBlock' overrides nothing. Potential signatures for overriding:
-fun processBlock(level: LevelReader, targetPosition: BlockPos, referencePos: BlockPos, templateRelativePos: BlockPos, processedBlockInfo: StructureTemplate.StructureBlockInfo, settings: StructurePlaceSettings): StructureTemplate.StructureBlockInfo?
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:59:22 No value passed for parameter 'random'.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:59:51 Argument type mismatch: actual type is 'RandomSource', but 'BlockPos' was expected.
-e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/common/world/structureprocessors/RandomizedStructureMappedBlockStatePairProcessor.kt:72:5 'getType' overrides nothing.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:22:52 Unresolved reference 'world'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:23:41 Unresolved reference 'CompostableRegistry'.
 e: file:///home/deezer/cobblemon-26.4/src/main/kotlin/com/cobblemon/mod/fabric/CobblemonFabric.kt:63:41 Unresolved reference 'StrippableBlockRegistry'.
@@ -699,6 +666,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 51s
+BUILD FAILED in 50s
 2 actionable tasks: 1 executed, 1 up-to-date
 EXIT 1
