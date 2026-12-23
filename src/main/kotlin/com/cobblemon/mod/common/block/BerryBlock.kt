@@ -10,7 +10,6 @@ package com.cobblemon.mod.common.block
 
 //import dev.lambdaurora.lambdynlights.util.SodiumDynamicLightHandler.pos
 import net.minecraft.world.level.block.BonemealSource
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.ScheduledTickAccess
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.berry.Berries
@@ -286,7 +285,7 @@ class BerryBlock(private val berryIdentifier: Identifier, settings: Properties) 
     companion object {
         val CODEC: MapCodec<BerryBlock> = RecordCodecBuilder.mapCodec { it.group(
             Identifier.CODEC.fieldOf("berry").forGetter(BerryBlock::berryIdentifier),
-            propertiesCodec()
+            it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of())
         ).apply(it, ::BerryBlock) }
 
         const val MATURE_AGE = 3

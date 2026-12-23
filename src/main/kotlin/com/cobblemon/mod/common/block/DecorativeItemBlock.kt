@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.ScheduledTickAccess
 import net.minecraft.world.level.LevelReader
@@ -64,7 +63,7 @@ class DecorativeItemBlock(settings: Properties, val type: DecorativeItemBlockTyp
 
     companion object {
         val CODEC: MapCodec<DecorativeItemBlock> = RecordCodecBuilder.mapCodec { it.group(
-            propertiesCodec(),
+            it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
             DecorativeItemBlockType.CODEC.fieldOf("type").forGetter(DecorativeItemBlock::type)
         ).apply(it, ::DecorativeItemBlock) }
 

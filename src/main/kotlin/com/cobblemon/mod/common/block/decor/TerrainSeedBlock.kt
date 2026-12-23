@@ -9,7 +9,6 @@
 package com.cobblemon.mod.common.block.decor
 
 import net.minecraft.world.level.block.BonemealSource
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.ScheduledTickAccess
 import net.minecraft.world.level.LevelReader
 import com.cobblemon.mod.common.CobblemonBlocks
@@ -43,7 +42,7 @@ class TerrainSeedBlock(private val terrainSeedType: TerrainSeedType, settings: P
     companion object {
         val CODEC: MapCodec<TerrainSeedBlock> = RecordCodecBuilder.mapCodec { it.group(
             TerrainSeedType.CODEC.fieldOf("terrainSeedType").forGetter(TerrainSeedBlock::terrainSeedType),
-            propertiesCodec()
+            it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of())
         ).apply(it, ::TerrainSeedBlock) }
         const val MATURE_AGE = 4
         val AGE: IntegerProperty = IntegerProperty.create("age", 0, MATURE_AGE)

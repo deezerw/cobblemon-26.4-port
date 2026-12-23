@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block.general
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.ScheduledTickAccess
 import com.cobblemon.mod.common.util.rotateShape
@@ -94,7 +93,7 @@ class MintLitterBlock(properties: Properties) : Block(properties) {
     companion object {
         val CODEC: MapCodec<MintLitterBlock> = RecordCodecBuilder.mapCodec {
             it.group(
-                propertiesCodec()
+                it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of())
             ).apply(it, ::MintLitterBlock) }
 
         val AMOUNT = IntegerProperty.create("amount", 1, 4)

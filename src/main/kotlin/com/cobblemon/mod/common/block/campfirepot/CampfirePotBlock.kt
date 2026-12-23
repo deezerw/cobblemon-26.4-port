@@ -8,7 +8,7 @@
 
 package com.cobblemon.mod.common.block.campfirepot
 
-import com.cobblemon.mod.common.util.propertiesCodec
+import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.ScheduledTickAccess
 import net.minecraft.world.level.LevelReader
@@ -36,7 +36,7 @@ import net.minecraft.world.phys.shapes.VoxelShape
 class CampfirePotBlock(settings: Properties) : HorizontalDirectionalBlock(settings), SimpleWaterloggedBlock {
 
     companion object {
-        val CODEC: MapCodec<CampfirePotBlock> = RecordCodecBuilder.mapCodec { it.group(propertiesCodec()).apply(it, ::CampfirePotBlock) }
+        val CODEC: MapCodec<CampfirePotBlock> = simpleCodec { CampfirePotBlock(it) }
         val OPEN = BlockStateProperties.OPEN
         val OCCUPIED = BlockStateProperties.OCCUPIED
 

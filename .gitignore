@@ -9,3 +9,4 @@ runServer/
 .kotlin/
 classes/
 bin/
+compile.log

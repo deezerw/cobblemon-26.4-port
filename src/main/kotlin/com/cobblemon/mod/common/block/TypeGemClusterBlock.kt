@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.ScheduledTickAccess
 import com.cobblemon.mod.common.CobblemonBlocks
 import com.cobblemon.mod.common.api.tags.CobblemonBlockTags
@@ -52,7 +51,7 @@ class TypeGemClusterBlock(
     companion object {
         val CODEC: MapCodec<TypeGemClusterBlock> = RecordCodecBuilder.mapCodec { instance ->
             instance.group(
-                propertiesCodec(),
+                instance.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
                 Block.CODEC.fieldOf("nextStage").forGetter { it.nextStage },
                 Identifier.CODEC.fieldOf("dropItem").forGetter { it.dropItemId }
             ).apply(instance) { settings, nextStage, dropItemId ->

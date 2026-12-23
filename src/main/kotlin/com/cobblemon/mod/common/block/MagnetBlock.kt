@@ -8,7 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
+import com.cobblemon.mod.common.util.simpleCodec
 import com.cobblemon.mod.common.util.rotateShape
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.RecordCodecBuilder
@@ -25,9 +25,7 @@ import net.minecraft.world.phys.shapes.VoxelShape
 
 class MagnetBlock(properties: Properties) : SixFaceRotationalBlock(properties) {
     companion object {
-        val CODEC: MapCodec<MagnetBlock> = RecordCodecBuilder.mapCodec {
-            it.group(propertiesCodec()).apply(it, ::MagnetBlock)
-        }
+        val CODEC: MapCodec<MagnetBlock> = simpleCodec { MagnetBlock(it) }
 
         val FLOOR_NORTH = Shapes.box(0.25, 0.0, 0.25, 0.75, 0.1875, 0.75)
         val WALL_NORTH = Shapes.box(0.25, 0.25, 0.8125, 0.75, 0.75, 1.0)

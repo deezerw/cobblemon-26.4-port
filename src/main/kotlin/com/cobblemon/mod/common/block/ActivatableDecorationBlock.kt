@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block.decor
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.ScheduledTickAccess
 import net.minecraft.world.level.LevelReader
@@ -54,7 +53,7 @@ class ActivatableDecorationBlock(settings: Properties, val type: ActivatableDeco
 
     companion object {
         val CODEC: MapCodec<ActivatableDecorationBlock> = RecordCodecBuilder.mapCodec { it.group(
-            propertiesCodec(),
+            it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
             ActivatableDecorationBlockType.CODEC.fieldOf("type").forGetter(ActivatableDecorationBlock::type)
         ).apply(it, ::ActivatableDecorationBlock) }
         val ACTIVE = BooleanProperty.create("active")

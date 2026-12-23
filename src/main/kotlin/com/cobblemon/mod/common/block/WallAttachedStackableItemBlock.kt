@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import com.cobblemon.mod.common.util.rotateShape
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.RecordCodecBuilder
@@ -44,7 +43,7 @@ class WallAttachedStackableItemBlock(settings: Properties, val type: WallStackab
         val AMOUNT: IntegerProperty = IntegerProperty.create("amount", 1, MAX_AMOUNT)
 
         val CODEC: MapCodec<WallAttachedStackableItemBlock> = RecordCodecBuilder.mapCodec { it.group(
-            propertiesCodec(),
+            it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
             WallStackableItemBlockType.CODEC.fieldOf("type").forGetter(WallAttachedStackableItemBlock::type)
         ).apply(it, ::WallAttachedStackableItemBlock) }
 

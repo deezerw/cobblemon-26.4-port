@@ -8,7 +8,7 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
+import com.cobblemon.mod.common.util.simpleCodec
 import com.cobblemon.mod.common.util.rotateShape
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.RecordCodecBuilder
@@ -24,9 +24,7 @@ import net.minecraft.world.phys.shapes.VoxelShape
 
 class PlaqueBlock(properties : Properties) : SixFaceRotationalBlock(properties) {
     companion object {
-        val CODEC: MapCodec<PlaqueBlock> = RecordCodecBuilder.mapCodec {
-            it.group(propertiesCodec()).apply(it, ::PlaqueBlock)
-        }
+        val CODEC: MapCodec<PlaqueBlock> = simpleCodec { PlaqueBlock(it) }
 
         val FLOOR_NORTH = Shapes.or(
             Shapes.box(0.0625, 0.25, 0.4375, 0.9375, 1.0, 0.5625),

@@ -9,7 +9,6 @@
 package com.cobblemon.mod.common.block
 
 import net.minecraft.world.level.block.BonemealSource
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.ScheduledTickAccess
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.apricorn.Apricorn
@@ -217,7 +216,7 @@ class ApricornBlock(settings: Properties, val apricorn: Apricorn) : HorizontalDi
 
     companion object {
         val CODEC: MapCodec<ApricornBlock> = RecordCodecBuilder.mapCodec { it.group(
-            propertiesCodec(),
+            it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
             Apricorn.CODEC.fieldOf("apricorn").forGetter(ApricornBlock::apricorn)
         ).apply(it, ::ApricornBlock) }
 

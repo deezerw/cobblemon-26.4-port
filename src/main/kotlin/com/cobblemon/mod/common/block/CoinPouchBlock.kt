@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.ScheduledTickAccess
 import com.cobblemon.mod.common.CobblemonBlocks
@@ -99,7 +98,7 @@ class CoinPouchBlock(settings: Properties, val small: Boolean) : HorizontalDirec
         val NATURAL: BooleanProperty = BooleanProperty.create("natural")
 
         val CODEC: MapCodec<CoinPouchBlock> = RecordCodecBuilder.mapCodec { it.group(
-            propertiesCodec(),
+            it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
             PrimitiveCodec.BOOL.fieldOf("small").forGetter(CoinPouchBlock::small)
         ).apply(it, ::CoinPouchBlock) }
 

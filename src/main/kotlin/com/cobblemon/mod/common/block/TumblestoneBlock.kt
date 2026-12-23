@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.ScheduledTickAccess
 import net.minecraft.world.level.LevelReader
@@ -42,7 +41,7 @@ class TumblestoneBlock(
     // TODO(Deltric): Look into Block.CODEC for being optional more
     companion object {
         val CODEC: MapCodec<TumblestoneBlock> = RecordCodecBuilder.mapCodec { it.group(
-            propertiesCodec(),
+            it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
             PrimitiveCodec.INT.fieldOf("stage").forGetter { it.stage },
             PrimitiveCodec.INT.fieldOf("height").forGetter { it.height },
             PrimitiveCodec.INT.fieldOf("xzOffset").forGetter { it.xzOffset },

@@ -8,7 +8,7 @@
 
 package com.cobblemon.mod.common.block.decor
 
-import com.cobblemon.mod.common.util.propertiesCodec
+import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.ScheduledTickAccess
 import com.cobblemon.mod.common.CobblemonBlocks
@@ -31,9 +31,7 @@ import net.minecraft.world.phys.shapes.VoxelShape
 class WistensuFlowerVineBlock(properties: Properties) : GrowingPlantBodyBlock(properties, Direction.DOWN, SHAPE, false), WistensuFlowerBlock
 {
     companion object {
-        val CODEC: MapCodec<WistensuFlowerVineBlock> = RecordCodecBuilder.mapCodec {
-            it.group(propertiesCodec()).apply(it, ::WistensuFlowerVineBlock)
-        }
+        val CODEC: MapCodec<WistensuFlowerVineBlock> = simpleCodec { WistensuFlowerVineBlock(it) }
         val SHAPE: VoxelShape = box(1.0, 0.0, 1.0, 15.0, 16.0, 15.0)
     }
     fun codec(): MapCodec<WistensuFlowerVineBlock> = CODEC

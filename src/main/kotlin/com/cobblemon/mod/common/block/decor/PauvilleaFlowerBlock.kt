@@ -8,8 +8,8 @@
 
 package com.cobblemon.mod.common.block.decor
 
+import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.world.level.block.BonemealSource
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.ScheduledTickAccess
 import com.mojang.serialization.MapCodec
 import com.mojang.serialization.codecs.RecordCodecBuilder
@@ -82,9 +82,7 @@ class PauvilleaFlowerBlock(properties: Properties) : DirectionalBlock(properties
     }
 
     companion object {
-        val CODEC: MapCodec<PauvilleaFlowerBlock> = RecordCodecBuilder.mapCodec {
-            it.group(propertiesCodec()).apply(it, ::PauvilleaFlowerBlock)
-        }
+        val CODEC: MapCodec<PauvilleaFlowerBlock> = simpleCodec { PauvilleaFlowerBlock(it) }
         val FLOOR = Shapes.box(0.075, 0.0, 0.075, 0.925, 0.4375, 0.925)
         val WALL_NORTH = Shapes.box(0.0, 0.0, 0.8125, 1.0, 1.0, 1.0)
         val WALL_EAST = Shapes.box(0.0, 0.0, 0.0, 0.1875, 1.0, 1.0)

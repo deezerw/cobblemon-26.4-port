@@ -9,8 +9,8 @@
 package com.cobblemon.mod.common.block.decor
 
 
+import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.world.level.block.BonemealSource
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.ScheduledTickAccess
 import com.cobblemon.mod.common.CobblemonBlocks
 import com.mojang.serialization.MapCodec
@@ -33,9 +33,7 @@ import kotlin.math.min
 //TODO: Root/connection shit
 class WistensuFlowerHeadBlock(properties: Properties) : GrowingPlantHeadBlock(properties, Direction.DOWN, SHAPE, false, 0.1), WistensuFlowerBlock {
     companion object {
-        val CODEC: MapCodec<WistensuFlowerHeadBlock> = RecordCodecBuilder.mapCodec {
-            it.group(propertiesCodec()).apply(it, ::WistensuFlowerHeadBlock)
-        }
+        val CODEC: MapCodec<WistensuFlowerHeadBlock> = simpleCodec { WistensuFlowerHeadBlock(it) }
         val SHAPE: VoxelShape = box(1.0, 2.0, 1.0, 15.0, 16.0, 15.0)
     }
     fun codec(): MapCodec<WistensuFlowerHeadBlock> = CODEC

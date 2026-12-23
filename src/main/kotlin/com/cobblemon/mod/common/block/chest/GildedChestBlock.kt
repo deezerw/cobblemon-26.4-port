@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block.chest
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.ScheduledTickAccess
 import net.minecraft.world.level.LevelReader
 import com.cobblemon.mod.common.util.dropContentsOnDestroy
@@ -70,7 +69,7 @@ class GildedChestBlock(settings: Properties, val type: Type = Type.RED) : BaseEn
     companion object {
         val CODEC: MapCodec<GildedChestBlock> = RecordCodecBuilder.mapCodec {
             it.group(
-                propertiesCodec(),
+                it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
                 Type.CODEC.fieldOf("chestType").forGetter(GildedChestBlock::type)
             ).apply(it, ::GildedChestBlock)
         }

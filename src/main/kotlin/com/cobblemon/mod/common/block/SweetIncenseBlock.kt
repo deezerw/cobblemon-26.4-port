@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import com.cobblemon.mod.common.block.entity.SweetIncenseBlockEntity
 import com.mojang.serialization.Codec
 import com.mojang.serialization.MapCodec
@@ -72,7 +71,7 @@ class SweetIncenseBlock(properties: Properties) : BaseEntityBlock(properties), S
     val CODEC: MapCodec<SweetIncenseBlock> = RecordCodecBuilder.mapCodec { instance ->
         instance.group(
                 Codec.BOOL.fieldOf("lit").forGetter { it.defaultBlockState().getValue(LIT) },
-                propertiesCodec()
+                instance.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of())
         ).apply(instance) { lit, properties ->
             SweetIncenseBlock(properties).apply {
                 registerDefaultState(this.defaultBlockState().setValue(LIT, lit))

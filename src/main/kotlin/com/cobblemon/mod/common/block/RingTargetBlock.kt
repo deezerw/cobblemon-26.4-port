@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block.decor
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.util.RandomSource
 import net.minecraft.world.level.ScheduledTickAccess
 import com.mojang.serialization.MapCodec
@@ -99,7 +98,7 @@ class RingTargetBlock(settings: Properties) : TargetBlock(settings), SimpleWater
     companion object {
         val CODEC: MapCodec<RingTargetBlock> = RecordCodecBuilder.mapCodec {
             it.group(
-                propertiesCodec()
+                it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of())
         ).apply(it, ::RingTargetBlock) }
 
         val OUTPUT_POWER = BlockStateProperties.POWER;

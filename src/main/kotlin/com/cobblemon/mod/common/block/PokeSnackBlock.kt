@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import com.cobblemon.mod.common.CobblemonBlocks
 import net.minecraft.util.ARGB
 import com.cobblemon.mod.common.block.entity.PokeSnackBlockEntity
@@ -136,7 +135,7 @@ class PokeSnackBlock(settings: Properties, val isLure: Boolean): BaseEntityBlock
     }
 
     fun codec(): MapCodec<PokeSnackBlock> = RecordCodecBuilder.mapCodec { it.group(
-        propertiesCodec(),
+        it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
         PrimitiveCodec.BOOL.fieldOf("isLure").forGetter { it.isLure }
     ).apply(it, ::PokeSnackBlock) }
 

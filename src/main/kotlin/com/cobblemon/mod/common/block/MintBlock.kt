@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import com.cobblemon.mod.common.CobblemonBlocks
 import com.cobblemon.mod.common.CobblemonItems
 import com.cobblemon.mod.common.item.MintLeafItem
@@ -133,7 +132,7 @@ class MintBlock(private val mintType: MintType, settings: Properties) : CropBloc
     companion object {
         val CODEC: MapCodec<MintBlock> = RecordCodecBuilder.mapCodec { it.group(
             MintType.CODEC.fieldOf("mintType").forGetter(MintBlock::mintType),
-            propertiesCodec()
+            it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of())
         ).apply(it, ::MintBlock) }
 
         val AGE: IntegerProperty = CropBlock.AGE

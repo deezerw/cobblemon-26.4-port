@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.block
 
-import com.cobblemon.mod.common.util.propertiesCodec
 import com.cobblemon.mod.common.util.rotateShape
 import com.mojang.serialization.Codec
 import com.mojang.serialization.MapCodec
@@ -53,7 +52,7 @@ class WallAttachedDirectionalShapeBlock(settings: Properties, val width: Int = 1
 
     override fun codec(): MapCodec<WallAttachedDirectionalShapeBlock> = RecordCodecBuilder.mapCodec { instance ->
         instance.group(
-            propertiesCodec(),
+            instance.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
             Codec.INT.fieldOf("width").forGetter { it.width },
             Codec.INT.fieldOf("height").forGetter { it.height },
             Codec.INT.fieldOf("depth").forGetter { it.depth }

@@ -10,7 +10,6 @@ package com.cobblemon.mod.common.block.campfirepot
 
 import com.cobblemon.mod.common.util.center
 import com.cobblemon.mod.common.util.bottomCenter
-import com.cobblemon.mod.common.util.propertiesCodec
 import net.minecraft.world.level.redstone.Orientation
 import net.minecraft.world.level.ScheduledTickAccess
 import com.cobblemon.mod.common.api.block.LegacyOnRemove
@@ -65,7 +64,7 @@ class CampfireBlock(settings: Properties, val isSoul: Boolean) : BaseEntityBlock
     companion object {
         val CODEC: MapCodec<CampfireBlock> = RecordCodecBuilder.mapCodec {
             it.group(
-                propertiesCodec(),
+                it.point(net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()),
                 Codec.BOOL.fieldOf("isSoul").forGetter(CampfireBlock::isSoul)
             ).apply(it, ::CampfireBlock)
         }
