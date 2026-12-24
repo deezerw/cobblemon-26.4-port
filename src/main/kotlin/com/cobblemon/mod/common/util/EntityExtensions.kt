@@ -288,11 +288,22 @@ fun <T : Any> SynchedEntityData.update(data: EntityDataAccessor<T>, mutator: (T)
 }
 /**
  * 1.21.1's Entity.randomTeleport: moves to (x, y, z) when the entity fits there, and reports whether it did.
- * shortcut: the 1.21.1 teleport particles and sound are not replayed.
+ * With [showParticles] the server plays portal particles at both ends and the enderman teleport sound.
  */
-fun net.minecraft.world.entity.Entity.randomTeleport(x: Double, y: Double, z: Double, @Suppress("UNUSED_PARAMETER") showParticles: Boolean): Boolean {
+fun net.minecraft.world.entity.Entity.randomTeleport(x: Double, y: Double, z: Double, showParticles: Boolean): Boolean {
     val box = boundingBox.move(x - this.x, y - this.y, z - this.z)
     if (!level().noCollision(this, box)) return false
+    val fromX = this.x
+    val fromY = this.y
+    val fromZ = this.z
     teleportTo(x, y, z)
+    if (showParticles) {
+        val serverLevel = level() as? net.minecraft.server.level.ServerLevel
+        if (serverLevel != null) {
+            serverLevel.sendParticles(net.minecraft.core.particles.ParticleTypes.PORTAL, fromX, fromY + 0.5, fromZ, 32, 0.5, 0.5, 0.5, 0.0)
+            serverLevel.sendParticles(net.minecraft.core.particles.ParticleTypes.PORTAL, x, y + 0.5, z, 32, 0.5, 0.5, 0.5, 0.0)
+            serverLevel.playSound(null, x, y, z, net.minecraft.sounds.SoundEvents.ENDERMAN_TELEPORT, net.minecraft.sounds.SoundSource.PLAYERS, 1f, 1f)
+        }
+    }
     return true
 }
