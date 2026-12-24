@@ -139,7 +139,7 @@ class NPCEditorButton(
 
     override fun playDownSound(soundManager: SoundManager) {
         if (active && !this.silent) {
-            soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 1.0F))
+            soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 0.25F))
         }
     }
 }

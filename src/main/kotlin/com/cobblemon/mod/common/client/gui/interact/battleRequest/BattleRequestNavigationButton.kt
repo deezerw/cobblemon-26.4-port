@@ -60,7 +60,7 @@ class BattleRequestNavigationButton(
     }
 
     override fun playDownSound(soundManager: SoundManager) {
-        soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.PC_CLICK), 1.0F, 1.0F))
+        soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.PC_CLICK), 1.0F, 0.25F))
     }
 
     fun isHovered(mouseX: Double, mouseY: Double) = mouseX.toFloat() in (x.toFloat()..(x.toFloat() + (WIDTH * SCALE))) && mouseY.toFloat() in ((y.toFloat())..(y.toFloat() + (clickHeight * SCALE)))

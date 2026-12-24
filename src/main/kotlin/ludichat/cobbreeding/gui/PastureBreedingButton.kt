@@ -61,6 +61,6 @@ class PastureBreedingButton(
     }
 
     override fun playDownSound(soundManager: SoundManager) {
-        soundManager.play(SimpleSoundInstance.forUI(Holder.direct(PC_CLICK), 1.0f, 1.0F))
+        soundManager.play(SimpleSoundInstance.forUI(Holder.direct(PC_CLICK), 1.0f, 0.25F))
     }
 }

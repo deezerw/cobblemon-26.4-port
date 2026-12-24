@@ -74,7 +74,7 @@ class DialogueOptionWidget(
         if (!selectable || dialogueScreen.waitingForServerUpdate) return true
 
         dialogueScreen.sendToServer(InputToDialoguePacket(dialogueScreen.dialogueDTO.dialogueInput.inputId, value))
-        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 1.0F))
+        Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 0.25F))
         return true
     }
 }

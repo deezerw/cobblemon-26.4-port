@@ -97,7 +97,7 @@ class EvolutionSelectScreen(
         )
 
         fun playSound(soundEvent: SoundEvent) {
-            Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F, 1.0F))
+            Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(soundEvent), 1.0F, 0.25F))
         }
 
         override fun getNarration() = evolution.species.translatedName

@@ -228,7 +228,7 @@ class MovesScrollingWidget(val pX: Int, val pY: Int, tmList: SettableObservable<
             // Prevent clicking through scroll bar
             if (!disabled && (mouseX < posX + (108))) {
                 setTM(tm, true)
-                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 1.0F))
+                Minecraft.getInstance().soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.GUI_CLICK), 1.0F, 0.25F))
             }
             return super.mouseClicked(event, doubleClick)
         }

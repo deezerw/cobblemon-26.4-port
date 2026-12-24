@@ -152,7 +152,7 @@ class WallpapersScrollingWidget(
                 pcGui.pc.boxes[storageWidget.box].wallpaper = appliedWallpaper
                 pcGui.unseenWallpapers.remove(wallpaper)
                 isNew = false
-                minecraft.soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.PC_CLICK), 1.0F, 1.0F))
+                minecraft.soundManager.play(SimpleSoundInstance.forUI(Holder.direct(CobblemonSounds.PC_CLICK), 1.0F, 0.25F))
                 return true
             }
             return false
