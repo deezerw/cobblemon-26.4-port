@@ -21,7 +21,6 @@ import net.minecraft.client.renderer.item.properties.select.SelectItemModelPrope
 import net.minecraft.client.renderer.item.properties.select.SelectItemModelProperty
 import net.minecraft.world.item.ItemDisplayContext
 import com.cobblemon.mod.common.CobblemonItemComponents
-import com.cobblemon.mod.common.CobblemonItems
 import com.cobblemon.mod.common.api.cooking.Seasonings
 import com.cobblemon.mod.common.client.pot.CookingQuality
 import com.cobblemon.mod.common.entity.fishing.PokeRodFishingBobberEntity
@@ -35,8 +34,8 @@ import net.minecraft.world.entity.player.Player
  * The item model properties Cobblemon's item models select on.
  *
  * These were item predicates (ItemProperties) used by model overrides before 1.21.4; they are now range select
- * properties (used by "range_dispatch" item models) that return the same values. The item lists below only document
- * which items use them, item model definitions refer to the properties by id.
+ * properties (used by "range_dispatch" item models) that return the same values. Item model
+ * definitions refer to the properties by id. This runs before mod init, so it must not touch CobblemonItems.
  */
 object CobblemonModelPredicateRegistry {
 
@@ -69,57 +68,6 @@ object CobblemonModelPredicateRegistry {
     fun registerPredicates() {
         CobblemonItemRegistries.selectProperties[cobblemonResource("tm_type")] = TMTypeProperty.TYPE
         CobblemonSpecialModelRenderers.register()
-
-        val rods = listOf(
-                CobblemonItems.AZURE_ROD,
-                CobblemonItems.BEAST_ROD,
-                CobblemonItems.CHERISH_ROD,
-                CobblemonItems.CITRINE_ROD,
-                CobblemonItems.DIVE_ROD,
-                CobblemonItems.DREAM_ROD,
-                CobblemonItems.DUSK_ROD,
-                CobblemonItems.FAST_ROD,
-                CobblemonItems.FRIEND_ROD,
-                CobblemonItems.GREAT_ROD,
-                CobblemonItems.HEAL_ROD,
-                CobblemonItems.HEAVY_ROD,
-                CobblemonItems.LEVEL_ROD,
-                CobblemonItems.LOVE_ROD,
-                CobblemonItems.LURE_ROD,
-                CobblemonItems.LUXURY_ROD,
-                CobblemonItems.MASTER_ROD,
-                CobblemonItems.MOON_ROD,
-                CobblemonItems.NEST_ROD,
-                CobblemonItems.NET_ROD,
-                CobblemonItems.PARK_ROD,
-                CobblemonItems.POKE_ROD,
-                CobblemonItems.PREMIER_ROD,
-                CobblemonItems.QUICK_ROD,
-                CobblemonItems.REPEAT_ROD,
-                CobblemonItems.ROSEATE_ROD,
-                CobblemonItems.SAFARI_ROD,
-                CobblemonItems.SLATE_ROD,
-                CobblemonItems.SPORT_ROD,
-                CobblemonItems.TIMER_ROD,
-                CobblemonItems.ULTRA_ROD,
-                CobblemonItems.VERDANT_ROD,
-                CobblemonItems.ANCIENT_AZURE_ROD,
-                CobblemonItems.ANCIENT_CITRINE_ROD,
-                CobblemonItems.ANCIENT_FEATHER_ROD,
-                CobblemonItems.ANCIENT_GIGATON_ROD,
-                CobblemonItems.ANCIENT_GREAT_ROD,
-                CobblemonItems.ANCIENT_HEAVY_ROD,
-                CobblemonItems.ANCIENT_IVORY_ROD,
-                CobblemonItems.ANCIENT_JET_ROD,
-                CobblemonItems.ANCIENT_LEADEN_ROD,
-                CobblemonItems.ANCIENT_ORIGIN_ROD,
-                CobblemonItems.ANCIENT_POKE_ROD,
-                CobblemonItems.ANCIENT_ROSEATE_ROD,
-                CobblemonItems.ANCIENT_SLATE_ROD,
-                CobblemonItems.ANCIENT_ULTRA_ROD,
-                CobblemonItems.ANCIENT_VERDANT_ROD,
-                CobblemonItems.ANCIENT_WING_ROD
-        )
 
         register(cobblemonResource("cast")) { stack, world, entity, seed ->
                 if (entity !is Player || entity.fishing !is PokeRodFishingBobberEntity) return@register 0.0f
@@ -170,16 +118,6 @@ object CobblemonModelPredicateRegistry {
                 else -> 0.0f
             }
         }
-
-        val aprijuice = listOf(
-            CobblemonItems.APRIJUICE_BLACK,
-            CobblemonItems.APRIJUICE_GREEN,
-            CobblemonItems.APRIJUICE_WHITE,
-            CobblemonItems.APRIJUICE_BLUE,
-            CobblemonItems.APRIJUICE_PINK,
-            CobblemonItems.APRIJUICE_RED,
-            CobblemonItems.APRIJUICE_YELLOW,
-        )
 
         register(cobblemonResource("aprijuice_quality")) { stack, world, entity, seed ->
                 val rideBoostsComponent = stack.get(CobblemonItemComponents.RIDE_BOOST) ?: return@register 0.0f

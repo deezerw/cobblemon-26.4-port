@@ -41,11 +41,6 @@ import com.cobblemon.mod.common.client.render.ClientPlayerIcon
 import com.cobblemon.mod.common.client.render.DeferredRenderer
 import com.cobblemon.mod.common.client.render.block.*
 import com.cobblemon.mod.common.client.render.boat.CobblemonBoatRenderer
-import com.cobblemon.mod.common.client.render.color.AprijuiceItemColorProvider
-import com.cobblemon.mod.common.client.render.color.PokeBaitItemColorProvider
-import com.cobblemon.mod.common.client.render.color.PokeSnackItemColorProvider
-import com.cobblemon.mod.common.client.render.color.PonigiriItemColorProvider
-import com.cobblemon.mod.common.client.render.color.SinisterTeaItemColorProvider
 import com.cobblemon.mod.common.client.render.entity.PokeBobberEntityRenderer
 import com.cobblemon.mod.common.client.render.generic.GenericBedrockRenderer
 import com.cobblemon.mod.common.client.render.layer.PlayerRecallBallRenderer
@@ -80,7 +75,6 @@ import com.cobblemon.mod.common.util.isUsingPokedex
 import net.minecraft.client.DeltaTracker
 import net.minecraft.client.Minecraft
 import com.cobblemon.mod.common.client.render.color.BlockColor
-import com.cobblemon.mod.common.client.render.color.ItemColorTintSource
 import net.minecraft.client.gui.GuiGraphicsExtractor
 import net.minecraft.client.gui.screens.MenuScreens
 import net.minecraft.client.gui.screens.Screen
@@ -153,7 +147,6 @@ object CobblemonClient {
         registerColors()
         registerFlywheelRenderers()
         this.registerEntityRenderers()
-        this.registerItemColors()
         Berries.observable.subscribe {
             BerryModelRepository.patchModels()
         }
@@ -314,16 +307,6 @@ object CobblemonClient {
         this.implementation.registerEntityRenderer(CobblemonEntities.POKE_BOBBER) { ctx -> PokeBobberEntityRenderer(ctx) }
         LOGGER.info("Registering NPC renderer")
         this.implementation.registerEntityRenderer(CobblemonEntities.NPC, ::NPCRenderer)
-    }
-
-    private fun registerItemColors() {
-        // Item colours are tint sources of the item models since 1.21.4 (see the items' model definitions):
-        // aprijuices use cobblemon:aprijuice, Poké Snacks and Poké Cakes cobblemon:poke_snack, and so on.
-        ItemColorTintSource.register(cobblemonResource("aprijuice"), AprijuiceItemColorProvider)
-        ItemColorTintSource.register(cobblemonResource("poke_snack"), PokeSnackItemColorProvider)
-        ItemColorTintSource.register(cobblemonResource("poke_bait"), PokeBaitItemColorProvider)
-        ItemColorTintSource.register(cobblemonResource("ponigiri"), PonigiriItemColorProvider)
-        ItemColorTintSource.register(cobblemonResource("sinister_tea"), SinisterTeaItemColorProvider)
     }
 
     fun reloadCodedAssets(resourceManager: ResourceManager) {

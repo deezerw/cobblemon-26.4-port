@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.client.render.item
 
+import com.cobblemon.mod.common.client.render.color.*
+import com.cobblemon.mod.common.util.cobblemonResource
 import com.mojang.serialization.MapCodec
 import net.minecraft.client.color.item.ItemTintSource
 import net.minecraft.client.renderer.item.properties.numeric.RangeSelectItemModelProperty
@@ -36,6 +38,11 @@ object CobblemonItemRegistries {
         if (declared) return
         declared = true
         CobblemonModelPredicateRegistry.registerPredicates()
+        ItemColorTintSource.register(cobblemonResource("aprijuice"), AprijuiceItemColorProvider)
+        ItemColorTintSource.register(cobblemonResource("poke_snack"), PokeSnackItemColorProvider)
+        ItemColorTintSource.register(cobblemonResource("poke_bait"), PokeBaitItemColorProvider)
+        ItemColorTintSource.register(cobblemonResource("ponigiri"), PonigiriItemColorProvider)
+        ItemColorTintSource.register(cobblemonResource("sinister_tea"), SinisterTeaItemColorProvider)
     }
 
     @JvmStatic
