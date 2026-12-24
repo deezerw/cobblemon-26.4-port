@@ -24,6 +24,7 @@
     "client.CameraMixin",
     "client.EditBoxMixin",
     "client.ChannelMixin",
+    "client.ClientPacketListenerMixin",
     "client.ClientRecipeBookMixin",
     "client.GameRendererMixin",
     "client.GuiGraphicsExtractorMixin",
