@@ -104,3 +104,9 @@ and the feature list below is checked off.
   - Six missing English strings added (Pokédex and PC titles, wheel labels, debug keybind category).
   - Open, design-level: sherd pottery does not decorate. 26.x links a sherd to a pattern through the PROVIDES_POTTERY_PATTERN item component, and pattern entries are datapack-loaded, so the link cannot be set at item registration without a design choice. DecoratedPotPatternsMixin targets getPatternFromItem, which 26.4 removed; it is dead code.
 - Session 2026-12-23, sherds: each sherd item sets its pot pattern with Item.Properties.potPattern (the key form vanilla uses), and data/cobblemon/decorated_pot_pattern/*_pottery_pattern.json point at the existing textures. Removed the dead DecoratedPotPatternsMixin and the sherds package. Test server boots clean with the new jar (f067bfe0). Not checked in game: a real pot decorated with a sherd, since no player was online to test it.
+- Session 2026-12-23, third pass (static checks; test server boots, /reload clean):
+  - Access widener: all 76 v2 entries checked against the 26.4 jar; one entry for a removed ClientboundAddEntityPacket constructor dropped. Constructor entries match.
+  - Accessor and invoker mixins: all 24 targets checked; the four constructor invokers match 26.4 signatures.
+  - Bundled pack formats: resource packs 84 -> 104, the repurposed-structures datapack 101 -> 129 (26.4 resource_major 104, data_major 129). Repurposed Structures and Adorn are not installed on live or test, so those two packs are inactive for now.
+  - Mod metadata: rendered fabric.mod.json matches the installed fabric-api, language-kotlin and loader versions.
+  - Not checked: client mixin handler parameter types (need a client run), and the colored eggs and region-bias packs on a real client.
