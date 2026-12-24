@@ -19,12 +19,11 @@ import net.minecraft.world.level.block.Block
 import net.minecraft.world.level.block.entity.SignBlockEntity
 import net.minecraft.world.level.block.entity.SignText
 import net.minecraft.world.level.block.entity.SignTextSlot
-import net.minecraft.sounds.SoundEvents
 
 class GlowItem(block: Block, settings: Properties) : BlockItem(block, settings.useItemDescriptionPrefix()), SignApplicator {
     override fun tryApplyToSign(level: Level, sign: SignBlockEntity, slot: SignTextSlot, stack: ItemStack, player: Player): Boolean {
         if (!sign.updateText({ it.withGlowingText(true) }, slot)) return false
-        level.playSound(null, sign.blockPos, SoundEvents.GLOW_INK_SAC_USE, SoundSource.BLOCKS, 1f, 1f)
+        level.playSound(null, sign.blockPos, CobblemonSounds.BRIGHT_POWDER_USE, SoundSource.BLOCKS, 1f, 1f)
         return true
     }
 }

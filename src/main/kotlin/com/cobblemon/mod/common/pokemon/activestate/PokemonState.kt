@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.pokemon.activestate
 
+import com.cobblemon.mod.common.util.vanillaSound
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.util.getUUID
 import com.cobblemon.mod.common.util.putUUID
@@ -205,7 +206,7 @@ class ShoulderedState() : ActivePokemonState() {
         val player = playerUUID.getPlayer() ?: return
         val nbt = if (isLeftShoulder) player.shoulderEntityLeft else player.shoulderEntityRight
         if (this.isShoulderedPokemon(nbt)) {
-            player.level().playSoundServer(player.position(), SoundEvents.CANDLE_EXTINGUISH)
+            player.level().playSoundServer(player.position(), vanillaSound("block.candle.fall").value())
             if (isLeftShoulder) {
                 player.shoulderEntityLeft = CompoundTag()
             } else {
