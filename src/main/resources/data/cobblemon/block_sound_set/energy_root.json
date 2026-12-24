@@ -3,5 +3,7 @@
   "step_sound": "minecraft:block.roots.step",
   "place_sound": "cobblemon:block.energy_root.place",
   "hit_sound": "minecraft:block.roots.hit",
-  "fall_sound": "minecraft:block.roots.fall"
+  "fall_sound": "minecraft:block.roots.fall",
+  "volume": 0.8,
+  "pitch": 1.1
 }

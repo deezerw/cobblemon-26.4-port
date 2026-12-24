@@ -3,5 +3,7 @@
   "step_sound": "minecraft:block.grass.step",
   "place_sound": "cobblemon:block.berry_bush.place",
   "hit_sound": "minecraft:block.grass.hit",
-  "fall_sound": "minecraft:block.grass.step"
+  "fall_sound": "minecraft:block.grass.step",
+  "volume": 0.8,
+  "pitch": 1.1
 }

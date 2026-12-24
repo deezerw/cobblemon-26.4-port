@@ -3,5 +3,6 @@
   "step_sound": "cobblemon:block.relic_coin_sack.step",
   "place_sound": "cobblemon:block.relic_coin_sack.place",
   "hit_sound": "cobblemon:block.relic_coin_sack.hit",
-  "fall_sound": "cobblemon:block.relic_coin_sack.step"
+  "fall_sound": "cobblemon:block.relic_coin_sack.step",
+  "pitch": 1.1
 }

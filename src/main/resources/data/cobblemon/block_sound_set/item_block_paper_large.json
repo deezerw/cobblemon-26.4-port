@@ -3,5 +3,6 @@
   "step_sound": "minecraft:block.wool.step",
   "place_sound": "cobblemon:block.item_block.paper_large.place",
   "hit_sound": "minecraft:block.wool.hit",
-  "fall_sound": "minecraft:block.wool.fall"
+  "fall_sound": "minecraft:block.wool.fall",
+  "pitch": 1.1
 }

@@ -3,5 +3,7 @@
   "step_sound": "cobblemon:block.hearty_grain_bale.step",
   "place_sound": "cobblemon:block.hearty_grains.place",
   "hit_sound": "cobblemon:block.hearty_grain_bale.hit",
-  "fall_sound": "cobblemon:block.hearty_grain_bale.step"
+  "fall_sound": "cobblemon:block.hearty_grain_bale.step",
+  "volume": 0.6,
+  "pitch": 1.1
 }

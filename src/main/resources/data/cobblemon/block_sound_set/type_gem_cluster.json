@@ -3,5 +3,6 @@
   "step_sound": "cobblemon:block.type_gem_block.step",
   "place_sound": "cobblemon:block.type_gem_block.place",
   "hit_sound": "cobblemon:block.type_gem_block.hit",
-  "fall_sound": "cobblemon:block.type_gem_block.step"
+  "fall_sound": "cobblemon:block.type_gem_block.step",
+  "pitch": 1.1
 }

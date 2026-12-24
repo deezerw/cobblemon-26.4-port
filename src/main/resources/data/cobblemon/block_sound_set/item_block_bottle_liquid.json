@@ -3,5 +3,6 @@
   "step_sound": "cobblemon:block.item_block.bottle_liquid.step",
   "place_sound": "cobblemon:block.item_block.bottle_liquid.place",
   "hit_sound": "cobblemon:block.item_block.bottle_liquid.place",
-  "fall_sound": "cobblemon:block.item_block.bottle_liquid.place"
+  "fall_sound": "cobblemon:block.item_block.bottle_liquid.place",
+  "pitch": 1.1
 }

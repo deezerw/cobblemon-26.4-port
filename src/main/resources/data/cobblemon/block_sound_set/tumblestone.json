@@ -3,5 +3,6 @@
   "step_sound": "cobblemon:block.tumblestone.step",
   "place_sound": "cobblemon:block.tumblestone.place",
   "hit_sound": "cobblemon:block.tumblestone.hit",
-  "fall_sound": "cobblemon:block.tumblestone.step"
+  "fall_sound": "cobblemon:block.tumblestone.step",
+  "pitch": 1.1
 }

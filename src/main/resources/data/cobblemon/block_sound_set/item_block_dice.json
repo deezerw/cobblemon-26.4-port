@@ -3,5 +3,6 @@
   "step_sound": "cobblemon:block.item_block.dice.step",
   "place_sound": "cobblemon:block.item_block.dice.place",
   "hit_sound": "cobblemon:block.item_block.dice.step",
-  "fall_sound": "cobblemon:block.item_block.dice.step"
+  "fall_sound": "cobblemon:block.item_block.dice.step",
+  "pitch": 1.1
 }

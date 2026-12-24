@@ -3,5 +3,6 @@
   "step_sound": "cobblemon:block.evolution_stone_block.step",
   "place_sound": "cobblemon:block.evolution_stone_block.place",
   "hit_sound": "cobblemon:block.evolution_stone_block.hit",
-  "fall_sound": "cobblemon:block.evolution_stone_block.step"
+  "fall_sound": "cobblemon:block.evolution_stone_block.step",
+  "pitch": 1.1
 }
