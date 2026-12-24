@@ -8,6 +8,9 @@
 
 package com.cobblemon.mod.fabric
 
+import net.minecraft.sounds.SoundEvents
+import net.minecraft.sounds.SoundSource
+
 import net.minecraft.world.level.block.RotatedPillarBlock
 import net.minecraft.tags.ItemTags
 import com.cobblemon.mod.common.command.argument.CobblemonArgumentTypes
@@ -277,7 +280,7 @@ object CobblemonFabric : CobblemonImplementation {
 
     override fun registerBlocks() {
         CobblemonBlocks.register { identifier, item -> Registry.register(CobblemonBlocks.registry, identifier, item) }
-        // shortcut: stripping is a use-on-block action here instead of the removed StrippableBlockRegistry; no durability or sound.
+        // Stripping is a use-on-block action here instead of the removed StrippableBlockRegistry.
         UseBlockCallback.EVENT.register { player, level, hand, hit ->
             val stripped = CobblemonBlocks.strippedBlocks()[level.getBlockState(hit.blockPos).block]
             if (stripped == null || !player.getItemInHand(hand).`is`(ItemTags.AXES)) return@register InteractionResult.PASS
@@ -287,6 +290,8 @@ object CobblemonFabric : CobblemonImplementation {
                 var next = stripped.defaultBlockState()
                 if (axis != null && next.hasProperty(RotatedPillarBlock.AXIS)) next = next.setValue(RotatedPillarBlock.AXIS, axis)
                 level.setBlock(hit.blockPos, next, 11)
+                level.playSound(null, hit.blockPos, SoundEvents.AXE_STRIP.value(), SoundSource.BLOCKS, 1f, 1f)
+                player.getItemInHand(hand).hurtAndBreak(1, player, hand)
             }
             InteractionResult.SUCCESS
         }
