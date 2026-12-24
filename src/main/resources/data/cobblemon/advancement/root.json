@@ -16,7 +16,7 @@
     "description": {
       "translate": "advancements.cobblemon.root.description"
     },
-    "background": "cobblemon:textures/gui/advancements/backgrounds/cobblemon.png"
+    "background": "cobblemon:gui/advancements/backgrounds/cobblemon"
   },
   "criteria": {
     "picked_starter": {

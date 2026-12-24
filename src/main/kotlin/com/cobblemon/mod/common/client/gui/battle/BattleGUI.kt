@@ -30,7 +30,7 @@ import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.GuiGraphicsExtractor
 import net.minecraft.client.gui.screens.Screen
 import net.minecraft.client.input.MouseButtonEvent
-import net.minecraft.client.input.CharacterEvent
+import net.minecraft.client.input.KeyEvent
 import com.cobblemon.mod.common.client.render.gui.mouseDragged
 
 class BattleGUI : Screen(battleLang("gui.title")), CobblemonRenderable {
@@ -194,13 +194,12 @@ class BattleGUI : Screen(battleLang("gui.title")), CobblemonRenderable {
         return super.mouseDragged(event, deltaX, deltaY)
     }
 
-    override fun charTyped(event: CharacterEvent): Boolean  {
-        val chr = event.codepoint().toChar()
-        val modifiers = 0
-        if (chr.toString().equals(PartySendBinding.boundKey().displayName.string, ignoreCase = true) && CobblemonClient.battleOverlay.opacity == BattleOverlay.MAX_OPACITY && PartySendBinding.canAction()) {
+    // 26.4 only sends charTyped while a text field is active, so this has to be a key press
+    override fun keyPressed(event: KeyEvent): Boolean  {
+        if (PartySendBinding.matches(event) && CobblemonClient.battleOverlay.opacity == BattleOverlay.MAX_OPACITY && PartySendBinding.canAction()) {
             return minimizeBattle()
         }
-        return super.charTyped(event)
+        return super.keyPressed(event)
     }
 
     override fun mouseClicked(event: MouseButtonEvent, doubleClick: Boolean): Boolean  {
