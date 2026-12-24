@@ -1,6 +1,6 @@
 {
 	"textures": {
-		"particle": "cobblemon:orb_life",
+		"particle": "cobblemon:block/decorative/orb_life",
 		"texture": "orb_flame"
 	},
 	"elements": [
