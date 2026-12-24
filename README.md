@@ -1,9 +1,13 @@
-# Cobblemon — Fabric port to Minecraft 26.1.2
+# Cobblemon — Fabric port to Minecraft 26.4
 
 Port of [Cobblemon](https://gitlab.com/cable-mc/cobblemon) **1.8.2** (upstream commit
-`643bf9068b51c829316429916373e5aa9864b8b9`, originally Minecraft 1.21.1) to **Minecraft 26.1.2 on Fabric**.
+`643bf9068b51c829316429916373e5aa9864b8b9`, originally Minecraft 1.21.1) to **Minecraft 26.4 on Fabric**.
+It builds on [Scwunge's unofficial 26.1.2 port](https://github.com/Scwunge/cobblemon-port-26.1.2).
 
-The first commit in this repository is the upstream 1.8.2 source, unmodified, flattened from the
+**Test build.** Download the jar from [Releases](https://github.com/deezerw/cobblemon-26.4-port/releases); what works and what is untested is in
+`RELEASE_NOTES.md`. Report bugs in this repository, not to Cobblemon or Scwunge.
+
+The port started from the upstream 1.8.2 source, flattened from the
 Architectury `common` + `fabric` modules into a single Fabric project (the NeoForge module is dropped).
 Every later commit is port work, so `git diff <first-commit>` shows exactly what changed.
 
