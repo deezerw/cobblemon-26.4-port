@@ -9,7 +9,7 @@ It builds on [Scwunge's unofficial 26.1.2 port](https://github.com/Scwunge/cobbl
 
 The port started from the upstream 1.8.2 source, flattened from the
 Architectury `common` + `fabric` modules into a single Fabric project (the NeoForge module is dropped).
-Every later commit is port work, so `git diff <first-commit>` shows exactly what changed.
+The first commit here is Scwunge's 26.1.2 port with the versions set to 26.4; every later commit is 26.4 port work.
 
 ## Licence
 
