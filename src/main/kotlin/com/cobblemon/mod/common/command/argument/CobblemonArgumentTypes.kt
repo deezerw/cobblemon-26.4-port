@@ -14,6 +14,7 @@ import com.mojang.brigadier.context.CommandContext
 import com.mojang.brigadier.suggestion.Suggestions
 import com.mojang.brigadier.suggestion.SuggestionsBuilder
 import com.mojang.serialization.MapCodec
+import io.netty.buffer.ByteBuf
 import java.util.concurrent.CompletableFuture
 import kotlin.reflect.KClass
 import net.minecraft.commands.ParseContext
@@ -56,7 +57,9 @@ object CobblemonArgumentTypes {
             is ArgumentType<*> -> BrigadierArgumentBridge(made as ArgumentType<Any>)
             else -> error("${argumentClass.simpleName} is neither a Brigadier nor a serializable argument")
         }
-        val type = SerializableArgument.Type(MapCodec.unit(prototype), StreamCodec.unit(prototype))
+        // Not StreamCodec.unit: it only encodes the prototype itself, and every command holds its own instance.
+        val streamCodec = StreamCodec.of<ByteBuf, SerializableArgument<Any>>({ _, _ -> }, { prototype })
+        val type = SerializableArgument.Type(MapCodec.unit(prototype), streamCodec)
         types[argumentClass] = type
         return type
     }
