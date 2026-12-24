@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.mixin.client;
 
+import com.cobblemon.mod.common.net.messages.server.riding.DismountPokemonPacket;
 import com.cobblemon.mod.common.CobblemonNetwork;
 import com.cobblemon.mod.common.DoubleJump;
 import com.cobblemon.mod.common.OrientationControllable;
@@ -88,6 +89,21 @@ public abstract class LocalPlayerMixin extends AbstractClientPlayer implements O
         if (!vehicleController.isActive() || vehicleController.getOrientation() == cobblemon$lastOrientation) return;
         cobblemon$lastOrientation = vehicleController.getOrientation() != null ? new Matrix3f(vehicleController.getOrientation()) : null;
         CobblemonNetwork.INSTANCE.sendToServer(new ServerboundUpdateOrientationPacket(this.getVehicle().getId(), vehicleController.getOrientation()));
+    }
+
+    @Unique private boolean cobblemon$wasShiftDown;
+    @Unique private Entity cobblemon$lastVehicle;
+
+    @Inject(method = "tick", at = @At("TAIL"))
+    private void cobblemon$dismountOnShift(CallbackInfo ci) {
+        boolean shiftDown = this.input.keyPresses.shift();
+        Entity vehicle = this.getVehicle();
+        if (shiftDown && !cobblemon$wasShiftDown && vehicle == cobblemon$lastVehicle
+                && vehicle instanceof PokemonEntity pokemon && pokemon.dismountsOnShift((Player)(Object)this)) {
+            CobblemonNetwork.INSTANCE.sendToServer(new DismountPokemonPacket());
+        }
+        cobblemon$wasShiftDown = shiftDown;
+        cobblemon$lastVehicle = vehicle;
     }
 
     @Inject(method = "rideTick", at = @At("HEAD"))

@@ -504,7 +504,7 @@ class DolphinBehaviour : RidingBehaviour<DolphinSettings, DolphinState> {
     }
 
     override fun dismountOnShift(settings: DolphinSettings, state: DolphinState, vehicle: PokemonEntity): Boolean {
-        return false
+        return true
     }
 
     override fun shouldRotatePokemonHead(

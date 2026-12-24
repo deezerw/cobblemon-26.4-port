@@ -567,7 +567,7 @@ class BirdBehaviour : RidingBehaviour<BirdSettings, BirdState> {
     }
 
     override fun dismountOnShift(settings: BirdSettings, state: BirdState, vehicle: PokemonEntity): Boolean {
-        return false
+        return vehicle.onGround() // shift descends in the air
     }
 
     override fun shouldRotatePokemonHead(

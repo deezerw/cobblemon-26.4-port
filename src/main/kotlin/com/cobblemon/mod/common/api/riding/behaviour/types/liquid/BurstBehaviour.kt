@@ -203,7 +203,7 @@ class BurstBehaviour : RidingBehaviour<BurstSettings, BurstState> {
     }
 
     override fun dismountOnShift(settings: BurstSettings, state: BurstState, vehicle: PokemonEntity): Boolean {
-        return false
+        return true
     }
 
     override fun shouldRotatePokemonHead(

@@ -352,7 +352,7 @@ class BoatBehaviour : RidingBehaviour<BoatSettings, BoatState> {
     }
 
     override fun dismountOnShift(settings: BoatSettings, state: BoatState, vehicle: PokemonEntity): Boolean {
-        return false
+        return true
     }
 
     override fun shouldRotatePokemonHead(

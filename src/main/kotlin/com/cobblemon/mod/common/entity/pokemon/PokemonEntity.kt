@@ -2360,6 +2360,10 @@ open class PokemonEntity(
         return result
     }
 
+    /** Whether a fresh press of shift takes this rider off, rather than being ride input such as descending. */
+    fun dismountsOnShift(rider: Player) = rider != controllingPassenger
+            || ifRidingAvailableSupply(false) { behaviour, settings, state -> behaviour.dismountOnShift(settings, state, this) }
+
     override fun tickRidden(driver: Player, movementInput: Vec3) {
         super.tickRidden(driver, movementInput)
         ifRidingAvailable { behaviour, settings, state ->

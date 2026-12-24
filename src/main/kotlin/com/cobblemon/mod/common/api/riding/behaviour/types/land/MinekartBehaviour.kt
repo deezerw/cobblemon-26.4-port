@@ -416,7 +416,7 @@ class MinekartBehaviour : RidingBehaviour<MinekartSettings, MinekartState> {
         state: MinekartState,
         vehicle: PokemonEntity
     ): Boolean {
-        return false
+        return true
     }
 
     override fun shouldRotatePokemonHead(

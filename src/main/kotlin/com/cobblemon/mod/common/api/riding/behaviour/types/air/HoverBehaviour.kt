@@ -392,7 +392,7 @@ class HoverBehaviour : RidingBehaviour<HoverSettings, HoverState> {
         state: HoverState,
         vehicle: PokemonEntity
     ): Boolean {
-        return false
+        return vehicle.onGround() // shift descends in the air
     }
 
     override fun shouldRotatePokemonHead(

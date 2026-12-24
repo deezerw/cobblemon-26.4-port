@@ -219,11 +219,8 @@ public abstract class PlayerMixin extends Avatar implements ScannableEntity, Ori
             at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/player/Player;wantsToStopRiding()Z")
     )
     public boolean delegateDismountToController(Player instance, Operation<Boolean> original) {
-        if (this.getVehicle() instanceof PokemonEntity pokemonEntity) {
-            return pokemonEntity.ifRidingAvailableSupply(false, (behaviour, settings, state) -> {
-                return behaviour.dismountOnShift(settings, state, pokemonEntity) && original.call(instance);
-            });
-        }
+        // Handled on the client (LocalPlayerMixin): it needs a fresh press, as shift is held to open the ride menu
+        if (this.getVehicle() instanceof PokemonEntity) return false;
         return original.call(instance);
     }
 

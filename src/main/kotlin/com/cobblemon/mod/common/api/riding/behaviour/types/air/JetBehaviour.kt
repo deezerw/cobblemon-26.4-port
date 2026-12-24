@@ -407,7 +407,7 @@ class JetBehaviour : RidingBehaviour<JetSettings, JetState> {
     }
 
     override fun dismountOnShift(settings: JetSettings, state: JetState, vehicle: PokemonEntity): Boolean {
-        return false
+        return vehicle.onGround() // shift descends in the air
     }
 
     override fun shouldRotatePokemonHead(

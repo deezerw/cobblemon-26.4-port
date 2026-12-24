@@ -21,13 +21,14 @@ import org.spongepowered.asm.mixin.injection.At;
 
 @Mixin(ClientPacketListener.class)
 public class ClientPacketListenerMixin {
-    // No riding behaviour dismounts on shift; the send-out key does
+    // Where shift is ride input (diving, for example), only the send-out key dismounts
     @WrapOperation(
             method = "handleSetEntityPassengersPacket",
             at = @At(value = "INVOKE", target = "Lnet/minecraft/client/KeyMapping;getTranslatedKeyMessage()Lnet/minecraft/network/chat/Component;")
     )
     private Component cobblemon$showPokemonDismountKey(KeyMapping instance, Operation<Component> original) {
-        boolean ridingPokemon = Minecraft.getInstance().player.getVehicle() instanceof PokemonEntity;
-        return original.call(ridingPokemon ? PartySendBinding.INSTANCE : instance);
+        var player = Minecraft.getInstance().player;
+        boolean shiftIsRideInput = player.getVehicle() instanceof PokemonEntity pokemon && !pokemon.dismountsOnShift(player);
+        return original.call(shiftIsRideInput ? PartySendBinding.INSTANCE : instance);
     }
 }

@@ -381,7 +381,7 @@ class VehicleBehaviour : RidingBehaviour<VehicleSettings, VehicleState> {
         state: VehicleState,
         vehicle: PokemonEntity
     ): Boolean {
-        return false
+        return vehicle.deltaMovement.horizontalDistance() < 0.1 // shift drifts while moving
     }
 
     override fun shouldRotatePokemonHead(

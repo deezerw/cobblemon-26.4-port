@@ -258,7 +258,7 @@ class HelicopterBehaviour : RidingBehaviour<HelicopterSettings, RidingBehaviourS
     }
 
     override fun dismountOnShift(settings: HelicopterSettings, state: RidingBehaviourState, vehicle: PokemonEntity): Boolean {
-        return false
+        return vehicle.onGround() // shift descends in the air
     }
 
     override fun shouldRotatePokemonHead(
