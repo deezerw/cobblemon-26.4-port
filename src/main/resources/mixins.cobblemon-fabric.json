@@ -14,5 +14,8 @@
     "FabricBrewingStandMenuMixin",
     "PlayerMixin",
     "ServerEntityMixin"
-  ]
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }

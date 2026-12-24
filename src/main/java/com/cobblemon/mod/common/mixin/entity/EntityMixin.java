@@ -109,7 +109,7 @@ public abstract class EntityMixin {
     public void cobblemon$customPusherLogic(Entity pusher, double x, double y, double z,
                                             Operation<Void> original,
                                             @Local(argsOnly = true) Entity pushee,
-                                            @Local(name = "e") double e, @Local(name = "d") double d,
+                                            @Local(name = "za") double e, @Local(name = "xa") double d,
                                             @Share("pusherIsPlayerOrPokemon") LocalBooleanRef pusherIsPlayerOrPokemon,
                                             @Share("pusheeIsPlayerOrPokemon") LocalBooleanRef pusheeIsPlayerOrPokemon,
                                             @Share("pusheeReceivedForce")LocalFloatRef pusheeReceivedForce) {
@@ -147,7 +147,7 @@ public abstract class EntityMixin {
             at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;push(DDD)V", ordinal = 1)
     )
     public void cobblemon$customPusheeLogic(Entity pusher, double x, double y, double z, Operation<Void> original,
-                                            @Local(name = "e") double e, @Local(name = "d") double d,
+                                            @Local(name = "za") double e, @Local(name = "xa") double d,
                                             @Share("pusherIsPlayerOrPokemon") LocalBooleanRef pusherIsPlayerOrPokemon,
                                             @Share("pusheeIsPlayerOrPokemon") LocalBooleanRef pusheeIsPlayerOrPokemon,
                                             @Share("pusheeReceivedForce")LocalFloatRef pusheeReceivedForce) {

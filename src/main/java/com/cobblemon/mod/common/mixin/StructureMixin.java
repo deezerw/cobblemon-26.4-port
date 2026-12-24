@@ -8,37 +8,26 @@
 
 package com.cobblemon.mod.common.mixin;
 
+import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.cobblemon.mod.common.mixin.accessor.SinglePoolElementAccessor;
 import com.cobblemon.mod.common.world.structureprocessors.HeightRangeStructureProcessor;
 import com.llamalad7.mixinextras.sugar.Local;
-import net.minecraft.core.Holder;
-import net.minecraft.core.RegistryAccess;
-import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.LevelHeightAccessor;
-import net.minecraft.world.level.biome.Biome;
-import net.minecraft.world.level.biome.BiomeSource;
 import net.minecraft.world.level.chunk.ChunkGenerator;
 import net.minecraft.world.level.levelgen.RandomState;
 import net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.levelgen.structure.StructurePiece;
 import net.minecraft.world.level.levelgen.structure.StructureStart;
-import net.minecraft.world.level.levelgen.structure.pieces.PiecesContainer;
 import net.minecraft.world.level.levelgen.structure.pools.SinglePoolElement;
 import net.minecraft.world.level.levelgen.structure.pools.StructurePoolElement;
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessor;
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorList;
-import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplateManager;
 import org.spongepowered.asm.mixin.Mixin;
-import net.minecraft.world.level.Level;
-import net.minecraft.resources.ResourceKey;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 import java.util.Optional;
-import java.util.function.Predicate;
 
 @Mixin(Structure.class)
 public abstract class StructureMixin {
@@ -49,22 +38,16 @@ public abstract class StructureMixin {
 	 * Crab Note: We have to make this has to happen here rather than in the processor itself. Terrain adaptation and {@code /locate}
 	 * both read the start, so by the time processors run the terrain has already been generated and the
 	 * structure is already on the map which previously were left behdind when we were trying to make some structures not generate via processor. Now
-	 * Returning {@link StructureStart#INVALID_START} keeps the start from ever existing, which makes sure that weird generation isn't left behind.
+	 * Returning null (26.x: no start) keeps the start from ever existing, which makes sure that weird generation isn't left behind.
 	 */
-	@Inject(
-			method = "generate",
-			at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/levelgen/structure/StructureStart;isValid()Z"),
-			cancellable = true
-	)
-	private void cobblemon$rejectStartsOutsideHeightRange(
-			Holder<Structure> selected, ResourceKey<Level> dimension,
-			RegistryAccess registryAccess, ChunkGenerator chunkGenerator, BiomeSource biomeSource,
-			RandomState randomState, StructureTemplateManager structureTemplateManager, long seed,
-			ChunkPos chunkPos, int references, LevelHeightAccessor heightAccessor,
-			Predicate<Holder<Biome>> validBiome,
-			CallbackInfoReturnable<StructureStart> cir,
-			@Local StructureStart structureStart
+	@ModifyReturnValue(method = "generate", at = @At("RETURN"))
+	private StructureStart cobblemon$rejectStartsOutsideHeightRange(
+			StructureStart structureStart,
+			@Local(argsOnly = true) ChunkGenerator chunkGenerator,
+			@Local(argsOnly = true) RandomState randomState,
+			@Local(argsOnly = true) LevelHeightAccessor heightAccessor
 	) {
+		if (structureStart == null) return null;
 		for (StructurePiece piece : structureStart.getPieces()) {
 			if (!(piece instanceof PoolElementStructurePiece poolPiece)) {
 				continue;
@@ -83,10 +66,10 @@ public abstract class StructureMixin {
 			);
 
 			if (!valid) {
-				cir.setReturnValue(new StructureStart(selected.value(), chunkPos, references, new PiecesContainer(java.util.List.of()))); // shortcut: an empty start stands in for the removed INVALID_START constant
-				return;
+				return null;
 			}
 		}
+		return structureStart;
 	}
 
 	@Unique

@@ -4,6 +4,7 @@
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "injectors": {
+    "defaultRequire": 1,
     "maxShiftBy": 2
   },
   "client": [
@@ -24,7 +25,6 @@
     "client.EditBoxMixin",
     "client.ChannelMixin",
     "client.ClientRecipeBookMixin",
-    "client.EntryListWidgetMixin",
     "client.GameRendererMixin",
     "client.GuiGraphicsExtractorMixin",
     "client.HumanoidModelMixin",

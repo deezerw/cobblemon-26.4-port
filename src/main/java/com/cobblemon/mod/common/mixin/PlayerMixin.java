@@ -40,7 +40,6 @@ import com.cobblemon.mod.common.util.DataKeys;
 import com.cobblemon.mod.common.world.gamerules.CobblemonGameRules;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import com.llamalad7.mixinextras.sugar.Local;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.Tag;
 import net.minecraft.network.chat.Component;
@@ -304,13 +303,13 @@ public abstract class PlayerMixin extends Avatar implements ScannableEntity, Ori
      */
     @WrapOperation(
             method = "doSweepAttack",
-            at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;knockback(DDD)V")
+            at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;knockback(DDDLnet/minecraft/world/damagesource/DamageSource;F)V")
     )
-    private void cobblemon$skipKnockbackOnImmunePokemon(LivingEntity target, double strength, double x, double z, Operation<Void> original, @Local(argsOnly = true) DamageSource source) {
+    private void cobblemon$skipKnockbackOnImmunePokemon(LivingEntity target, double strength, double x, double z, DamageSource source, float damage, Operation<Void> original) {
         if (target instanceof PokemonEntity pokemonEntity && pokemonEntity.level() instanceof ServerLevel level && pokemonEntity.isInvulnerableTo(level, source)) {
             return;
         }
-        original.call(target, strength, x, z);
+        original.call(target, strength, x, z, source, damage);
     }
 
     /** See {@link ShoulderData}: define the synced shoulder data right after Player's own entity data. */

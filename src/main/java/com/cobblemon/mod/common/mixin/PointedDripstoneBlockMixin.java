@@ -9,25 +9,22 @@
 package com.cobblemon.mod.common.mixin;
 
 import com.cobblemon.mod.common.api.tags.CobblemonBlockTags;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.PointedDripstoneBlock;
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.SpeleothemBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Redirect;
-import org.spongepowered.asm.mixin.injection.Slice;
 
-@Mixin(PointedDripstoneBlock.class)
+/** Lets dripstone also grow from moon stone ore. The base block check lives in SpeleothemBlock in 26.x. */
+@Mixin(SpeleothemBlock.class)
 public abstract class PointedDripstoneBlockMixin {
-
-    @Redirect(
-            method = "canGrow(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/state/BlockState;)Z",
-            at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/state/BlockState;is(Ljava/lang/Object;)Z", ordinal = 0),
-            slice = @Slice(from = @At(value = "FIELD", target = "Lnet/minecraft/world/level/block/Blocks;DRIPSTONE_BLOCK:Lnet/minecraft/world/level/block/Block;"))
+    @WrapOperation(
+            method = "canGrow",
+            at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/state/BlockState;is(Ljava/lang/Object;)Z")
     )
-    // BlockState#is(Block) is TypedInstance#is(T) since 1.21.9, which erases to is(Object)
-    private static boolean cobblemon$validateMoonStoneDripstone(BlockState instance, Object block) {
-        return instance.is(CobblemonBlockTags.DRIPSTONE_GROWABLE);
+    private boolean cobblemon$validateMoonStoneDripstone(BlockState instance, Object block, Operation<Boolean> original) {
+        return original.call(instance, block) || (block == Blocks.DRIPSTONE_BLOCK && instance.is(CobblemonBlockTags.DRIPSTONE_GROWABLE));
     }
-
 }

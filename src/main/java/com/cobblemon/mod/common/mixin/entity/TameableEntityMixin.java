@@ -8,19 +8,21 @@
 
 package com.cobblemon.mod.common.mixin.entity;
 
+import net.minecraft.world.entity.LivingEntity;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.cobblemon.mod.common.entity.pokemon.PokemonEntity;
 import net.minecraft.world.entity.TamableAnimal;
-import net.minecraft.world.level.Level;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Redirect;
 
 @Mixin(TamableAnimal.class)
 public class TameableEntityMixin {
 
-    @Redirect(method = "die", at = @At(value = "FIELD", target = "Lnet/minecraft/world/level/Level;isClientSide:Z"))
-    public boolean cobblemon$checkIfPokemonBeforeSendingMessage(Level world) {
-        return world.isClientSide() || (this.getClass().isAssignableFrom(PokemonEntity.class));
+    /** Pokémon don't send the pet death message: without an owner here, vanilla skips it. */
+    @WrapOperation(method = "die", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/TamableAnimal;getOwner()Lnet/minecraft/world/entity/LivingEntity;"))
+    private LivingEntity cobblemon$checkIfPokemonBeforeSendingMessage(TamableAnimal instance, Operation<LivingEntity> original) {
+        return instance instanceof PokemonEntity ? null : original.call(instance);
     }
 
 }

@@ -42,7 +42,6 @@ public class FabricSoundEngineMixin {
             @Local(name = "attenuationDistance") float g,
             @Local(name = "isLooping") boolean bl2,
             @Local(name = "isStreaming") boolean bl3,
-            @Local(name = "isRelative") boolean bl,
             @Local(name = "position") Vec3 vec3,
             @Local(name = "handle") ChannelAccess.ChannelHandle handle
     ) {
@@ -70,7 +69,7 @@ public class FabricSoundEngineMixin {
 
             channel.setLooping(bl2 && !bl3);
             channel.setSelfPosition(vec3);
-            channel.setRelative(bl);
+            channel.setRelative(sound.isRelative());
         });
     }
 
