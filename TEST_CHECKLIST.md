@@ -75,6 +75,7 @@ Re-place the lab blocks with `function cobblemon_test:setup` (it does not spawn 
 - [ ] `/reload` with a player online: no errors in the log (server reload was clean on 2026-12-23).
 
 ### Structures and worldgen (needs the normal world, not testlab)
+- Console sweep on testlab (2026-12-23): all 67 structure ids placed. Fixed: flowerbed templates used a block name that 26.x lacks (dirt_block), and the crumbling and rooted arch ruins had an empty start pool so they could never place (now they generate underground). Still unexplained: pinkflowerbed_clearing placed at +x on the floating platform but failed at -x. Test on ground in the normal world before calling it fine.
 - [ ] Pokecenter villages spawn, and the per-village limit holds (structure pool mixin now applies again).
 - [ ] Berry farm structures respect their limit.
 - [ ] Shipwreck cove treasure map (fishing boat loot) points at a real shipwreck.
