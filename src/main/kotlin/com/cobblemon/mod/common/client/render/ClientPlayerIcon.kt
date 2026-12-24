@@ -8,7 +8,8 @@
 
 package com.cobblemon.mod.common.client.render
 
-import net.minecraft.client.renderer.rendertype.RenderTypes
+import net.minecraft.util.LightCoordsUtil
+import net.minecraft.client.renderer.texture.OverlayTexture
 import net.minecraft.client.renderer.rendertype.RenderSetup
 import net.minecraft.client.renderer.rendertype.RenderType
 import net.minecraft.client.renderer.SubmitNodeCollector
@@ -105,11 +106,15 @@ abstract class ClientPlayerIcon(expiryTime: Int? = null) {
 
     /** Constructs the vertices for the rendered quad. */
     protected open fun buildTag(model: Matrix4f, vertices: VertexConsumer) {
-        vertices.addVertex(model, -0.5f, 0f, 0f).setUv(0f, 0f).setColor(1f, 1f, 1f, 1f)
-        vertices.addVertex(model, -0.5f, 1f, 0f).setUv(0f, 1f).setColor(1f, 1f, 1f, 1f)
-        vertices.addVertex(model, 0.5f, 1f, 0f).setUv(1f, 1f).setColor(1f, 1f, 1f, 1f)
-        vertices.addVertex(model, 0.5f, 0f, 0f).setUv(1f, 0f).setColor(1f, 1f, 1f, 1f)
+        vertices.addVertex(model, -0.5f, 0f, 0f).setUv(0f, 0f).setColor(1f, 1f, 1f, 1f).setEntityExtras()
+        vertices.addVertex(model, -0.5f, 1f, 0f).setUv(0f, 1f).setColor(1f, 1f, 1f, 1f).setEntityExtras()
+        vertices.addVertex(model, 0.5f, 1f, 0f).setUv(1f, 1f).setColor(1f, 1f, 1f, 1f).setEntityExtras()
+        vertices.addVertex(model, 0.5f, 0f, 0f).setUv(1f, 0f).setColor(1f, 1f, 1f, 1f).setEntityExtras()
     }
+
+    /** The entity vertex format needs these on every vertex, though an unlit icon does not use them. */
+    private fun VertexConsumer.setEntityExtras() =
+        setOverlay(OverlayTexture.NO_OVERLAY).setLight(LightCoordsUtil.FULL_BRIGHT).setNormal(0f, 1f, 0f)
 
     /** Submits the quad, faded by the icon's current alpha. */
     private fun drawTag(poseStack: PoseStack, submitNodeCollector: SubmitNodeCollector) {
