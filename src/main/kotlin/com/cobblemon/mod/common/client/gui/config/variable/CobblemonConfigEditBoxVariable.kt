@@ -107,7 +107,7 @@ class CobblemonConfigIntVariable(
                 } else {
                     val errorLang = lang("config.ui.error.int_constraint", intConstraintAnnotation.min, intConstraintAnnotation.max).red()
                     tooltip = Tooltip.create(tooltipLang.plainCopy().add(Component.literal("\n")).add(errorLang))
-                    editBox.setTextColor(0xFF5555) // RED, as ChatFormatting no longer exposes a colour
+                    editBox.setTextColor(0xFFFF5555.toInt()) // RED, as ChatFormatting no longer exposes a colour
                 }
             }
         }
