@@ -24,7 +24,8 @@ import com.cobblemon.mod.common.util.vanillaSound
 object BattleMusicController {
 
     /** The last [BattleMusicInstance] played. */
-    var music = BattleMusicInstance(vanillaSound("music.game").value(), 0.0F, 0.0F) // shortcut: placeholder until a track is set; SoundEvents.EMPTY is gone in 26.x
+    // Starts as the vanilla game track; every battle sets the real track before the first comparison.
+    var music = BattleMusicInstance(vanillaSound("music.game").value(), 0.0F, 0.0F)
         private set
 
     /**
