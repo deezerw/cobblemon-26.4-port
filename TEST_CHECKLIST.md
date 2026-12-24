@@ -81,6 +81,10 @@ Re-place the lab blocks with `function cobblemon_test:setup` (it does not spawn 
 - [ ] Shipwreck cove treasure map (fishing boat loot) points at a real shipwreck.
 - [ ] Repurposed Structures pack: not installed on live or test, so inactive. Test only if the mod is added.
 
+### Worldgen features (sweep on testlab, 2026-12-23)
+- 78 configured features placed with `place feature`. 43 placed on the stone platform. 35 failed; 30 still failed after a retry at ground level (plants) or underground (ores). The flat testlab has only dirt and grass, so stone-target ores can't place there, and plants need natural ground. Inconclusive: re-test these in the normal world at real terrain.
+- Ore list still failing on testlab: dawn, dripstone moon, dusk, fire, ice, leaf, moon, nether fire, shiny, sun, thunder, water stone. Apricorn trees, berry groves, mints, medicinal leek, revival herb, saccharine tree, type gems, galarica bushes, hearty grains, ancient wellsprings.
+
 ### Spawning
 - [ ] Natural spawns in the Overworld biomes produce species.
 - [ ] Nether and End: species counts are low (design choice pending). Confirm the spawn is acceptable or ask for more.
