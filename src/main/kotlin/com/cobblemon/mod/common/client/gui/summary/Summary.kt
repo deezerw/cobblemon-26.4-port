@@ -120,7 +120,7 @@ class Summary private constructor(party: Collection<Pokemon?>, private val edita
         fun open(party: Collection<Pokemon?>, editable: Boolean = true, selection: Int = 0) {
             val mc = Minecraft.getInstance()
             val screen = Summary(party, editable, selection)
-            mc.setScreenAndShow(screen)
+            mc.gui.setScreen(screen)
         }
     }
 

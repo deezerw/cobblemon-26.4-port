@@ -136,7 +136,7 @@ class PokedexGUI private constructor(
             }
             val mc = Minecraft.getInstance()
             val screen = PokedexGUI(type, species, blockPos)
-            mc.setScreenAndShow(screen)
+            mc.gui.setScreen(screen)
         }
     }
 

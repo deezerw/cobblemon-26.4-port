@@ -97,7 +97,7 @@ object PartySendBinding : CobblemonBlockingKeyBinding(
     private fun toggleBattleScreen(battle: ClientBattle) {
         battle.minimised = !battle.minimised
         if (!battle.minimised && !Minecraft.getInstance().gui.hud.isHidden) {
-            Minecraft.getInstance().setScreenAndShow(BattleGUI())
+            Minecraft.getInstance().gui.setScreen(BattleGUI())
         }
     }
 

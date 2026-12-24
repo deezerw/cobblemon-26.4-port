@@ -120,7 +120,7 @@ fun createPlayerInteractGui(optionsPacket: PlayerInteractOptionsPacket): Interac
         colour = { null },
         tooltipText = "cobblemon.ui.interact.battle",
         onPress = {
-            Minecraft.getInstance().setScreenAndShow(BattleConfigureGUI(optionsPacket, activeBattleRequest, activeTeamRequest))
+            Minecraft.getInstance().gui.setScreen(BattleConfigureGUI(optionsPacket, activeBattleRequest, activeTeamRequest))
         }
     )
 

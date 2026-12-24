@@ -94,7 +94,7 @@ class NPCEditorScreen(
                 label = lang("ui.entity.behaviour_editor"),
             ) {
                 val entity = this.minecraft!!.level!!.getEntity(npcId) as? LivingEntity ?: return@NPCEditorButton // Unlikely
-                minecraft!!.setScreenAndShow(BehaviourEditorScreen(entity = entity, appliedBehaviours = dto.behaviours))
+                minecraft!!.gui.setScreen(BehaviourEditorScreen(entity = entity, appliedBehaviours = dto.behaviours))
             }
         )
 

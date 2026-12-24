@@ -57,14 +57,14 @@ class HabitatPoolSelectionGUI(
                 selectedPoolId = selectedPoolId,
                 onSelect = { poolId ->
                     onSelect(poolId)
-                    Minecraft.getInstance().setScreenAndShow(parentScreen)
+                    Minecraft.getInstance().gui.setScreen(parentScreen)
                 }
             )
         )
 
         addRenderableWidget(
             Button.builder(lang("ui.edit.habitat.pool.back")) {
-                Minecraft.getInstance().setScreenAndShow(parentScreen)
+                Minecraft.getInstance().gui.setScreen(parentScreen)
             }.bounds(10, height - (backButtonHeight + backButtonBottomMargin), listWidth, backButtonHeight).build()
         )
     }

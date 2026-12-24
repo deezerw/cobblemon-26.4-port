@@ -113,6 +113,6 @@ class CobblemonConfigScreen(
     }
 
     override fun onClose() {
-        minecraft?.let { if (previousScreen != null) it.setScreenAndShow(previousScreen) else ScreenCompat.clearScreen(it) }
+        minecraft?.let { if (previousScreen != null) it.gui.setScreen(previousScreen) else ScreenCompat.clearScreen(it) }
     }
 }
