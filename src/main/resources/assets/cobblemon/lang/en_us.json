@@ -9604,5 +9604,11 @@
   "stat.cobblemon.reel_ins": "PokéRod Catches",
   "stat.cobblemon.riding_land": "Distance by Pokémon on Land",
   "stat.cobblemon.riding_air": "Distance by Pokémon in Air",
-  "stat.cobblemon.riding_liquid": "Distance by Pokémon in Liquid"
+  "stat.cobblemon.riding_liquid": "Distance by Pokémon in Liquid",
+  "cobblemon.ui.pokedex.title": "Pokédex",
+  "cobblemon.ui.pc.title": "PC",
+  "cobblemon.ui.interact.player": "Player",
+  "cobblemon.ui.interact.pokemon": "Pokémon",
+  "cobblemon.ui.interact.moveselect": "Move Select",
+  "cobblemon.debug": "Cobblemon Debug"
 }
