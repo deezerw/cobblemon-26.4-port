@@ -8,7 +8,6 @@
 
 package com.cobblemon.mod.common.entity.pokemon
 
-import com.cobblemon.mod.common.util.randomTeleport
 import com.cobblemon.mod.common.util.center
 import com.cobblemon.mod.common.util.shoulderEntityLeft
 import com.cobblemon.mod.common.util.shoulderEntityRight
@@ -769,7 +768,7 @@ open class PokemonEntity(
                 val heightAllowance = 4.0 // Allow spawning up to x blocks above the pastureBlock y level
 
                 // Attempt tp and recall if it fails
-                if (!this.randomTeleport(tpPos.x, tpPos.y + heightAllowance, tpPos.z, false)) {
+                if (!this.randomTeleport(tpPos.x, tpPos.y + heightAllowance, tpPos.z, false) { _ -> false }) {
                     // If the teleport was not successful then recall the mon
                     this.tethering = null
                     this.pokemon.recall()

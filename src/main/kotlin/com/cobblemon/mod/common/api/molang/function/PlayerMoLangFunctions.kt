@@ -9,7 +9,6 @@
 package com.cobblemon.mod.common.api.molang.function
 
 import com.cobblemon.mod.common.util.displayClientMessage
-import com.cobblemon.mod.common.util.randomTeleport
 import com.bedrockk.molang.runtime.MoLangEnvironment
 import com.bedrockk.molang.runtime.MoParams
 import com.bedrockk.molang.runtime.struct.ArrayStruct
@@ -171,7 +170,7 @@ object PlayerMoLangFunctions : AbstractMoLangFunctionHolder<Player>() {
             val y = params.getDouble(1)
             val z = params.getDouble(2)
             val playParticleOptions = params.getBooleanOrNull(3) ?: false
-            player.randomTeleport(x, y, z, playParticleOptions)
+            player.randomTeleport(x, y, z, playParticleOptions) { _ -> false }
         }
         functions["heal"] = { params ->
             val amount = params.getDoubleOrNull(0) ?: player.maxHealth
