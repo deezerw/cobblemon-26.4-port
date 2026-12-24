@@ -8,6 +8,9 @@
 
 package com.cobblemon.mod.common.block.decor
 
+import net.minecraft.world.level.block.sounds.BlockSoundSet
+import net.minecraft.resources.ResourceKey
+import java.util.Optional
 import net.minecraft.world.level.block.BonemealSource
 import net.minecraft.world.level.ScheduledTickAccess
 import net.minecraft.world.level.LevelReader
@@ -201,7 +204,7 @@ class TerrainSeedBlock(private val terrainSeedType: TerrainSeedType, settings: P
     private fun isLower(state: BlockState): Boolean =
         state.`is`(this.terrainSeedType.getCropBlock()) && state.getValue(HALF) == DoubleBlockHalf.LOWER
 
-    // shortcut: 26.x sound is fixed per block in properties, so state-dependent sounds (water, mimicked block) are lost, upgrade by splitting into separate blocks or a sound-set per state
+    override fun getSounds(state: BlockState): Optional<ResourceKey<BlockSoundSet>> = Optional.of(CobblemonSounds.HEARTY_GRAINS_SOUNDS)
 
     @Suppress("unused")
     enum class TerrainSeedType : StringRepresentable {

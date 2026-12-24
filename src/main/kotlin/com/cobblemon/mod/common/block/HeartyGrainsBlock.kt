@@ -8,6 +8,9 @@
 
 package com.cobblemon.mod.common.block
 
+import net.minecraft.world.level.block.sounds.BlockSoundSet
+import net.minecraft.resources.ResourceKey
+import java.util.Optional
 import net.minecraft.world.level.block.BonemealSource
 import com.cobblemon.mod.common.util.simpleCodec
 import net.minecraft.world.level.ScheduledTickAccess
@@ -221,5 +224,6 @@ class HeartyGrainsBlock(settings: Properties) : CropBlock(settings), SimpleWater
     private fun isLower(state: BlockState): Boolean =
         state.`is`(CobblemonBlocks.HEARTY_GRAINS) && state.getValue(HALF) == DoubleBlockHalf.LOWER
 
-    // shortcut: 26.x sound is fixed per block in properties, so state-dependent sounds (water, mimicked block) are lost, upgrade by splitting into separate blocks or a sound-set per state
+    override fun getSounds(state: BlockState): Optional<ResourceKey<BlockSoundSet>> =
+        Optional.of(if (state.getValue(WATERLOGGED)) CobblemonSounds.HEARTY_GRAINS_WATER_SOUNDS else CobblemonSounds.HEARTY_GRAINS_SOUNDS)
 }

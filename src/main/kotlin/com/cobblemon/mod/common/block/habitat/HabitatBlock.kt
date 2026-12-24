@@ -8,6 +8,9 @@
 
 package com.cobblemon.mod.common.block.habitat
 
+import net.minecraft.world.level.block.sounds.BlockSoundSet
+import net.minecraft.resources.ResourceKey
+import java.util.Optional
 import com.cobblemon.mod.common.CobblemonBlockEntities
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
@@ -150,5 +153,11 @@ class HabitatBlock(properties: Properties) : Block(properties), EntityBlock {
         blockEntity?.updateLevelAndPos(level, pos)
     }
 
-    // shortcut: 26.x sound is fixed per block in properties, so state-dependent sounds (water, mimicked block) are lost, upgrade by splitting into separate blocks or a sound-set per state
+    override fun getSounds(state: BlockState): Optional<ResourceKey<BlockSoundSet>> {
+        val level = this.level ?: return super.getSounds(state)
+        val pos = this.pos ?: return super.getSounds(state)
+        val blockEntity = level.getBlockEntity(pos) as? HabitatBlockEntity
+        val mimicState = blockEntity?.mimickedState ?: return super.getSounds(state)
+        return mimicState.sounds
+    }
 }
