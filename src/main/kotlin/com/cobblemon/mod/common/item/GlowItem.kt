@@ -23,10 +23,8 @@ import net.minecraft.sounds.SoundEvents
 
 class GlowItem(block: Block, settings: Properties) : BlockItem(block, settings.useItemDescriptionPrefix()), SignApplicator {
     override fun tryApplyToSign(level: Level, sign: SignBlockEntity, slot: SignTextSlot, stack: ItemStack, player: Player): Boolean {
-        if (sign.isWaxed) return false
         if (!sign.updateText({ it.withGlowingText(true) }, slot)) return false
         level.playSound(null, sign.blockPos, SoundEvents.GLOW_INK_SAC_USE, SoundSource.BLOCKS, 1f, 1f)
-        if (!player.hasInfiniteMaterials()) stack.shrink(1)
         return true
     }
 }
