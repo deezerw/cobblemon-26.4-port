@@ -29,6 +29,12 @@ object LevelUp {
     fun register(dispatcher : CommandDispatcher<CommandSourceStack>) {
         val command = Commands.literal("levelup")
             .permission(CobblemonPermissions.LEVEL_UP_SELF)
+            // slot first: "/levelup 2" would otherwise be read as a player named "2"
+            .then(
+                Commands.argument("slot", IntegerArgument.integer(1, 99))
+                    .requires(commandRequirement { it.entity is ServerPlayer && it.player != null })
+                    .executes { execute(it, it.source.playerOrException) }
+            )
             .then(
                 Commands.argument("player", EntityArgument.player())
                     .permission(CobblemonPermissions.LEVEL_UP_OTHER)
@@ -36,11 +42,6 @@ object LevelUp {
                         Commands.argument("slot", IntegerArgument.integer(1, 99))
                             .executes { execute(it, it.player()) }
                     )
-            )
-            .then(
-                Commands.argument("slot", IntegerArgument.integer(1, 99))
-                    .requires(commandRequirement { it.entity is ServerPlayer && it.player != null })
-                    .executes { execute(it, it.source.playerOrException) }
             )
 
         dispatcher.register(command)
