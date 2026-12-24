@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.fabric.permission
 
+import net.minecraft.resources.Identifier
+import net.fabricmc.fabric.api.permission.v1.PermissionContextOwner
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.permission.Permission
 import com.cobblemon.mod.common.api.permission.PermissionValidator
@@ -18,17 +20,21 @@ import net.minecraft.server.level.ServerPlayer
 
 class FabricPermissionValidator : PermissionValidator {
     override fun initialize() {
-        Cobblemon.LOGGER.info("Booting FabricPermissionValidator, permissions will be checked using fabric-permissions-api, see https://github.com/lucko/fabric-permissions-api")
+        Cobblemon.LOGGER.info("Booting FabricPermissionValidator, permissions will be checked using the Fabric permission api")
     }
 
-    // shortcut: the node-based check (fabric-permissions-api) is gone in 26.x, so this uses the operator level alone.
-    override fun hasPermission(player: ServerPlayer, permission: Permission) = player.permissions().hasPermission(permission.level.numericalValue.toVanillaPermission())
+    override fun hasPermission(player: ServerPlayer, permission: Permission) = check(player, permission.literal, permission.level.numericalValue)
 
-    override fun hasPermission(source: CommandSourceStack, permission: Permission) = source.permissions().hasPermission(permission.level.numericalValue.toVanillaPermission())
+    override fun hasPermission(source: CommandSourceStack, permission: Permission) = check(source, permission.literal, permission.level.numericalValue)
 
-    override fun hasPermission(player: ServerPlayer, permission: String, level: Int) = player.permissions().hasPermission(level.toVanillaPermission())
+    override fun hasPermission(player: ServerPlayer, permission: String, level: Int) = check(player, permission, level)
 
-    override fun hasPermission(source: CommandSourceStack, permission: String, level: Int) = source.permissions().hasPermission(level.toVanillaPermission())
+    override fun hasPermission(source: CommandSourceStack, permission: String, level: Int) = check(source, permission, level)
 
-    private fun Int.toVanillaPermission(): VanillaPermission = VanillaPermission.HasCommandLevel(PermissionLevel.byId(this))
+    /** Asks permission mods for the node (cobblemon.command.x is cobblemon:command.x in Fabric's api), falling back to the operator [level]. */
+    private fun check(owner: PermissionContextOwner, permission: String, level: Int): Boolean {
+        val node = Identifier.tryParse(permission.replaceFirst('.', ':'))
+        val fallback = PermissionLevel.byId(level)
+        return if (node != null) owner.checkPermission(node, fallback) else owner.permissionContext.permissionLevel().isEqualOrHigherThan(fallback)
+    }
 }
