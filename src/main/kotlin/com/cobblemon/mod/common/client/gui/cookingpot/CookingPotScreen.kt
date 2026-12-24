@@ -8,6 +8,8 @@
 
 package com.cobblemon.mod.common.client.gui.cookingpot
 
+import net.minecraft.client.gui.components.events.GuiEventListener
+import java.util.Optional
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.api.gui.legacyTextColour
 import com.cobblemon.mod.common.CobblemonNetwork.sendToServer
@@ -162,6 +164,10 @@ class CookingPotScreen(
             }
         }
     }
+
+    // Slots of a section are one rectangular widget in 26.x, and the cook button is inside the container slots' one.
+    override fun getChildAt(x: Double, y: Double): Optional<GuiEventListener> =
+        if (cookButton.isMouseOver(x, y)) Optional.of(cookButton) else super.getChildAt(x, y)
 
     override fun mouseClicked(event: MouseButtonEvent, doubleClick: Boolean): Boolean  {
         val mouseX = event.x()
