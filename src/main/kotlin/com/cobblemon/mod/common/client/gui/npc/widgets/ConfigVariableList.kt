@@ -77,7 +77,7 @@ class ConfigVariableList(
     open fun extractWidgetRenderState(context: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTicks: Float) {
         correctSize()
 
-        super.extractRenderState(context)
+        super.extractWidgetRenderState(context)
     }
 
     override fun mouseClicked(event: MouseButtonEvent, doubleClick: Boolean): Boolean  {

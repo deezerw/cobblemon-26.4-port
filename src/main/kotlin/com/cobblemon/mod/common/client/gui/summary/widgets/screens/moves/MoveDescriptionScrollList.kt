@@ -49,7 +49,7 @@ class MoveDescriptionScrollList(
             x + width,
             y + height
         )
-        super.extractRenderState(context)
+        super.extractWidgetRenderState(context)
         context.disableScissor()
     }
 

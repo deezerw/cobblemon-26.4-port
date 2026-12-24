@@ -153,7 +153,7 @@ class SimpleNPCTextInputWidget(
                 )
             }
         } else {
-            super.extractRenderState(context)
+            super.extractWidgetRenderState(context)
         }
     }
 }

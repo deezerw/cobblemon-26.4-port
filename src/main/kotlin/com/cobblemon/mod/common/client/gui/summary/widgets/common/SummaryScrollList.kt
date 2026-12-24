@@ -80,7 +80,7 @@ abstract class SummaryScrollList<T : ObjectSelectionList.Entry<T>>(
             x + width,
             y + height
         )
-        super.extractRenderState(context)
+        super.extractWidgetRenderState(context)
         context.disableScissor()
 
         // Scroll Overlay

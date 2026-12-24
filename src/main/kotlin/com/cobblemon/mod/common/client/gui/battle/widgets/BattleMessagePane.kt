@@ -163,7 +163,7 @@ class BattleMessagePane(
             this.x + 5 + width,
             appropriateY + 6 + textBoxHeight
         )
-        super.extractRenderState(context)
+        super.extractWidgetRenderState(context)
         context.disableScissor()
     }
 

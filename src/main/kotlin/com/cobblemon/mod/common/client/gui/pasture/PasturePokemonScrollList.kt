@@ -109,7 +109,7 @@ class PasturePokemonScrollList(
 
 
         context.pose().popPose()
-        super.extractRenderState(context)
+        super.extractWidgetRenderState(context)
 
         context.disableScissor()
 
