@@ -24,7 +24,9 @@ import net.minecraft.commands.CommandSourceStack
  */
 fun <T : ArgumentBuilder<CommandSourceStack, T>> ArgumentBuilder<CommandSourceStack, T>.permission(permission: Permission, appendRequirement: Boolean = true): T {
     val previous = this.requirement
-    return this.requires(commandRequirement { src ->
+    return this.requires(commandRequirement({ context ->
+        Cobblemon.permissionValidator.hasPermission(context, permission) && (!appendRequirement || previous.testContext(context))
+    }) { src ->
         Cobblemon.permissionValidator.hasPermission(src, permission) && (!appendRequirement || previous.test(src))
     })
 }
@@ -38,6 +40,6 @@ fun <T : ArgumentBuilder<CommandSourceStack, T>> ArgumentBuilder<CommandSourceSt
  * @return the [ArgumentBuilder].
  */
 fun <T : ArgumentBuilder<CommandSourceStack, T>> ArgumentBuilder<CommandSourceStack, T>.requiresWithPermission(permission: Permission, predicate: (src: CommandSourceStack) -> Boolean): T {
-    this.requires(commandRequirement(predicate))
+    this.requires(commandRequirement(check = predicate))
     return this.permission(permission)
 }

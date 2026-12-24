@@ -8,8 +8,6 @@
 
 package com.cobblemon.mod.common.command
 
-import com.cobblemon.mod.common.util.commandRequirement
-import com.cobblemon.mod.common.util.hasPermission
 import com.cobblemon.mod.common.Cobblemon
 import com.cobblemon.mod.common.CobblemonEntities
 import com.cobblemon.mod.common.CobblemonNetwork.sendPacket
@@ -51,6 +49,7 @@ import com.mojang.brigadier.CommandDispatcher
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
+import net.minecraft.commands.CommandPermissionLevels
 import net.minecraft.server.level.ServerPlayer
 import net.minecraft.network.chat.Component
 import net.minecraft.world.phys.AABB
@@ -63,7 +62,7 @@ object TestCommand {
 
     fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
         val command = Commands.literal("testcommand")
-            .requires(commandRequirement { it.hasPermission(4) })
+            .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_OWNERS))
             .executes(::execute)
         dispatcher.register(command)
     }

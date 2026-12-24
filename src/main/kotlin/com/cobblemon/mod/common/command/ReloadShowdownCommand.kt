@@ -8,8 +8,6 @@
 
 package com.cobblemon.mod.common.command
 
-import com.cobblemon.mod.common.util.commandRequirement
-import com.cobblemon.mod.common.util.hasPermission
 import com.cobblemon.mod.common.api.abilities.Abilities
 import com.cobblemon.mod.common.api.item.HeldItems
 import com.cobblemon.mod.common.api.moves.Moves
@@ -21,13 +19,14 @@ import com.mojang.brigadier.CommandDispatcher
 import com.mojang.brigadier.context.CommandContext
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
+import net.minecraft.commands.CommandPermissionLevels
 import net.minecraft.network.chat.Component
 
 object ReloadShowdownCommand {
 
     fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
         val command = Commands.literal("reloadshowdown")
-            .requires(commandRequirement { it.hasPermission(4) })
+            .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_OWNERS))
             .executes(::execute)
         dispatcher.register(command)
     }

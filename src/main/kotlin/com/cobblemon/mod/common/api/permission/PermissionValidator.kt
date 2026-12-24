@@ -9,9 +9,11 @@
 package com.cobblemon.mod.common.api.permission
 
 import com.cobblemon.mod.common.Cobblemon
+import net.fabricmc.fabric.api.permission.v1.PermissionContextOwner
 import net.minecraft.commands.CommandSource
 import net.minecraft.commands.CommandSourceStack
 import net.minecraft.server.level.ServerPlayer
+import net.minecraft.server.permissions.PermissionLevel as VanillaPermissionLevel
 
 /**
  * Responsible for evaluating permissions for a given player or command source.
@@ -60,4 +62,14 @@ interface PermissionValidator {
      * @param level The permission level being queried. 4 is generally used for cheats.
      */
     fun hasPermission(source: CommandSourceStack, permission: String, level: Int): Boolean = hasPermission(source, CobblemonPermission(permission, PermissionLevel.byNumericValue(level)))
+
+    /**
+     * Validates a permission for the parse context the server checks a typed command against.
+     *
+     * @param context The target [PermissionContextOwner].
+     * @param permission The [Permission] being queried.
+     * @return If the [context] has the [permission].
+     */
+    fun hasPermission(context: PermissionContextOwner, permission: Permission): Boolean =
+        context.permissionContext.permissionLevel().isEqualOrHigherThan(VanillaPermissionLevel.byId(permission.level.numericalValue))
 }

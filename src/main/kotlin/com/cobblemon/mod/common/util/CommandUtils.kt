@@ -10,6 +10,7 @@ package com.cobblemon.mod.common.util
 
 import com.mojang.brigadier.builder.ArgumentBuilder
 import java.util.function.Predicate
+import net.fabricmc.fabric.api.permission.v1.PermissionContextOwner
 import net.fabricmc.fabric.impl.permission.FabricPermissionCommandCheck
 import com.mojang.brigadier.builder.LiteralArgumentBuilder
 import com.mojang.brigadier.tree.LiteralCommandNode
@@ -17,19 +18,25 @@ import net.minecraft.commands.CommandSourceStack
 
 /**
  * Wraps a check in a requirement that 26.x's command tree accepts. Plain lambdas are rejected by the server.
- * Runs [check] for a [CommandSourceStack]. Parsing a function file passes a parse context with no source, so it is allowed
- * there and the check runs again when the command executes.
- * shortcut: uses Fabric's impl [FabricPermissionCommandCheck] because the public PermissionPredicates.custom takes a constant fallback,
- * and CommandSourceStack is not a PermissionContextOwner in 26.4. Revisit if Fabric exposes a predicate fallback.
+ *
+ * Typed commands and function files are checked against a parse context, NOT a [CommandSourceStack], and are not checked again
+ * when they run. Anything that must keep players out therefore has to be in [context]; [check] only sees command sources.
+ * shortcut: uses Fabric's impl [FabricPermissionCommandCheck] because the public PermissionPredicates.custom takes a constant fallback.
  */
-fun commandRequirement(check: (CommandSourceStack) -> Boolean): Predicate<CommandSourceStack> {
-    val test = { candidate: Any? -> candidate !is CommandSourceStack || check(candidate) }
+fun commandRequirement(context: (PermissionContextOwner) -> Boolean = { true }, check: (CommandSourceStack) -> Boolean): Predicate<CommandSourceStack> {
+    val test = { candidate: Any? ->
+        when (candidate) {
+            is CommandSourceStack -> check(candidate)
+            is PermissionContextOwner -> context(candidate)
+            else -> false
+        }
+    }
     return FabricPermissionCommandCheck(Predicate { test(it) }, Predicate { test(it) })
 }
 
 fun <T : ArgumentBuilder<CommandSourceStack, T>> ArgumentBuilder<CommandSourceStack, T>.appendRequirement(requirement: (src: CommandSourceStack) -> Boolean): T {
     val previous = this.requirement
-    return this.requires(commandRequirement { previous.test(it) && requirement(it) })
+    return this.requires(commandRequirement({ previous.testContext(it) }) { previous.test(it) && requirement(it) })
 }
 
 // Taken from the Velocity project
@@ -50,3 +57,7 @@ fun <S : Any> LiteralCommandNode<S>.alias(alias: String): LiteralArgumentBuilder
     }
     return builder
 }
+
+/** Runs a node's requirement on a parse context, which the server passes to it despite the declared type. */
+@Suppress("UNCHECKED_CAST")
+internal fun Predicate<CommandSourceStack>.testContext(context: PermissionContextOwner): Boolean = (this as Predicate<Any>).test(context)
