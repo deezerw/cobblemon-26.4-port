@@ -31,16 +31,12 @@ object DispenserBehaviorRegistry {
     }
 
     /**
-     * The behaviours a dispenser uses for [item]. Items Cobblemon registered for get their behaviours chained on top of
-     * the vanilla one; the rest keep the vanilla list. Called from the DispenserBlock getDispenseMethods mixin, because
-     * 26.x keeps dispense behaviours on the item rather than in a map this code could write to.
+     * The behaviours a dispenser uses for [item]: Cobblemon's first, then the vanilla ones, which end in dropping the item.
+     * Called from the DispenserBlock getDispenseMethods mixin, because 26.x keeps dispense behaviours on the item rather
+     * than in a map this code could write to.
      */
-    fun behaviorsFor(item: Item, vanilla: List<DispenseBehavior>): List<DispenseBehavior> {
-        val extras = providers[item] ?: return vanilla
-        val chained = ChainedDispenseItemBehavior(vanilla.firstOrNull() ?: dispenseBehavior { _, stack -> stack })
-        extras.forEach { chained.add(it) }
-        return listOf(chained)
-    }
+    fun behaviorsFor(item: Item, vanilla: List<DispenseBehavior>): List<DispenseBehavior> =
+        providers[item]?.let { it + vanilla } ?: vanilla
 
     fun registerDispenserBehaviors() {
         register(

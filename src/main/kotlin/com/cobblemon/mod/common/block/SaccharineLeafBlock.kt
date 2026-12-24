@@ -19,7 +19,6 @@ import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
 import net.minecraft.core.dispenser.DispenseBehavior
 import com.cobblemon.mod.common.block.dispenser.dispenseBehavior
-import com.cobblemon.mod.common.block.dispenser.dispense
 import net.minecraft.core.particles.ParticleTypes
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.sounds.SoundEvents
@@ -81,57 +80,20 @@ class SaccharineLeafBlock(settings: Properties) : LeavesBlock(java.util.Optional
                 val pos = source.pos.relative(facing)
                 val blockState = level.getBlockState(pos)
 
-                if (blockState.block is SaccharineLeafBlock) {
-                    val currentAge = blockState.getValue(AGE)
-
-                    val waterBottle = PotionContents.createItemStack(Items.POTION, Potions.WATER).item
-
-                    val newAge = when (item) {
-                        Items.HONEY_BOTTLE if currentAge < MAX_AGE ->
-                            (currentAge + 2).coerceAtMost(MAX_AGE)
-
-                        waterBottle if currentAge > MIN_AGE ->
-                            (currentAge - 2).coerceAtLeast(MIN_AGE)
-
-                        else -> currentAge
-                    }
-
-                    if (newAge != currentAge) {
-                        level.setBlock(pos, blockState.setValue(AGE, newAge), 3)
-                        level.gameEvent(null, GameEvent.BLOCK_CHANGE, pos)
-                        stack.shrink(1)
-
-                        val dispenserEntity = source.blockEntity
-                        val outputItem = Items.GLASS_BOTTLE
-                        val outputStack = ItemStack(outputItem)
-                        var added = false
-
-                        if (dispenserEntity != null) {
-                            for (i in 0 until dispenserEntity.containerSize) {
-                                val slotStack = dispenserEntity.getItem(i)
-
-                                if (slotStack.isEmpty) {
-                                    dispenserEntity.setItem(i, outputStack.copy())
-                                    added = true
-                                    break
-                                } else if (slotStack.`is`(outputItem) && slotStack.count < slotStack.maxStackSize) {
-                                    slotStack.grow(1)
-                                    added = true
-                                    break
-                                }
-                            }
-                        }
-
-                        if (!added) Containers.dropItemStack(
-                            level,
-                            source.pos.x.toDouble(),
-                            source.pos.y.toDouble(),
-                            source.pos.z.toDouble(),
-                            outputStack
-                        )
-                    }
+                val currentAge = if (blockState.block is SaccharineLeafBlock) blockState.getValue(AGE) else null
+                val newAge = when {
+                    currentAge == null -> null
+                    item == Items.HONEY_BOTTLE -> (currentAge + 2).coerceAtMost(MAX_AGE)
+                    else -> (currentAge - 2).coerceAtLeast(MIN_AGE) // a potion
                 }
-                stack
+
+                if (newAge == null || newAge == currentAge) {
+                    DispenseBehavior.DispenseResult.failure()
+                } else {
+                    level.setBlock(pos, blockState.setValue(AGE, newAge), 3)
+                    level.gameEvent(null, GameEvent.BLOCK_CHANGE, pos)
+                    DispenseBehavior.consumeWithRemainder(source, stack, ItemStack(Items.GLASS_BOTTLE))
+                }
             }
         }
     }

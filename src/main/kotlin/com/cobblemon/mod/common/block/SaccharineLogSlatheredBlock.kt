@@ -16,7 +16,6 @@ import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
 import net.minecraft.core.dispenser.DispenseBehavior
 import com.cobblemon.mod.common.block.dispenser.dispenseBehavior
-import com.cobblemon.mod.common.block.dispenser.dispense
 import net.minecraft.core.particles.ParticleOptions
 import net.minecraft.core.particles.ParticleTypes
 import net.minecraft.sounds.SoundEvents
@@ -57,8 +56,9 @@ class SaccharineLogSlatheredBlock(properties: Properties) : HorizontalDirectiona
                     val newState = CobblemonBlocks.SACCHARINE_LOG.defaultBlockState()
                         .setValue(RotatedPillarBlock.AXIS, blockState.getValue(RotatedPillarBlock.AXIS))
                     SaccharineLogBlock.changeLogTypeDispenser(level, pos, newState, stack, source)
+                } else {
+                    DispenseBehavior.DispenseResult.failure()
                 }
-                stack
             }
         }
     }

@@ -17,7 +17,6 @@ import net.minecraft.core.Direction
 import net.minecraft.core.dispenser.BlockSource
 import net.minecraft.core.dispenser.DispenseBehavior
 import com.cobblemon.mod.common.block.dispenser.dispenseBehavior
-import com.cobblemon.mod.common.block.dispenser.dispense
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.sounds.SoundEvents
 import net.minecraft.sounds.SoundSource
@@ -49,8 +48,9 @@ class SaccharineLogBlock(properties: Properties) : RotatedPillarBlock(properties
                     val newState = CobblemonBlocks.SACCHARINE_LOG_SLATHERED.defaultBlockState()
                         .setValue(AXIS, blockState.getValue(AXIS))
                     changeLogTypeDispenser(level, pos, newState, stack, source)
+                } else {
+                    DispenseBehavior.DispenseResult.failure()
                 }
-                stack
             }
         }
 
@@ -60,39 +60,10 @@ class SaccharineLogBlock(properties: Properties) : RotatedPillarBlock(properties
             newState: BlockState,
             stack: ItemStack,
             source: BlockSource
-        ) {
+        ): DispenseBehavior.DispenseResult {
             level.setBlock(pos, newState, 3)
             level.gameEvent(null, GameEvent.BLOCK_CHANGE, pos)
-
-            stack.shrink(1)
-
-            val dispenserEntity = source.blockEntity
-            val glassBottle = ItemStack(Items.GLASS_BOTTLE)
-            var added = false
-
-            for (i in 0 until dispenserEntity.containerSize) {
-                val slotStack = dispenserEntity.getItem(i)
-
-                if (slotStack.isEmpty) {
-                    dispenserEntity.setItem(i, glassBottle.copy())
-                    added = true
-                    break
-                } else if (slotStack.`is`(Items.GLASS_BOTTLE) && slotStack.count < slotStack.maxStackSize) {
-                    slotStack.grow(1)
-                    added = true
-                    break
-                }
-            }
-
-            if (!added) {
-                Containers.dropItemStack(
-                    level,
-                    source.pos.x.toDouble(),
-                    source.pos.y.toDouble(),
-                    source.pos.z.toDouble(),
-                    glassBottle
-                )
-            }
+            return DispenseBehavior.consumeWithRemainder(source, stack, ItemStack(Items.GLASS_BOTTLE))
         }
 
         fun changeLogType(
