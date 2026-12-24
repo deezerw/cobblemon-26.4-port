@@ -95,3 +95,11 @@ and the feature list below is checked off.
   - Startup: test server reaches `Done` with 0 errors and 0 unreachable-entry warnings. Remaining warnings come from other mods (clumps refmap, Screen and Create class loading).
   - Shortcut ledger: 37 comments. The battle-music placeholder is stale (every battle sets the track before use); the comment should be rewritten. Visible gaps still open: sherd pots do not decorate, sign glow ink does nothing, stripping has no durability or sound, teleport particles are not replayed, and state-dependent block sounds are lost.
   - Not checked: real player sessions, fishing with a real bobber, and client rendering.
+- Session 2026-12-23, second pass (static checks plus test-server boots; client not run):
+  - Structure pool mixin constructor takes HolderGetter (26.x). Before, the whole mixin failed, so the pokecenter and berry-farm limits were off.
+  - Client mixins: SnapshotWarningMixin targets Gui (addInitialScreens moved). GuiMixin is now on Hud (extractCameraOverlays, extractRenderState); the hideGui redirect had no target, so the Pokédex HUD-hide is a HEAD cancel while scanning in first person. Compiled, not run on a client.
+  - All 108 mixin target classes and 139 method references checked against the 26.4 jar. Only the four above were wrong; the JetMixin hit is a commented-out line.
+  - Models: white mint, orb life and terrain extender texture paths fixed; 3,356 texture refs resolve; BOM removed from 15 models and showdown.json; 2,966 sound refs resolve; all JSON parses.
+  - Attract and confusion statuses used missing keys (battle chat showed raw keys). Now use the start/end keys; zh_hk keys renamed to match.
+  - Six missing English strings added (Pokédex and PC titles, wheel labels, debug keybind category).
+  - Open, design-level: sherd pottery does not decorate. 26.x links a sherd to a pattern through the PROVIDES_POTTERY_PATTERN item component, and pattern entries are datapack-loaded, so the link cannot be set at item registration without a design choice. DecoratedPotPatternsMixin targets getPatternFromItem, which 26.4 removed; it is dead code.
