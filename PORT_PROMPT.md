@@ -110,3 +110,4 @@ and the feature list below is checked off.
   - Bundled pack formats: resource packs 84 -> 104, the repurposed-structures datapack 101 -> 129 (26.4 resource_major 104, data_major 129). Repurposed Structures and Adorn are not installed on live or test, so those two packs are inactive for now.
   - Mod metadata: rendered fabric.mod.json matches the installed fabric-api, language-kotlin and loader versions.
   - Not checked: client mixin handler parameter types (need a client run), and the colored eggs and region-bias packs on a real client.
+- Session 2026-12-23, bug-fix job (until 21:00): stripping plays the axe sound and wears the axe; battle music placeholder comment rewritten; glow ink implements SignApplicator (glows the sign, refuses waxed signs, uses up the ink). Test boot clean on dfccd80a. Not deployed; no public release change.
