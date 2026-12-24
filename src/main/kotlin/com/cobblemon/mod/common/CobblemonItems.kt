@@ -1163,17 +1163,17 @@ object CobblemonItems : PlatformRegistry<Registry<Item>, ResourceKey<Registry<It
     val SKULL_FOSSIL = itemWithRarity("skull_fossil", Rarity.UNCOMMON)
 
     @JvmField
-    val BYGONE_SHERD = itemWithRarity("bygone_sherd", Rarity.UNCOMMON)
+    val BYGONE_SHERD = sherdItem("bygone_sherd", "bygone_pottery_pattern")
     @JvmField
-    val CAPTURE_SHERD = itemWithRarity("capture_sherd",Rarity.UNCOMMON)
+    val CAPTURE_SHERD = sherdItem("capture_sherd", "capture_pottery_pattern")
     @JvmField
-    val DOME_SHERD = itemWithRarity("dome_sherd", Rarity.UNCOMMON)
+    val DOME_SHERD = sherdItem("dome_sherd", "dome_pottery_pattern")
     @JvmField
-    val HELIX_SHERD = itemWithRarity("helix_sherd", Rarity.UNCOMMON)
+    val HELIX_SHERD = sherdItem("helix_sherd", "helix_pottery_pattern")
     @JvmField
-    val NOSTALGIC_SHERD = itemWithRarity("nostalgic_sherd",Rarity.UNCOMMON)
+    val NOSTALGIC_SHERD = sherdItem("nostalgic_sherd", "nostalgic_pottery_pattern")
     @JvmField
-    val SUSPICIOUS_SHERD = itemWithRarity("suspicious_sherd", Rarity.UNCOMMON)
+    val SUSPICIOUS_SHERD = sherdItem("suspicious_sherd", "suspicious_pottery_pattern")
 
     @JvmField
     val TUMBLESTONE = this.create("tumblestone", { TumblestoneItem(Item.Properties(), CobblemonBlocks.SMALL_BUDDING_TUMBLESTONE) })
@@ -1586,6 +1586,10 @@ object CobblemonItems : PlatformRegistry<Registry<Item>, ResourceKey<Registry<It
     private fun itemNameBlockItem(name: String, block: Block, rarity: Rarity = Rarity.COMMON): BlockItem = this.create(name, { BlockItem(block, Item.Properties().rarity(rarity).useItemDescriptionPrefix()) })
 
     private fun noSettingsItem(name: String): CobblemonItem = this.create(name, { CobblemonItem(Item.Properties()) })
+
+    private fun sherdItem(name: String, patternPath: String): CobblemonItem = this.create(name, {
+        CobblemonItem(Item.Properties().rarity(Rarity.UNCOMMON).potPattern(ResourceKey.create(Registries.DECORATED_POT_PATTERN, cobblemonResource(patternPath))))
+    })
 
     private fun itemWithRarity(name: String, rarity: Rarity): CobblemonItem = this.create(name, { CobblemonItem(Item.Properties().rarity(rarity)) })
     
