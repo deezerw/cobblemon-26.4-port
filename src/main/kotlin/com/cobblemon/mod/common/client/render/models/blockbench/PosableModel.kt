@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.models.blockbench
 
+import com.cobblemon.mod.common.client.render.CobblemonRenderPipelines
 import com.bedrockk.molang.runtime.MoLangRuntime
 import net.minecraft.client.renderer.rendertype.RenderTypes
 import com.bedrockk.molang.runtime.struct.QueryStruct
@@ -518,13 +519,11 @@ open class PosableModel(@Transient override val rootPart: Bone) : ModelFrame {
      * writing, blended only when translucent and without the lightmap when emissive (see [CobblemonRenderPipelines]).
      */
     fun makeLayer(texture: Identifier, emissive: Boolean, translucent: Boolean, translucentCull: Boolean): RenderType {
-        // shortcut: 1.21.1 used custom pipelines (ALPHA_CUTOUT and PER_FACE_LIGHTING defines); 26.x vanilla entity render types stand in.
         return when {
-            emissive && translucent -> RenderTypes.entityTranslucentEmissive(texture)
-            !emissive && translucent && translucentCull -> RenderTypes.entityTranslucentCull(texture)
-            !emissive && translucent -> RenderTypes.entityTranslucent(texture)
-            !emissive -> RenderTypes.entityCutoutCull(texture)
-            else -> RenderTypes.entityCutout(texture)
+            emissive && translucent -> CobblemonRenderPipelines.LAYER_EMISSIVE_TRANSLUCENT.apply(texture)
+            emissive -> CobblemonRenderPipelines.LAYER_EMISSIVE.apply(texture)
+            translucent -> RenderTypes.entityTranslucentCull(texture)
+            else -> RenderTypes.entityCutoutCull(texture)
         }
     }
 

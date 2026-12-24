@@ -140,13 +140,8 @@ abstract class ClientPlayerIcon(expiryTime: Int? = null) {
     }
 
     companion object {
-        private val renderTypes = mutableMapOf<Identifier, RenderType>()
-
         /** Textured, translucent and depth tested, as the icons were drawn with the position_tex_color shader. */
-        private fun renderType(texture: Identifier) = renderTypes.getOrPut(texture) {
-            // shortcut: unlit translucent icon, approximated with vanilla's emissive translucent entity type.
-            RenderTypes.entityTranslucentEmissive(texture)
-        }
+        private fun renderType(texture: Identifier): RenderType = CobblemonRenderPipelines.PLAYER_ICON.apply(texture)
 
         private val trackedIcons = mutableMapOf<UUID, ClientPlayerIcon>()
 

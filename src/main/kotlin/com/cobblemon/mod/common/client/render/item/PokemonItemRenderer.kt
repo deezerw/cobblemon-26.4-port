@@ -8,6 +8,7 @@
 
 package com.cobblemon.mod.common.client.render.item
 
+import com.cobblemon.mod.common.client.render.CobblemonRenderPipelines
 import net.minecraft.util.LightCoordsUtil
 import com.cobblemon.mod.common.client.render.models.blockbench.FloatingState
 import net.minecraft.client.renderer.rendertype.RenderTypes
@@ -63,11 +64,10 @@ class PokemonItemRenderer : CobblemonBuiltinItemRenderer {
         matrices.rotate(rotation)
         rotation.conjugate()
 
-        val renderLayer = RenderTypes.entityCutoutCull(VaryingModelRepository.getTexture(species.resourceIdentifier, state))
+        val texture = VaryingModelRepository.getTexture(species.resourceIdentifier, state)
         val isEnchanted = stack.get(DataComponents.ENCHANTMENTS)?.isEmpty == false
-        val vertexConsumer: VertexConsumer =
-            // shortcut: the enchant glint layer is dropped; VertexMultiConsumer is gone in 26.x
-            vertexConsumers.getBuffer(renderLayer)
+        val renderLayer = if (isEnchanted) CobblemonRenderPipelines.ENTITY_CUTOUT_GLINT.apply(texture) else RenderTypes.entityCutoutCull(texture)
+        val vertexConsumer: VertexConsumer = vertexConsumers.getBuffer(renderLayer)
 
         matrices.pushPose()
         val packedLight = if (mode == ItemDisplayContext.GUI) {
