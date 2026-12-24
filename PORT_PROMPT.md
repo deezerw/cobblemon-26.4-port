@@ -121,3 +121,4 @@ and the feature list below is checked off.
   - "All mixin references checked" was wrong: names only. All mixin configs now have defaultRequire 1, and every target class was loaded with all injections applied. tools/mixcheck.py does the static check (nested classes show as ???).
   - Loot conversion re-checked against vanilla 26.4 keys: 1,482 modifiers and every condition kept.
   - Not tested: sounds, PC, trading, riding, pasture, fishing, evolution, NPC and config screens, two players, natural terrain.
+- Release 2026-12-24: v1.8.2-26.4. Fixed since test build 2: see RELEASE_NOTES.md. The exact release jar was run on a server and in a clean client (only Fabric API and Kotlin beside it): join, evolve. Two players: trade, battle. Breeding: egg laid, collected, hatched. Not tested: water and dive rides, spectating, NPC and dialogue screens, wallpapers.

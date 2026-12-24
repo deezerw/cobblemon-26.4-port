@@ -4,7 +4,7 @@ Port of [Cobblemon](https://gitlab.com/cable-mc/cobblemon) **1.8.2** (upstream c
 `643bf9068b51c829316429916373e5aa9864b8b9`, originally Minecraft 1.21.1) to **Minecraft 26.4 on Fabric**.
 It builds on [Scwunge's unofficial 26.1.2 port](https://github.com/Scwunge/cobblemon-port-26.1.2).
 
-**Test build.** Download the jar from [Releases](https://github.com/deezerw/cobblemon-26.4-port/releases); what works and what is untested is in
+Download the jar from [Releases](https://github.com/deezerw/cobblemon-26.4-port/releases); what is tested and what is not is in
 `RELEASE_NOTES.md`. Report bugs in this repository, not to Cobblemon or Scwunge.
 
 The port started from the upstream 1.8.2 source, flattened from the
