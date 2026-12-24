@@ -112,3 +112,4 @@ and the feature list below is checked off.
   - Not checked: client mixin handler parameter types (need a client run), and the colored eggs and region-bias packs on a real client.
 - Session 2026-12-23, bug-fix job (until 21:00): stripping plays the axe sound and wears the axe; battle music placeholder comment rewritten; glow ink implements SignApplicator (glows the sign, refuses waxed signs, uses up the ink). Test boot clean on dfccd80a. Not deployed; no public release change.
 - bug-fix job: randomTeleport plays portal particles and the teleport sound when asked (5bc7512a boot clean). Teleport shortcut closed.
+- bug-fix job (to 22:00): GameRenderer mixin handler took DeltaTracker/boolean but render() has no arguments in 26.x (client would fail to load it) -> fixed 45d47ac1. Mixin handler parameter types checked by name against 26.4 targets; the rest were parser noise after manual reading. Entrypoint classes all exist. Test boot clean on 45d47ac1.
