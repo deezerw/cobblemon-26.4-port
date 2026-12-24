@@ -8,6 +8,14 @@
 
 package com.cobblemon.mod.fabric
 
+import kotlin.math.roundToInt
+import net.minecraft.world.item.component.Compostable
+import net.minecraft.world.item.Item
+import net.minecraft.core.registries.Registries
+import net.minecraft.core.component.DataComponents
+import net.fabricmc.fabric.api.item.v1.DefaultItemComponentEvents
+import net.fabricmc.fabric.api.item.v1.BlockTransformerHelper
+import com.cobblemon.mod.common.mixin.accessor.PoiTypesAccessor
 import net.minecraft.sounds.SoundEvents
 import net.minecraft.sounds.SoundSource
 
@@ -262,6 +270,12 @@ object CobblemonFabric : CobblemonImplementation {
 
     override fun registerItems() {
         CobblemonItems.register { identifier, item -> Registry.register(CobblemonItems.registry, identifier, item) }
+        DefaultItemComponentEvents.MODIFY.register { context ->
+            compostables.forEach { (item, chance) ->
+                val key = ResourceKey.create(Registries.CONTEXT_INT_PROVIDER, cobblemonResource("compostable/chance_${(chance * 100).roundToInt()}"))
+                context.modify(item) { builder -> builder.set(DataComponents.COMPOSTABLE, Compostable(key)) }
+            }
+        }
         CobblemonItemGroups.register { provider ->
             Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, provider.key, FabricCreativeModeTab.builder()
                 .title(provider.displayName)
@@ -280,21 +294,7 @@ object CobblemonFabric : CobblemonImplementation {
 
     override fun registerBlocks() {
         CobblemonBlocks.register { identifier, item -> Registry.register(CobblemonBlocks.registry, identifier, item) }
-        // Stripping is a use-on-block action here instead of the removed StrippableBlockRegistry.
-        UseBlockCallback.EVENT.register { player, level, hand, hit ->
-            val stripped = CobblemonBlocks.strippedBlocks()[level.getBlockState(hit.blockPos).block]
-            if (stripped == null || !player.getItemInHand(hand).`is`(ItemTags.AXES)) return@register InteractionResult.PASS
-            if (!level.isClientSide) {
-                val state = level.getBlockState(hit.blockPos)
-                val axis = if (state.hasProperty(RotatedPillarBlock.AXIS)) state.getValue(RotatedPillarBlock.AXIS) else null
-                var next = stripped.defaultBlockState()
-                if (axis != null && next.hasProperty(RotatedPillarBlock.AXIS)) next = next.setValue(RotatedPillarBlock.AXIS, axis)
-                level.setBlock(hit.blockPos, next, 11)
-                level.playSound(null, hit.blockPos, SoundEvents.AXE_STRIP.value(), SoundSource.BLOCKS, 1f, 1f)
-                player.getItemInHand(hand).hurtAndBreak(1, player, hand)
-            }
-            InteractionResult.SUCCESS
-        }
+        CobblemonBlocks.strippedBlocks().forEach { (block, stripped) -> BlockTransformerHelper.registerStripping(block, stripped) }
     }
 
     override fun registerEntityTypes() {
@@ -310,7 +310,10 @@ object CobblemonFabric : CobblemonImplementation {
     }
 
     override fun registerPoiTypes() {
-        CobblemonPoiTypes.register { identifier, type -> Registry.register(BuiltInRegistries.POINT_OF_INTEREST_TYPE, identifier, type) }
+        CobblemonPoiTypes.register { identifier, type ->
+            val holder = Registry.registerForHolder(BuiltInRegistries.POINT_OF_INTEREST_TYPE, identifier, type)
+            PoiTypesAccessor.registerBlockStates(holder, type.matchingStates())
+        }
     }
 
     override fun registerVillagers() {
@@ -383,9 +386,13 @@ object CobblemonFabric : CobblemonImplementation {
 
     override fun server(): MinecraftServer? = if (this.environment() == Environment.CLIENT) Minecraft.getInstance().singleplayerServer else this.server
 
-    // shortcut: 26.x reads composting from an item's Compostable component, set when the item is built. Cobblemon's
-    // compostables are not wired yet, so they do not compost.
-    override fun registerCompostable(item: ItemLike, chance: Float) = Unit
+    /** Chances to add a compost layer, applied to the items' components once those are built. */
+    private val compostables = mutableMapOf<Item, Float>()
+
+    // Each chance used needs a data/cobblemon/context_int_provider/compostable/chance_<percent>.json
+    override fun registerCompostable(item: ItemLike, chance: Float) {
+        compostables[item.asItem()] = chance
+    }
 
     override fun registerMobEffects() {
         CobblemonMobEffects.register { identifier, effect ->
