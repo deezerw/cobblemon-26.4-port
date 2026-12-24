@@ -14,6 +14,6 @@ import com.cobblemon.mod.common.util.cobblemonResource
 class AttractStatus : VolatileStatus(
     cobblemonResource("attract"),
     "attract",
-    "cobblemon.battle.attract_start",
-    "cobblemon.battle.attract_snapped"
+    "cobblemon.battle.start.attract",
+    "cobblemon.battle.end.attract"
 )

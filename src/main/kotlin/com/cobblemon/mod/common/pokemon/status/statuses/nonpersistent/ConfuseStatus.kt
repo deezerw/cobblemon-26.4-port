@@ -14,6 +14,6 @@ import com.cobblemon.mod.common.util.cobblemonResource
 class ConfuseStatus : VolatileStatus(
     cobblemonResource("confused"),
     "confusion",
-    "cobblemon.battle.confusion_start",
-    "cobblemon.battle.confusion_snapped"
+    "cobblemon.battle.start.confusion",
+    "cobblemon.battle.end.confusion"
 )
