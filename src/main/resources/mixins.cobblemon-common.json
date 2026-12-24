@@ -56,7 +56,6 @@
     "BeeOccupantMixin",
     "ChunkStorageMixin",
     "CrashReportMixin",
-    "DecoratedPotPatternsMixin",
     "EnderPearlItemMixin",
     "EntityCreeperMixin",
     "EntityFoxMixin",

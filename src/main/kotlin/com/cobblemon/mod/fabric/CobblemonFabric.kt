@@ -32,7 +32,6 @@ import com.cobblemon.mod.common.item.group.CobblemonItemGroups
 import com.cobblemon.mod.common.loot.LootInjector
 import com.cobblemon.mod.common.particle.CobblemonParticles
 import com.cobblemon.mod.common.platform.events.*
-import com.cobblemon.mod.common.sherds.CobblemonSherds
 import com.cobblemon.mod.common.util.cobblemonResource
 import com.cobblemon.mod.common.util.didSleep
 import com.cobblemon.mod.common.world.CobblemonStructures
@@ -108,8 +107,6 @@ object CobblemonFabric : CobblemonImplementation {
         networkManager.registerServerHandlers()
         ludichat.cobbreeding.fabric.CobbreedingFabric.initialize()
 
-        //This has to be registered elsewhere on forge so we cant do it in common
-        CobblemonSherds.registerSherds()
         CobblemonBlockPredicates.touch()
         CobblemonPlacementModifierTypes.touch()
         CobblemonProcessorTypes.touch()
